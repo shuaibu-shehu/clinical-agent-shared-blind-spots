@@ -46,7 +46,7 @@ def draw(rows, theme, out):
         for p, v in zip(pos, vals):
             ax.text(p, v + 0.3, label(v), ha="center", va="bottom", fontsize=9, color=t["text"])
     ax.set_xticks(list(xs))
-    ax.set_xticklabels(["1 developer", "2 developers", "3 developers", "4 developers"], color=t["text"], fontsize=10)
+    ax.set_xticklabels(["1 vendor", "2 vendors", "3 vendors", "4 vendors"], color=t["text"], fontsize=10)
     ax.set_ylabel("Required topics no agent in the team asked (%)", color=t["muted"], fontsize=9.5)
     ax.tick_params(axis="y", colors=t["muted"], labelsize=9, length=0)
     ax.tick_params(axis="x", length=0)
@@ -58,9 +58,9 @@ def draw(rows, theme, out):
     leg = ax.legend(frameon=False, fontsize=9, loc="upper right")
     for txt in leg.get_texts():
         txt.set_color(t["text"])
-    fig.text(0.02, 0.965, "A team of agents from different developers still leaves the same gaps",
+    fig.text(0.02, 0.965, "A team of agents from different vendors still leaves the same gaps",
              fontsize=12.5, fontweight="semibold", color=t["text"], va="top")
-    fig.text(0.02, 0.905, "Best agent from each developer, teams of 1 to 4 developers (averaged over every team of that size). "
+    fig.text(0.02, 0.905, "Best agent from each vendor, teams of 1 to 4 vendors (averaged over every team of that size). "
              "KlinikeBench, strict rule.", fontsize=8.5, color=t["muted"], va="top")
     fig.subplots_adjust(left=0.09, right=0.98, top=0.8, bottom=0.1)
     fig.savefig(out, facecolor=t["surface"])
