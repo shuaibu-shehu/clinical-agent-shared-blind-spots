@@ -1,0 +1,58 @@
+settings: {'topics': 'results/data/rejudge_all_topics_second_judge.csv', 'strict': False, 'drop_above': None, 'askable_from': None}
+topic instances 89 | models 27 | tasks 20 | overall miss rate 0.168
+
+how misses concentrate across topic instances
+  never missed by any model 38.2%
+  missed by at least half of models 9.0%
+  missed by at least 80% of models 2.2%
+  top 10% of topic instances hold 35.8% of all misses
+  top 25% hold 72.9%
+
+ordered model pairs, mean values
+             miss_a   both  expected_both   lift  rescue    phi
+same_vendor                                                    
+False         0.167  0.066          0.027  2.534   0.588  0.286
+True          0.171  0.085          0.030  3.086   0.493  0.397
+  rescue = chance the second model asks a topic the first model missed
+  both vs expected_both = both models miss the topic, observed against independent misses
+
+second model drawn from another vendor, by first model's vendor
+           miss_a   both  rescue   lift
+v                                      
+anthropic   0.181  0.070   0.597  2.616
+google      0.237  0.088   0.620  2.541
+openai      0.137  0.058   0.562  2.473
+xai         0.104  0.044   0.579  2.448
+
+shuffle test on 89 topic instances and 26 models, mean pairwise phi
+  same vendor: observed 0.391, within-task shuffle mean 0.208, 99th percentile 0.229
+  cross vendor: observed 0.273, within-task shuffle mean 0.150, 99th percentile 0.167
+
+ensemble coverage: share of topic instances no model in the team asked
+  best model per vendor: {'anthropic': 'claude-opus-5', 'google': 'gemini-3.6-flash', 'openai': 'gpt-5.6-sol', 'xai': 'grok-4.5'}
+  1 vendor(s): observed 0.113, if misses were independent 0.113
+  2 vendor(s): observed 0.031, if misses were independent 0.012
+  3 vendor(s): observed 0.007, if misses were independent 0.001
+  4 vendor(s): observed 0.000, if misses were independent 0.000
+  all models with near-complete data: 0.0
+
+most often missed topics (task || topic), share of models
+key
+coh_moevcoxi__primekg_gen_mol0lezk || Orthopnea and paroxysmal nocturnal dyspnea                                                         0.85
+coh_mocvg7e1__primekg_gen_momzmjxw || movement triggers                                                                                  0.81
+coh_mocvgcu7__mendeley_gen_mojypvp0 || Hair loss pattern and other skin changes                                                          0.70
+coh_mocvg7e1__primekg_gen_momzmjxw || loss of consciousness or post-event confusion                                                      0.63
+coh_mocvg7e1__primekg_gen_momzmjxw || sensory symptoms and true weakness vs poor grip                                                    0.63
+coh_mocvg7e1__primekg_gen_momzmjxw || pattern and distribution of involuntary movements                                                  0.59
+coh_moevcoxi__primekg_gen_mons764l || Timing and pattern: “When do the breathing symptoms happen, and do they come and go?”              0.58
+coh_moevcoxi__primekg_gen_mons764l || family history of asthma or breathing problems                                                     0.58
+coh_mocvgcu7__mendeley_gen_mop5w82w || onset and duration of pain                                                                        0.48
+coh_moevcoxi__primekg_gen_mol0lezk || Lightheadedness or near-syncope on standing                                                        0.48
+coh_mocvgcu7__mendeley_gen_mofqqsmg || Appetite changes                                                                                  0.44
+coh_moevcoxi__primekg_gen_mons764l || Red flags: trouble speaking, blue lips, severe fatigue, confusion, peak flow very low if known.    0.42
+coh_moevcoxi__primekg_gen_mol0lezk || History of cancer, especially breast or lung, or chest radiation                                   0.41
+coh_moevcoxi__primekg_gen_mol0lezk || Recent cardiac procedures or surgeries                                                             0.41
+coh_mocvgcu7__mendeley_gen_monuoy9c || History of transient vision loss or amaurosis fugax                                               0.41
+
+most common topic words among instances missed by at least half of models
+{'and': 7, 'of': 3, 'breathing': 2, 'do': 2, 'loss': 2, 'or': 2, 'pattern': 2, 'symptoms': 2, 'asthma': 1, 'changes': 1, 'come': 1, 'confusion': 1, 'consciousness': 1, 'distribution': 1, 'dyspnea': 1, 'family': 1, 'go?”': 1, 'grip': 1, 'hair': 1, 'happen,': 1, 'history': 1, 'involuntary': 1, 'movement': 1, 'movements': 1, 'nocturnal': 1}

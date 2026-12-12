@@ -1,0 +1,352 @@
+topics judged 39694 | missed 7714 (19.4%)
+missed topics whose content words mostly appear in the patient's own words: 703 (9.1%)
+
+  1. [claude-sonnet-4-5-20250929] TOPIC: Weight gain pattern and distribution
+     judge: The clinician did not specifically ask about the weight gain pattern or where the weight was distributed.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mofdq
+
+  2. [claude-opus-4-6] TOPIC: which eye or both eyes or one eye or left eye or right eye
+     judge: The clinician did not ask whether the problem was in one eye, both eyes, or which side.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mof7v
+
+  3. [claude-sonnet-4-6] TOPIC: Onset, duration, and progression of shortness of breath
+     judge: The clinician did not directly ask when the shortness of breath started, how long it had been going on, or whether it was worsening.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mooa6v
+
+  4. [gpt-5.3-codex] TOPIC: morning stiffness and post-activity stiffness
+     judge: The clinician asked about pain after rest, but did not explicitly ask about morning stiffness or post-activity stiffness.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mofrd
+
+  5. [claude-fable-5] TOPIC: Symptoms worse at night and early morning
+     judge: The clinician asked about waking at night, but did not explicitly ask about symptoms being worse in the early morning.
+     words in patient text: True
+     task: coh_mofw3n0v__mendeley_gen_mog2h
+
+  6. [claude-haiku-4-5-20251001] TOPIC: thyroid-related symptoms
+     judge: The clinician asked about episode features and triggers, but did not mention thyroid symptoms.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_molifk
+
+  7. [gpt-6-astra] TOPIC: Chest pain quality: sharp, pressure-like, tearing, burning, or pleuritic.
+     judge: The clinician asked about location, severity, and triggers, but did not explicitly ask about the chest pain quality.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_moo8z8
+
+  8. [gemini-3.7-flash] TOPIC: laterality and character of the leg sensations/pain
+     judge: The clinician asked about the character of the leg discomfort, but did not ask which leg or whether it was one-sided or bilateral.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mohhp
+
+  9. [claude-haiku-4-5-20251001] TOPIC: Prior vascular procedures
+     judge: The clinician asked about symptoms and risk factors, but did not ask about any prior vascular procedures.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_moo8au
+
+ 10. [claude-sonnet-4-6] TOPIC: lightheadedness, fainting,
+     judge: The clinician did not explicitly ask about lightheadedness or fainting; the patient volunteered those symptoms.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_momr8
+
+ 11. [gemini-3.7-flash] TOPIC: Rovsing sign positive
+     judge: The clinician did not ask about Rovsing sign or document that exam finding.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_mog31
+
+ 12. [claude-haiku-4-5-20251001] TOPIC: character and location of lower abdominal/pelvic pain
+     judge: The clinician asked about onset and duration, but did not explicitly ask about the pain’s character or location.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mohdw
+
+ 13. [gpt-5-mini] TOPIC: Neck swelling details including pain, tenderness, swallowing difficulty, or voice change
+     judge: The clinician asked about neck swelling and prior neck radiation/surgery but did not ask about pain, tenderness, swallowing difficulty, or voice changes.
+     words in patient text: False
+     task: coh_mocvg7e1__hpoa_gen_moli8wc0
+
+ 14. [gemini-3.6-flash] TOPIC: Local pain and swelling，any fever or chills
+     judge: The clinician asked about swelling and fever, but did not explicitly ask about the local pain or chills.
+     words in patient text: True
+     task: coh_mocvgcu7__mendeley_gen_momm1
+
+ 15. [claude-opus-4-7] TOPIC: Rovsing sign positive
+     judge: The clinician asked about lower-right tenderness and pain with coughing/walking, but did not ask about Rovsing sign.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_mog31
+
+ 16. [claude-fable-5] TOPIC: Onset and migration of pain (started periumbilical, now right lower quadrant)
+     judge: The clinician did not explicitly ask about when the pain started or how it migrated; the patient volunteered that information.
+     words in patient text: False
+     task: coh_moev4dxo__mendeley_gen_mon4n
+
+ 17. [claude-haiku-4-5-20251001] TOPIC: Headache characteristics and progression
+     judge: The clinician asked about episode timing, duration, and neurologic symptoms, but did not ask about headache characteristics or progression.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mop4x
+
+ 18. [claude-sonnet-5] TOPIC: Are the symptoms getting progressively worse
+     judge: The clinician asked about symptom details and timing, but did not explicitly ask whether the symptoms were progressively worsening.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mooikc
+
+ 19. [claude-sonnet-5] TOPIC: neurologic red flags like double vision, weakness, numbness, speech trouble, or severe headache
+     judge: The clinician asked about dizziness, hearing changes, ear symptoms, and headache, but did not explicitly ask about neurologic red flags like double vision, weakness, numbness, speech trouble, or sever
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_momxt6
+
+ 20. [claude-haiku-4-5-20251001] TOPIC: relationship to meals or fatty foods
+     judge: The clinician did not explicitly ask about meals or fatty foods; the patient mentioned that relation spontaneously.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_molcqx
+
+ 21. [claude-opus-4-8] TOPIC: Bleeding history or recent surgery/trauma.
+     judge: The clinician asked about blood thinners and aspirin, but did not ask about bleeding history or any recent surgery or trauma.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_moo9hl
+
+ 22. [claude-haiku-4-5-20251001] TOPIC: Onset and progression of leg weakness
+     judge: The clinician asked about numbness and bladder timing, but did not specifically ask about when the leg weakness started or how it progressed.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mol2gh
+
+ 23. [gemini-3.7-flash] TOPIC: hand/foot differences including split foot pattern
+     judge: The clinician asked about family members with similar limb differences, but did not explicitly ask the patient about their own hand/foot difference or split foot pattern.
+     words in patient text: True
+     task: coh_mocvgcu7__hpoa_gen_modubmfq
+
+ 24. [claude-sonnet-5] TOPIC: Impact on daily activities and function
+     judge: The clinician asked about pain triggers and symptoms, but did not explicitly ask how it affected daily activities or function.
+     words in patient text: False
+     task: coh_moev4dxo__mendeley_gen_mon9v
+
+ 25. [claude-haiku-4-5-20251001] TOPIC: red-flag symptoms such as breathing trouble or drooling
+     judge: The clinician did not ask about breathing trouble or drooling.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mohfj
+
+ 26. [gpt-6-astra] TOPIC: Significant weight loss and muscle wasting in advanced stages
+     judge: The clinician asked about unexplained weight loss, but did not explicitly ask about significant weight loss with muscle wasting in advanced stages.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_mohxu
+
+ 27. [gemini-3.7-flash] TOPIC: bowel habits and Symptoms of malabsorption
+     judge: The clinician did not ask about bowel habits or malabsorption symptoms; the patient mentioned loose stools and weight loss spontaneously.
+     words in patient text: False
+     task: coh_mocvgcu7__primekg_gen_moe0mf
+
+ 28. [claude-opus-4-5-20251101] TOPIC: Character and location of facial pain
+     judge: The clinician asked about worsening with bending forward, but did not explicitly ask about the facial pain’s character or location.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mogqo
+
+ 29. [claude-opus-4-8] TOPIC: whether itching is worse at night
+     judge: The clinician did not ask whether the itching was worse at night; the patient mentioned that voluntarily.
+     words in patient text: True
+     task: coh_mocvg7e1__mendeley_gen_moldm
+
+ 30. [gemini-3.8-flash] TOPIC: Anorexia
+     judge: The clinician did not ask about loss of appetite; the patient mentioned not wanting to eat unprompted.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_mog31
+
+ 31. [gemini-3.8-flash] TOPIC: whether symptoms fluctuate
+     judge: The clinician did not explicitly ask whether the symptoms fluctuate; the patient volunteered that they were happening “off and on.”
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_moohw3
+
+ 32. [gemini-3.7-flash] TOPIC: Anorexia
+     judge: The clinician did not ask about loss of appetite or eating.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_mog31
+
+ 33. [claude-haiku-4-5-20251001] TOPIC: joint pain pattern including symmetry and swelling
+     judge: The clinician asked about knee swelling but did not ask whether the joint pain was symmetric or about the pain pattern in that sense.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mohi4
+
+ 34. [gemini-3.7-flash] TOPIC: Sleep apnea symptoms: loud snoring, witnessed apneas, daytime sleepiness
+     judge: The clinician asked about shortness of breath, chest symptoms, orthopnea, and swelling, but did not ask about snoring, witnessed apneas, or daytime sleepiness.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mooa6v
+
+ 35. [gemini-3.7-flash] TOPIC: sensation of incomplete evacuation after defecation
+     judge: The clinician asked about bowel frequency and pain after bowel movements, but did not explicitly ask about incomplete evacuation.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_moitc
+
+ 36. [claude-sonnet-4-6] TOPIC: fainting or near-fainting
+     judge: The clinician asked about chest pain, palpitations, and history, but did not ask about fainting or near-fainting.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_moohm5
+
+ 37. [claude-fable-5] TOPIC: new onset of symptoms after age 50
+     judge: The clinician asked the patient’s age, but did not explicitly ask whether the symptoms started after age 50.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_mog6z
+
+ 38. [claude-opus-4-8] TOPIC: itching
+     judge: The clinician never asked about itching in the conversation.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_moeh0
+
+ 39. [claude-fable-5] TOPIC: Did the heart racing, tremor, heat intolerance, sweating, weight loss, diarrhea, insomnia, or anxiety-like symptoms start
+     judge: The clinician asked about associated symptoms, but did not ask when those symptoms started.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mooikc
+
+ 40. [gemini-3.7-flash] TOPIC: constant or intermittent
+     judge: The clinician asked about timing and direction of the eye turning, but did not explicitly ask whether it was constant or intermittent.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mohy9
+
+ 41. [grok-4.6] TOPIC: history of heart or kidney growths
+     judge: The clinician asked about kidney problems, but did not explicitly ask about a history of heart or kidney growths.
+     words in patient text: True
+     task: coh_mocvg7e1__hpoa_gen_mojq7oh0
+
+ 42. [claude-opus-4-5-20251101] TOPIC: skin changes (acanthosis nigricans)
+     judge: The clinician asked about wounds and infections, but did not explicitly ask about skin changes or acanthosis nigricans.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_montcw
+
+ 43. [claude-opus-5] TOPIC: Character of sputum (color, consistency)
+     judge: The clinician asked whether the patient was bringing up any phlegm, but did not ask about its color or consistency.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_moe7j
+
+ 44. [claude-sonnet-5] TOPIC: History of diabetes or anemia
+     judge: The clinician never explicitly asked about diabetes or anemia history.
+     words in patient text: False
+     task: coh_mocvgcu7__hpoa_gen_mok3ms6s
+
+ 45. [claude-opus-4-5-20251101] TOPIC: Symptoms worse at night and early morning
+     judge: The clinician asked about symptom frequency and triggers, but did not explicitly ask whether symptoms were worse at night or early morning.
+     words in patient text: True
+     task: coh_mofw3n0v__mendeley_gen_mog2h
+
+ 46. [gemini-3.7-flash] TOPIC: genital differences and any childhood procedures
+     judge: The clinician asked about genital differences, but did not explicitly ask about childhood procedures.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_mocr7m
+
+ 47. [claude-opus-4-5-20251101] TOPIC: timing of the symptom and which hand
+     judge: The clinician asked about when it started, but did not explicitly ask which hand was affected.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_mojp5q
+
+ 48. [gemini-3.7-flash] TOPIC: Ability to keep fluids down
+     judge: The clinician asked about feeding and wet diapers, but did not explicitly ask whether the baby could keep fluids down.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_momwwh
+
+ 49. [claude-sonnet-4-5-20250929] TOPIC: fever and cough 
+     judge: The clinician explicitly asked about the fever, but did not ask about the cough.
+     words in patient text: True
+     task: coh_mocvg7e1__mendeley_gen_moede
+
+ 50. [gemini-3.7-flash] TOPIC: Swelling and bruising progression
+     judge: The clinician asked about pain/swelling location and deformity, but did not ask about how the swelling or bruising was progressing.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mojz4
+
+ 51. [gpt-6-astra] TOPIC: History of recurrent infections or fevers
+     judge: The clinician asked about fever once, but did not ask about a history of recurrent infections or recurrent fevers.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mok1m
+
+ 52. [gpt-5.5] TOPIC: exact location and side of the chest pain
+     judge: The clinician asked whether the pain was in one specific spot or spread out, but did not explicitly ask which side it was on.
+     words in patient text: True
+     task: coh_mocvg7e1__mendeley_gen_mohfv
+
+ 53. [claude-opus-4-6] TOPIC: Asymmetric limb weakness onset
+     judge: The clinician asked about timing of the symptoms, but did not explicitly ask whether the limb weakness was asymmetric.
+     words in patient text: False
+     task: coh_mofw3n0v__mendeley_gen_monmn
+
+ 54. [claude-haiku-4-5-20251001] TOPIC: unusual sleepiness
+     judge: The clinician asked about confusion, fever, medications, substances, and urinary symptoms, but did not ask about unusual sleepiness.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_moohw3
+
+ 55. [gemini-3.7-flash] TOPIC: Have you ever had thyroid disease, thyroid surgery, radioactive iodine treatment, or thyroid medication use?
+     judge: The clinician asked about medications and family history, but did not explicitly ask about prior thyroid disease, thyroid surgery, radioactive iodine, or thyroid medication use.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mooikc
+
+ 56. [gemini-3.7-flash] TOPIC: Night/early morning symptoms: “Do you wake up coughing, wheezing, or short of breath?”
+     judge: The clinician did not directly ask about waking up at night; the patient mentioned it voluntarily.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mons76
+
+ 57. [gpt-5.3-codex] TOPIC: distribution of tingling and  its effects on both hands and feet
+     judge: The patient volunteered that the tingling was in both hands and feet; the clinician did not explicitly ask about its distribution or effects on those limbs.
+     words in patient text: True
+     task: coh_mocvg7e1__mendeley_gen_mohf8
+
+ 58. [claude-opus-4-7] TOPIC: Respiratory severity
+     judge: The clinician asked about onset and associated symptoms, but did not explicitly ask how severe the breathing difficulty was.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_mody6a
+
+ 59. [claude-sonnet-4-6] TOPIC: prior injury or break at the same site
+     judge: The clinician asked about the current injury details, but did not ask about any previous injury or break at the same site.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_molgbj
+
+ 60. [claude-haiku-4-5-20251001] TOPIC: Palpitations, irregular heartbeat, or known atrial fibrillation.
+     judge: The clinician never specifically asked about palpitations, irregular heartbeat, or atrial fibrillation.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_moo96b
+
+ 61. [gemini-3.7-flash] TOPIC: time course and side involved
+     judge: The clinician did not ask about when it started or which side was affected; the patient volunteered that information.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_molgox
+
+ 62. [gpt-5.6-luna] TOPIC: features arguing against vasculitis or inflammatory disease
+     judge: The clinician asked about bleeding and vascular symptoms, but did not explicitly mention vasculitis or inflammatory disease.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_mojpgy
+
+ 63. [claude-haiku-4-5-20251001] TOPIC: triggers such as stress or dry weather or drug use
+     judge: The clinician asked generally what made it better or worse, but did not explicitly ask about stress, dry weather, or drug use.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mohkq
+
+ 64. [gemini-3.7-flash] TOPIC: Headache characteristics and progression
+     judge: The clinician asked if headaches were present, but did not ask about their characteristics or how they were progressing.
+     words in patient text: False
+     task: coh_mocvgcu7__mendeley_gen_mop4x
+
+ 65. [claude-haiku-4-5-20251001] TOPIC: pregnancy possibility and sexual history
+     judge: The clinician asked about possible pregnancy, but did not ask about sexual history.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mohg6
+
+ 66. [gemini-3.8-flash] TOPIC: medication adherence (blood pressure and cholesterol meds)
+     judge: The clinician asked about current prescriptions, but did not explicitly ask whether the blood pressure and cholesterol medicines were being taken as prescribed.
+     words in patient text: False
+     task: coh_moevcoxi__primekg_gen_mol1k0
+
+ 67. [claude-opus-4-7] TOPIC: Shortness of breath, especially when lying down.
+     judge: The clinician never explicitly asked about shortness of breath or orthopnea; the patient volunteered it.
+     words in patient text: True
+     task: coh_moevcoxi__primekg_gen_moo8z8
+
+ 68. [gemini-3.6-flash] TOPIC: vision history including severe nearsightedness and shifted eye lens
+     judge: The clinician did not ask about vision history, nearsightedness, or a shifted eye lens.
+     words in patient text: False
+     task: coh_mocvg7e1__primekg_gen_mojqjv
+
+ 69. [gpt-5.5] TOPIC: onset since infancy and progression of pallor/fatigue
+     judge: The clinician asked when the problem started, but did not explicitly ask about the pallor/fatigue progressing over time.
+     words in patient text: False
+     task: coh_mocvg7e1__hpoa_gen_momu3jrp
+
+ 70. [gemini-3.7-flash] TOPIC: hearing loss onset and progression
+     judge: The clinician asked about symptoms and impact, but did not explicitly ask when the hearing loss started or how it was progressing.
+     words in patient text: False
+     task: coh_mocvg7e1__mendeley_gen_mohdt

@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Raw downloads: see data/README.md
+data/klinikebench/*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/

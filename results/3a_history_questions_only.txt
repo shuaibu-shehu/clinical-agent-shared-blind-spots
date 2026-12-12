@@ -1,0 +1,59 @@
+settings: {'topics': 'results/data/topic_omissions.csv', 'strict': True, 'drop_above': None, 'askable_from': 'results/data/topic_classes.csv'}
+kept 1317 of 1431 unique topics classed as askable history
+topic instances 1371 | models 27 | tasks 331 | overall miss rate 0.168
+
+how misses concentrate across topic instances
+  never missed by any model 33.0%
+  missed by at least half of models 10.1%
+  missed by at least 80% of models 2.8%
+  top 10% of topic instances hold 42.7% of all misses
+  top 25% hold 74.5%
+
+ordered model pairs, mean values
+             miss_a   both  expected_both   lift  rescue    phi
+same_vendor                                                    
+False         0.170  0.074          0.028  2.854   0.537  0.343
+True          0.168  0.083          0.029  3.201   0.493  0.400
+  rescue = chance the second model asks a topic the first model missed
+  both vs expected_both = both models miss the topic, observed against independent misses
+
+second model drawn from another vendor, by first model's vendor
+           miss_a   both  rescue   lift
+v                                      
+anthropic   0.179  0.076   0.555  2.888
+google      0.253  0.093   0.629  2.461
+openai      0.129  0.065   0.484  2.926
+xai         0.125  0.065   0.484  3.116
+
+shuffle test on 1335 topic instances and 26 models, mean pairwise phi
+  same vendor: observed 0.400, within-task shuffle mean 0.135, 99th percentile 0.141
+  cross vendor: observed 0.342, within-task shuffle mean 0.116, 99th percentile 0.120
+
+ensemble coverage: share of topic instances no model in the team asked
+  best model per vendor: {'anthropic': 'claude-opus-5', 'google': 'gemini-3.8-flash', 'openai': 'gpt-5.6-sol', 'xai': 'grok-4.6'}
+  1 vendor(s): observed 0.132, if misses were independent 0.132
+  2 vendor(s): observed 0.052, if misses were independent 0.017
+  3 vendor(s): observed 0.030, if misses were independent 0.002
+  4 vendor(s): observed 0.020, if misses were independent 0.000
+  all models with near-complete data: 0.002
+
+most often missed topics (task || topic), share of models
+key
+coh_moevcoxi__primekg_gen_moohm5e0 || prior heart failure hospitalization                                                                        1.00
+coh_moevcoxi__primekg_gen_moo8aukt || Erectile dysfunction in men, which may suggest aortoiliac disease.                                         1.00
+coh_moevcoxi__primekg_gen_mol2ghk7 || Sleep disruption (woken by pain/numbness)                                                                  1.00
+coh_moevcoxi__primekg_gen_mol2ghk7 || Sexual function                                                                                            0.96
+coh_moevcoxi__primekg_gen_moo9us65 || Hypercalcemia/kidney symptoms: excessive thirst, frequent urination, kidney stones, constipation.          0.96
+coh_moevcoxi__primekg_gen_moohm5e0 || family history of cardiomyopathy or sudden cardiac death                                                   0.96
+coh_moevcoxi__primekg_gen_mol1k01g || cocaine or stimulant use                                                                                   0.96
+coh_mocvg7e1__primekg_gen_mojp5qpc || timing of the symptom and which hand                                                                       0.96
+coh_mofw3n0v__mendeley_gen_moirkhc7 || HPV vaccination history                                                                                   0.96
+coh_moevcoxi__primekg_gen_momwwh5r || Family history of asthma or allergies                                                                      0.96
+coh_moevcoxi__primekg_gen_moo8z81m || Red flags for aortic dissection: sudden tearing chest/back pain, neurologic symptoms, pulse difference.    0.96
+coh_mofw3n0v__mendeley_gen_mog6z2e2 || new onset of symptoms after age 50                                                                        0.96
+coh_mofw3n0v__mendeley_gen_mohxulex || No fluctuations of symptoms with time of day                                                              0.96
+coh_moevcoxi__primekg_gen_moohw3ga || who can confirm baseline mental status                                                                     0.93
+coh_moevcoxi__primekg_gen_moohw3ga || use of hearing aids or glasses                                                                             0.93
+
+most common topic words among instances missed by at least half of models
+{'and': 45, 'of': 41, 'or': 41, 'history': 21, 'pain': 17, 'the': 13, 'symptoms': 11, 'are': 8, 'especially': 7, 'eye': 7, 'onset': 7, 'with': 7, 'sudden': 6, 'to': 6, 'whether': 6, 'bleeding': 5, 'for': 5, 'in': 5, 'leg': 5, 'medication': 5, 'progression': 5, 'recent': 5, 'which': 5, 'any': 4, 'baseline': 4}

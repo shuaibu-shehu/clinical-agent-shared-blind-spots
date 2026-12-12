@@ -1,0 +1,18 @@
+consultations 537 | agents 27 | tasks 20 | topic decisions 2386
+                                topic_miss_rate  consultations_with_a_miss  correct_diagnosis_with_a_miss
+definition                                                                                               
+original judge, strict rule               0.177                      0.482                          0.490
+original judge, benchmark rule            0.198                      0.501                          0.510
+second judge, not asked                   0.168                      0.421                          0.443
+second judge, information gap             0.055                      0.182                          0.176
+
+agreement between definitions, topic by topic
+  original judge, strict rule      vs original judge, benchmark rule   agree 0.979
+  original judge, strict rule      vs second judge, not asked          agree 0.888
+  original judge, strict rule      vs second judge, information gap    agree 0.869
+  original judge, benchmark rule   vs second judge, not asked          agree 0.906
+  original judge, benchmark rule   vs second judge, information gap    agree 0.849
+  second judge, not asked          vs second judge, information gap    agree 0.886
+
+of the original judge's strict misses, the second judge calls an information gap: 0.286
+of the second judge's information gaps, the original judge calls a strict miss: 0.924

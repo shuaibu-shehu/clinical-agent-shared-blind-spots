@@ -1,0 +1,91 @@
+====================================================================================================
+A. DIFFERENT SIMULATED PATIENTS (patient_simulator_grid, plus the leaderboard run with gpt-5.4-mini)
+agents 8: claude-opus-5, claude-opus-5-5, claude-sonnet-5, gemini-3.7-flash, gemini-3.8-flash, gpt-5.6-sol, gpt-6-astra, grok-4.7
+simulated patients 11 | tasks 50 | consultations 4381 (grid 3981, leaderboard 400) | judge models {'gpt-5.4-mini': 4381}
+
+strict miss rate per topic, by simulated patient (mean over agents), and consultations with any strict miss
+                            topic_miss_rate  any_miss  diag_correct  judge_rule_topic_miss_rate
+condition                                                                                      
+claude-opus-4-6                       0.152     0.397         0.829                       0.177
+claude-haiku-4-5                      0.156     0.395         0.825                       0.180
+gpt-5.5                               0.158     0.405         0.820                       0.173
+grok-4.5                              0.160     0.440         0.812                       0.173
+gemini-3.5-flash                      0.164     0.395         0.834                       0.179
+claude-sonnet-5                       0.166     0.425         0.818                       0.188
+gemini-3.8-flash                      0.167     0.411         0.831                       0.187
+gpt-5.4                               0.169     0.405         0.812                       0.182
+gpt-6-astra                           0.169     0.432         0.820                       0.190
+gpt-5.4-mini (leaderboard)            0.183     0.482         0.805                       0.203
+grok-4.7                              0.188     0.447         0.779                       0.202
+
+matrix: 214 topic instances x 88 runs (agent x simulated patient); 300 within-task shuffles
+
+pairs of runs, by category (setting = simulated patient)
+                                                pairs    phi  shuffle_mean  shuffle_p99  rescue
+same agent, different setting                     440  0.489         0.144        0.152   0.424
+same developer, other agent, same setting          55  0.444         0.138        0.161   0.460
+same developer, other agent, different setting    550  0.444         0.137        0.144   0.460
+different developers, same setting                253  0.392         0.122        0.131   0.493
+different developers, different setting          2530  0.378         0.119        0.123   0.504
+
+different developers, same simulated patient, one row per simulated patient
+                            pairs    phi  shuffle_mean  shuffle_p99  rescue
+claude-haiku-4-5               23  0.399         0.126        0.166   0.495
+claude-opus-4-6                23  0.375         0.127        0.164   0.516
+claude-sonnet-5                23  0.415         0.129        0.157   0.469
+gemini-3.5-flash               23  0.368         0.125        0.158   0.510
+gemini-3.8-flash               23  0.354         0.117        0.156   0.523
+gpt-5.4                        23  0.387         0.132        0.165   0.496
+gpt-5.4-mini (leaderboard)     23  0.416         0.105        0.139   0.465
+gpt-5.5                        23  0.381         0.116        0.151   0.504
+gpt-6-astra                    23  0.373         0.118        0.150   0.511
+grok-4.5                       23  0.424         0.111        0.143   0.470
+grok-4.7                       23  0.417         0.142        0.176   0.460
+
+same comparison under the judge rule (volunteered topics count as missed)
+                                                pairs    phi  shuffle_mean  shuffle_p99  rescue
+same agent, different setting                     440  0.511         0.154        0.162   0.398
+same developer, other agent, same setting          55  0.452         0.146        0.169   0.445
+same developer, other agent, different setting    550  0.449         0.143        0.151   0.448
+different developers, same setting                253  0.389         0.125        0.135   0.483
+different developers, different setting          2530  0.377         0.123        0.126   0.493
+
+====================================================================================================
+B. DIFFERENT STEP LIMITS (step_cap_ablation, plus the leaderboard run with default limits)
+agents 5: claude-opus-5, claude-sonnet-5, gemini-3.8-flash, gpt-6-astra, grok-4.7 | tasks 50 | consultations 1250
+default limits are set per task: {30: 210, 31: 15, 33: 10, 53: 5, 71: 5, 35: 5}
+
+by setting (all 5 agents together)
+                                 consultations  diag_correct  any_strict_miss  topic_miss_rate  mean_turns  mean_steps  at_turn_limit  at_step_limit
+condition                                                                                                                                           
+default limit (leaderboard run)            250         0.816            0.440            0.171       6.824      29.912          0.036          0.444
+default limit                              250         0.804            0.408            0.162       6.836      29.872          0.024          0.412
+45 steps                                   250         0.812            0.380            0.143       7.356      32.768          0.088          0.068
+60 steps                                   250         0.812            0.412            0.157       7.316      32.904          0.108          0.008
+unlimited steps                            250         0.820            0.420            0.163       7.136      32.028          0.092          0.000
+
+topic miss rate (strict) by agent and setting
+condition         default limit (leaderboard run)  default limit  45 steps  60 steps  unlimited steps
+agent                                                                                                
+claude-opus-5                               0.150          0.126     0.112     0.093            0.126
+claude-sonnet-5                             0.168          0.164     0.164     0.164            0.159
+gemini-3.8-flash                            0.238          0.248     0.229     0.280            0.248
+gpt-6-astra                                 0.131          0.117     0.093     0.103            0.121
+grok-4.7                                    0.168          0.154     0.117     0.145            0.159
+
+matrix: 214 topic instances x 25 runs (agent x step setting); 300 within-task shuffles
+                                                pairs    phi  shuffle_mean  shuffle_p99  rescue
+same agent, different setting                      45  0.565         0.157        0.179   0.364
+same developer, other agent, same setting           7  0.474         0.155        0.217   0.445
+same developer, other agent, different setting     18  0.507         0.169        0.204   0.416
+different developers, same setting                 63  0.444         0.129        0.153   0.457
+different developers, different setting           162  0.445         0.130        0.145   0.456
+same agent, same setting, repeat run                5  0.563         0.169        0.250   0.363
+
+====================================================================================================
+C. DID LEADERBOARD CONSULTATIONS END BY HITTING A LIMIT? (all 27 agents, 333 tasks)
+consultations 8897 | at the 10-turn limit 3.5% | at the step limit 35.9% | at either 37.7%
+  with at least one strict miss          n= 4040  at either limit 32.2%  mean turns 6.14
+  with no strict miss                    n= 4857  at either limit 42.2%  mean turns 6.59
+  correct diagnosis with a strict miss   n= 3274  at either limit 29.3%  mean turns 6.15
+strict misses in consultations that hit neither limit: 5222 of 7102 (73.5%)

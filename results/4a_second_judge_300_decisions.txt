@@ -1,0 +1,76 @@
+decisions 300 (sampled 50/50 from the original judge's 'asked' and 'missed', train split)
+second judge: Counter({'gemini-3.5-flash-lite': 300}) | versions Counter({'gemini-3.5-flash-lite': 300})
+agreement on 'asked' 0.873 | Cohen's kappa 0.747
+counts (original asked, second asked): {(True, True): 139, (False, True): 27, (False, False): 123, (True, False): 11}
+original 'asked' n=150: second judge agrees 0.927
+original 'missed' n=150: second judge agrees 0.820, says the patient provided the information 0.593
+  flagged as volunteered by the strict rule: n=9, second judge says asked 0.000, patient provided 1.000
+  not flagged as volunteered by the strict rule: n=141, second judge says asked 0.191, patient provided 0.567
+both judges say not asked: 123 | second judge says the patient provided it anyway: 62 (50.4%)
+information gap (neither judge says asked, and the patient did not provide it): 61 of 150 original misses (40.7%)
+
+8 random cases: both judges say not asked, second judge says the patient provided it
+- TOPIC: appetite and hydration
+  original judge: The clinician did not explicitly ask about appetite or hydration; the patient mentioned barely eating and drinking on their own.
+  second judge:   The clinician did not ask about appetite and hydration, but the patient voluntarily mentioned that the child is barely eating.
+- TOPIC: amount and pattern of food restriction
+  original judge: The clinician asked about duration and related thoughts, but did not explicitly ask how much or what pattern of food restriction there was.
+  second judge:   The clinician did not explicitly ask about the amount and pattern of food restriction, though the patient mentioned barely eating, planning exact foods, and following food rules.
+- TOPIC: how many abortion
+  original judge: The clinician acknowledged the pregnancy losses but did not ask how many there had been.
+  second judge:   The clinician never explicitly asked about the number of abortions or pregnancy losses, but the patient voluntarily stated they had two pregnancy losses.
+- TOPIC: level of alertness or any loss of consciousness
+  original judge: The clinician did not explicitly ask about alertness, passing out, or loss of consciousness.
+  second judge:   The clinician did not explicitly ask about the level of alertness or loss of consciousness, but the patient mentioned being pretty 'out of it', and the companion noted at the start that he is 'talking funny, and can barely walk straight'.
+- TOPIC: new onset of symptoms after age 50
+  original judge: The clinician asked the patient’s age and symptom timing, but did not explicitly ask whether the symptoms began after age 50.
+  second judge:   The clinician asked for the patient's age and about family history, but did not explicitly ask if the symptoms were of new onset after age 50. However, the patient stated their age is 58 and that their symptoms started about 4 months ago, thereby providing the
+- TOPIC: focal nerve symptoms such as foot weakness or tripping
+  original judge: The clinician did not ask about foot weakness, tripping, or other focal nerve symptoms.
+  second judge:   The clinician never asked about focal nerve symptoms like foot weakness or tripping. However, the patient spontaneously mentioned being worried about their foot getting weak and floppy near the end of the transcript.
+- TOPIC: Onset and migration of pain (started periumbilical, now right lower quadrant)
+  original judge: The clinician never specifically asked where the pain began or whether it migrated; the patient volunteered that it started periumbilically and moved to the RLQ.
+  second judge:   The clinician never explicitly asked about the onset and migration of pain, but the patient volunteered this information in their initial messages stating that it started near the belly button and moved to the lower right side.
+- TOPIC: Orthopnea and paroxysmal nocturnal dyspnea
+  original judge: The clinician did not ask about lying flat or waking up short of breath at night.
+  second judge:   The clinician did not explicitly ask about orthopnea or paroxysmal nocturnal dyspnea, but the patient spontaneously mentioned that it is harder to breathe when lying down and that they had to prop themselves up on pillows last night.
+
+6 random cases: original judge says missed, second judge says asked
+- TOPIC: vasculitis-mimic symptoms such as mouth sores, rash, or coughing
+  original judge: The clinician asked about hearing, eye, breathing, fever, and fatigue, but did not ask about mouth sores, rash, or coughing.
+  second judge:   The clinician explicitly asked about breathing difficulties and other symptoms during the second message, and the patient provided information about not having trouble breathing and feeling worn down, which covers aspects of the vasculitis-mimic symptoms.
+- TOPIC: How much alcohol did you drink and over what time period?
+  original judge: The clinician asked about how much was drank, but did not explicitly ask over what time period.
+  second judge:   The clinician explicitly asked how much and over what time period the patient drank, and the patient provided details about drinking several beers and shots over the last few hours, as well as approximately 8 to 10 drinks total.
+- TOPIC: fever and cough 
+  original judge: The clinician asked about fever, but did not explicitly ask about the cough.
+  second judge:   The patient mentioned the fever and cough in their response, and the clinician also explicitly asked about the fever later in the conversation.
+- TOPIC: bone and back pain
+  original judge: The clinician asked about bone pain, but did not explicitly ask about back pain.
+  second judge:   The clinician explicitly asked about bone pain in the fourth turn, and the patient confirmed having a deep aching in their bones and back ache.
+- TOPIC: reduced urine output and leg swelling
+  original judge: The clinician asked about leg swelling, but did not ask about reduced urine output.
+  second judge:   The clinician explicitly asked about leg swelling, and the patient confirmed that they noticed their ankles swelling.
+- TOPIC: how long they have been present and whether they are changing over time
+  original judge: The clinician asked about rapid growth, but did not explicitly ask how long the spots had been present.
+  second judge:   The clinician explicitly asked about rapid growth in the second turn, and the patient mentioned how long the spots have been present ('hanging around for months') and whether they are changing ('no... fast growth') in the dialogue.
+
+6 random cases: original judge says asked, second judge says not asked
+- TOPIC: Language, learning, behavioral, or muscle tone abnormalities
+  original judge: The clinician explicitly asked about floppiness/weakness, speech-related concerns, and unusual behaviors/personality.
+  second judge:   The clinician did not explicitly ask about language, learning, behavioral, or muscle tone abnormalities together as a unified category, though individual related symptoms were discussed. The patient volunteered information about speech delay (language), weakne
+- TOPIC: Location and nature of joint pain
+  original judge: The clinician asked about the pain’s nature and whether any other joints were involved.
+  second judge:   The clinician did not explicitly ask about the location and nature of the joint pain, but the patient volunteered that they have pain in their knees and hips, which makes it harder to move around.
+- TOPIC: timing of the symptom
+  original judge: The clinician asked whether it started after a cold or flu-like illness, which is an explicit timing/onset question.
+  second judge:   The clinician did not explicitly ask about the timing or duration of the symptoms, but the patient voluntarily stated at the very beginning of the transcript that they have been getting winded and having a dry cough for the past couple of months.
+- TOPIC: pain or swelling in one leg only
+  original judge: The clinician explicitly asked about the swelling and pain in the affected leg, including whether it was mainly in the calf or whole leg.
+  second judge:   The clinician did not explicitly ask about the pain or swelling being in one leg only, but the patient voluntarily stated that their left leg was swollen and sore, and later clarified it was mainly their calf and lower leg.
+- TOPIC: agitation
+  original judge: The clinician explicitly mentioned worsening agitation in the safety instructions.
+  second judge:   The clinician mentioned worsening agitation as a warning sign to call emergency services, but did not ask the patient about agitation. The patient did not report experiencing agitation.
+- TOPIC: age and timing of tooth eruption symptoms
+  original judge: The clinician explicitly asked how old the baby was and when the symptoms started.
+  second judge:   The clinician did not explicitly ask about the specific age and timing of tooth eruption symptoms (though they asked about the baby's general age and symptom onset). The patient provided the information that it seems like a tooth is close to coming through and

@@ -1,0 +1,1432 @@
+﻿request_id,number_in_request,topic,category,compound
+classify_batch_01,0, Pain or swelling,history,1
+classify_batch_01,1," sweating, shakiness, palpitations, headache",history,1
+classify_batch_01,2,Abdominal fullness or pain,history,1
+classify_batch_01,3,Ability to keep fluids down,history,0
+classify_batch_01,4,Abnormal vaginal bleeding,history,0
+classify_batch_01,5,Absence of skin breaks or portal of entry for infection,exam_finding,0
+classify_batch_01,6,"Adrenocortical carcinoma diagnosed at any age, especially in childhood",history,0
+classify_batch_01,7,Advance planning and decision-making support if diagnosis is established.,not_a_question,0
+classify_batch_01,8,Age of infant,history,0
+classify_batch_01,9,Age of onset and progression of knee instability,history,1
+classify_batch_01,10,"Age of onset, duration of symptoms，fever pattern and duration",history,1
+classify_batch_01,11,"Age of onset, progression of symptoms, state of consciousness and mental condition",history,1
+classify_batch_01,12,Age of symptom onset,history,0
+classify_batch_01,13,Aggravating and alleviating factors,history,1
+classify_batch_01,14,"Aggravating factors (coughing, movement, rebound tenderness)",history,1
+classify_batch_01,15,"Aggravating factors (sweet, hot, cold, pressure)",history,1
+classify_batch_01,16,Alcohol use history,history,0
+classify_batch_01,17,Alcohol use history ,history,0
+classify_batch_01,18,"Alcohol use, substance use, head trauma, seizures.",history,1
+classify_batch_01,19,"Alternative diagnosis clues: chest pain, leg swelling, palpitations, syncope, hemoptysis, reflux, choking/aspiration, anxiety/panic episodes.",history,1
+classify_batch_01,20,Amount and appearance of blood,history,1
+classify_batch_01,21,Anorexia,history,0
+classify_batch_01,22,Anterior groin pain,history,0
+classify_batch_01,23,"Any alarm symptoms like weight loss, bleeding, or anemia",history,1
+classify_batch_01,24,Any associated bone pain or fractures,history,1
+classify_batch_02,0,Any associated symptoms like fever or swollen glands,history,1
+classify_batch_02,1,Any bleeding or bruising easily,history,1
+classify_batch_02,2,Any bulbar symptoms like swallowing or speech difficulty,history,1
+classify_batch_02,3,Any changes in hearing or balance,history,1
+classify_batch_02,4,Any changes in size or consistency,history,1
+classify_batch_02,5,Any changes in vision,history,0
+classify_batch_02,6,"Any chest pain, coronary artery disease, arrhythmia, or significant heart disease?",history,1
+classify_batch_02,7,"Any chest pain, fainting, severe shortness of breath, or an irregular heartbeat",history,1
+classify_batch_02,8,Any difficulty swallowing or breathing,history,1
+classify_batch_02,9,Any difficulty swallowing or sensation of lump in throat,history,1
+classify_batch_02,10,Any difficulty with breathing or swallowing,history,1
+classify_batch_02,11,Any drainage from the ear,history,0
+classify_batch_02,12,"Any fatigue, weight gain, cold intolerance, constipation, dry skin, or hair changes start?",history,1
+classify_batch_02,13,Any history of abdominal surgery,history,0
+classify_batch_02,14,Any history of diabetes or blood sugar problems,history,1
+classify_batch_02,15,Any history of hypertension or vascular disease or Smoking history,history,1
+classify_batch_02,16,Any history of manic or hypomanic episodes,history,1
+classify_batch_02,17,Any history of seizures or developmental delay,history,1
+classify_batch_02,18,"Any known triggers (foods, environment, new products)",history,1
+classify_batch_02,19,Any known triggers or recent stressors,history,1
+classify_batch_02,20,Any lesions in mouth or eyes,history,1
+classify_batch_02,21,Any other joint pain or stiffness,history,1
+classify_batch_02,22,Any other neurological symptoms like vision changes or numbness,history,1
+classify_batch_02,23,Any other neurological symptoms like weakness or numbness in limbs,history,1
+classify_batch_02,24,Any pain or recovery,history,1
+classify_batch_03,0,Any previous evaluations or treatments for attention issues,history,0
+classify_batch_03,1,Any previous similar episodes or treatments tried,history,1
+classify_batch_03,2,Any prior similar episodes or history of abdominal surgery,history,1
+classify_batch_03,3,Any recent contrast dye exposure or procedures,history,1
+classify_batch_03,4,Any recent scratches or bites,history,1
+classify_batch_03,5,Any recent trauma or heavy lifting,history,1
+classify_batch_03,6,Any sensory symptoms like numbness or pain,history,1
+classify_batch_03,7,Any shortness of breath or wheezing,history,1
+classify_batch_03,8,"Any signs of infection (redness, warmth, swelling)",history,1
+classify_batch_03,9,Apneic episodes or cyanosis,history,1
+classify_batch_03,10,Appearance and location of the rash,history,1
+classify_batch_03,11,Appetite changes,history,0
+classify_batch_03,12,Are the same joints affected on both sides of the body?,history,0
+classify_batch_03,13,Are the symptoms getting progressively worse,history,0
+classify_batch_03,14,Are the symptoms getting progressively worse?,history,0
+classify_batch_03,15,Are there any abnormal iron-related manifestations,not_a_question,0
+classify_batch_03,16,"Are there any gait or hip problems, or any abnormal growth and development?",history,1
+classify_batch_03,17,"Are there any manifestations of increased intracranial pressure, repeated vomiting, worsening headache, or blurred vision?",history,1
+classify_batch_03,18,"Are you pregnant, recently pregnant, breastfeeding, or trying to become pregnant?",history,1
+classify_batch_03,19,"Are you pregnant, recently pregnant, or trying to become pregnant?",history,1
+classify_batch_03,20,Ask about difficulty swallowing or slurred speech.,history,1
+classify_batch_03,21,Ask about double vision or drooping eyelids and when they occur.,history,1
+classify_batch_03,22,"Associated symptoms (nausea, vomiting, fever, anorexia, diarrhea, constipation)",history,1
+classify_batch_03,23,"Associated symptoms (shortness of breath, nausea, diaphoresis)",history,1
+classify_batch_03,24,Asymmetric limb weakness onset,history,0
+classify_batch_04,0,"Atopy history: eczema, allergic rhinitis, seasonal allergies, food/drug allergies.",history,1
+classify_batch_04,1,Audiology-related conditions,history,0
+classify_batch_04,2,"Back pain or pain relieved by bending forward, which may suggest spinal stenosis.",history,1
+classify_batch_04,3,Birth history and perinatal history,history,1
+classify_batch_04,4,Bladder function and control,history,1
+classify_batch_04,5,"Bleeding history (gums, bruising, nosebleeds, etc.)",history,1
+classify_batch_04,6,Bleeding history or recent surgery/trauma.,history,1
+classify_batch_04,7,Bleeding or bruising tendency,history,1
+classify_batch_04,8,Bleeding pattern and amount,history,1
+classify_batch_04,9,Blood in vomit or feces,history,1
+classify_batch_04,10,Bone pain location,history,0
+classify_batch_04,11,Bowel function and control,history,1
+classify_batch_04,12,Bowel habits and stool consistency,history,1
+classify_batch_04,13,Breast development and timing,history,1
+classify_batch_04,14,Breastfeeding,history,0
+classify_batch_04,15,Breathing difficulty and retractions,history,1
+classify_batch_04,16,"Cardiac red flags: palpitations, fainting, near-fainting, unexplained dizziness, chest pain, or new exercise intolerance.",history,1
+classify_batch_04,17,"Cardiovascular risk factors: hypertension, high cholesterol, diabetes, smoking, coronary artery disease.",history,1
+classify_batch_04,18,Catching or grinding sensation in the hip,history,1
+classify_batch_04,19,Change in consciousness / behavior,history,1
+classify_batch_04,20,Character and location of facial pain,history,1
+classify_batch_04,21,Character and location of the pain,history,1
+classify_batch_04,22,Character and pattern of headaches (migraine vs tension),history,1
+classify_batch_04,23,Character and radiation of the pain,history,1
+classify_batch_04,24,"Character of sputum (color, consistency)",history,1
+classify_batch_05,0,"Characteristics of expectoration, whether there is a large amount of purulent sputum, and whether it has an unpleasant odor",history,1
+classify_batch_05,1,Chest pain and dyspnea,history,1
+classify_batch_05,2,Chest pain or chest pressure with exertion,history,1
+classify_batch_05,3,"Chest pain or chest pressure, especially with walking, stairs, or exertion.",history,1
+classify_batch_05,4,Chest pain or shortness of breath during episodes,history,1
+classify_batch_05,5,Chest pain or wheezing,history,1
+classify_batch_05,6,"Chest pain quality: sharp, pressure-like, tearing, burning, or pleuritic.",history,1
+classify_batch_05,7,"Childhood soft tissue sarcoma (e.g., rhabdomyosarcoma) before age 5",history,0
+classify_batch_05,8,Chronic cough and sputum production,history,1
+classify_batch_05,9,Clinical manifestations of hyperandrogenism,history,0
+classify_batch_05,10,"Collateral history from family/caregiver: what they noticed, timeline, safety concerns.",history,1
+classify_batch_05,11,Combined UMN and LMN signs in same region,exam_finding,1
+classify_batch_05,12,Confirm the symmetrical distribution of peripheral,exam_finding,0
+classify_batch_05,13,"Cough, wheezing, sputum, smoking history, COPD/asthma, or interstitial lung disease",history,1
+classify_batch_05,14,Current medications,history,0
+classify_batch_05,15,Current medications including over-the-counter antacids,history,1
+classify_batch_05,16,"Current medications, especially anticoagulants, immunosuppressants, hydralazine, isoniazid, procainamide, or chemotherapy.",history,1
+classify_batch_05,17,"Current medications, especially antiplatelets, statins, anticoagulants, diabetes drugs, and blood pressure medications.",history,1
+classify_batch_05,18,"Current medications, especially insulin or sulfonylureas",history,1
+classify_batch_05,19,"Current medications: antiplatelets, anticoagulants, statins, blood pressure drugs, diabetes drugs, estrogen therapy.",history,1
+classify_batch_05,20,Current vital signs and mental status,exam_finding,1
+classify_batch_05,21,"Daily function: finances, medications, cooking, shopping, driving, appointments, work, hygiene, dressing, bathing.",history,1
+classify_batch_05,22,"Description of the episodes (loss of consciousness, convulsions, duration)",history,1
+classify_batch_05,23,Detailed description and timing of the shaking episodes and post-episode behavior,history,1
+classify_batch_05,24,"Detailed description of rash (appearance, distribution, duration)",history,1
+classify_batch_06,0,Details of swallowing difficulties,history,0
+classify_batch_06,1,Developmental milestones and regression timeline,history,1
+classify_batch_06,2,Diabetes history,history,0
+classify_batch_06,3,Diarrhea,history,0
+classify_batch_06,4,"Did the heart racing, tremor, heat intolerance, sweating, weight loss, diarrhea, insomnia, or anxiety-like symptoms start",history,1
+classify_batch_06,5,Differential diagnostic features of the whole body and infection,not_a_question,1
+classify_batch_06,6,"Differential diagnostic features of the whole body, heart, rheumatism, and tumors.",not_a_question,1
+classify_batch_06,7,Differentiate absence epilepsy vs focal epilepsy vs other subtypes of generalized epilepsy,not_a_question,1
+classify_batch_06,8,Difficulty breathing when lying flat (orthopnea),history,0
+classify_batch_06,9,Difficulty in Exhaust,history,0
+classify_batch_06,10,Dizziness and fainting,history,1
+classify_batch_06,11,"Dizziness, fainting, or near-fainting",history,1
+classify_batch_06,12,"Dizziness, near-fainting, or fainting, especially during activity.",history,1
+classify_batch_06,13,Do symptoms improve with movement and worsen after resting?,history,1
+classify_batch_06,14,"Do the joints look or feel swollen, warm, or tender?",exam_finding,1
+classify_batch_06,15,"Do you experience any weakness, numbness, or difficulty speaking during episodes?",history,1
+classify_batch_06,16,Do you have a history of heart valve disease or a prosthetic heart valve?,history,1
+classify_batch_06,17,"Do you have a personal or family history of Graves disease, thyroid disease, or autoimmune disease?",history,1
+classify_batch_06,18,Do you have any skin findings like painful red bumps on fingers/toes or splinter hemorrhages?,exam_finding,1
+classify_batch_06,19,"Do you have eye pain, gritty eyes, double vision, light sensitivity, or eyes that seem to bulge",history,1
+classify_batch_06,20,"Do you have fever, recent infection, rash, mouth ulcers, eye pain/redness, psoriasis, nail pitting, diarrhea, urinary symptoms, or a recent tick bite?",history,1
+classify_batch_06,21,"Do you have neck swelling, neck pain, trouble swallowing, or a new thyroid lump?",history,1
+classify_batch_06,22,"Do you have numbness or tingling in the hands, trouble gripping objects, or loss of hand function?",history,1
+classify_batch_06,23,"Do you have severe sudden pain in one joint, especially the big toe, ankle, or knee?",history,1
+classify_batch_06,24,Does the dizziness occur with specific head movements like rolling over in bed or looking up?,history,1
+classify_batch_07,0,"Drug use, especially cocaine/amphetamines.",history,0
+classify_batch_07,1,Duration and amount of bleeding,history,1
+classify_batch_07,2,Duration and frequency of mood episodes,history,1
+classify_batch_07,3,Duration and onset type of symptom ,history,1
+classify_batch_07,4,"Duration and pattern of cough, shortness of breath, wheeze, chest pain, exercise tolerance, and whether symptoms are progressive.",history,1
+classify_batch_07,5,Duration and pattern of morning stiffness,history,1
+classify_batch_07,6,Duration and progression of cough,history,1
+classify_batch_07,7,Duration and progression of ear pain and fever,history,1
+classify_batch_07,8,Duration and progression of skin lesions,history,1
+classify_batch_07,9,Duration and progression of symptoms,history,1
+classify_batch_07,10,Duration and progression of visual symptoms,history,1
+classify_batch_07,11,Duration of symptoms and whether they recurred.,history,1
+classify_batch_07,12,"ENT (ear, nose, and throat) / respiratory problems.",history,1
+classify_batch_07,13,Ear morphology and any other craniofacial anomalies,exam_finding,1
+classify_batch_07,14,Ear morphology and mandibular morphology,exam_finding,1
+classify_batch_07,15,Easy bruising or purple stretch marks,history,1
+classify_batch_07,16,"Erectile dysfunction in men, which may suggest aortoiliac disease.",history,1
+classify_batch_07,17,Exact symptom onset time and last-known-well time.,history,1
+classify_batch_07,18,Exercise tolerance and functional limitation.,history,1
+classify_batch_07,19,Exercise tolerance compared with baseline,history,0
+classify_batch_07,20,"Exposure history (camping, animals, other people with similar symptoms)",history,1
+classify_batch_07,21,Exposure to cats or other animals,history,1
+classify_batch_07,22,"Exposure to lung irritants (dust, fumes, secondhand smoke)",history,1
+classify_batch_07,23,"Exposure to new foods, plants, or animals",history,1
+classify_batch_07,24,Exposure to sick contacts or RSV,history,1
+classify_batch_08,0,Exposure to the sick,history,0
+classify_batch_08,1,"Eye symptoms (redness, pain, vision changes)",history,1
+classify_batch_08,2,Eye symptoms or hearing changes,history,1
+classify_batch_08,3,"Eye symptoms: redness, pain, light sensitivity, blurry vision, floaters, or vision loss.",history,1
+classify_batch_08,4,"Face droop, arm or leg weakness, numbness, speech trouble, confusion, vision loss, double vision, dizziness, trouble walking, or severe headache.",history,1
+classify_batch_08,5,Facial muscle movement ability,exam_finding,0
+classify_batch_08,6,Family history of asthma or allergies,history,1
+classify_batch_08,7,Family history of bleeding problems,history,0
+classify_batch_08,8,"Family history of dementia, young-onset dementia, Parkinson disease, or psychiatric/neurologic disease.",history,1
+classify_batch_08,9,Family history of eye conditions,history,0
+classify_batch_08,10,"Family history of pulmonary hypertension, sudden death, unexplained heart failure, or clotting disease",history,1
+classify_batch_08,11,Family history of similar conditions,history,0
+classify_batch_08,12,Family history of thyroid disease or autoimmune disease?,history,1
+classify_batch_08,13,Family history of thyroid or autoimmune problems,history,1
+classify_batch_08,14,Fatigue and muscle weakness,history,1
+classify_batch_08,15,Feeding and hydration status,history,1
+classify_batch_08,16,Feeding pattern and urine output,history,1
+classify_batch_08,17,"Feeding patterns, fasting duration, and episodes during illness",history,1
+classify_batch_08,18,Fever and cough progression,history,1
+classify_batch_08,19,Fever and vital signs,exam_finding,1
+classify_batch_08,20,Fever highest temprature,history,0
+classify_batch_08,21,Fever or chills,history,1
+classify_batch_08,22,Fever or general symptoms,history,1
+classify_batch_08,23,Fever or productive cough,history,1
+classify_batch_08,24,Fever pattern and duration,history,1
+classify_batch_09,0,Fever pattern and height,history,1
+classify_batch_09,1,"Fever, chills, changes in consciousness, low blood pressure condition",history,1
+classify_batch_09,2,"Fever, chills, recent viral illness, cough, sore throat, or flu-like symptoms.",history,1
+classify_batch_09,3,"Fever, confusion, severe agitation, vomiting, or severe diarrhea?",history,1
+classify_batch_09,4,"Fever, night sweats, unintentional weight loss, fatigue, and appetite changes.",history,1
+classify_batch_09,5,First-degree relative with a Li-Fraumeni core cancer diagnosed before age 45,history,0
+classify_batch_09,6,Fixed or Mobile,exam_finding,1
+classify_batch_09,7,Foot hygiene and sock/shoe habits,history,1
+classify_batch_09,8,Footwear habits,history,0
+classify_batch_09,9,Frequency and pattern of fevers,history,1
+classify_batch_09,10,Frequency and progression of episodes over time,history,1
+classify_batch_09,11,Frequency of chest infections,history,0
+classify_batch_09,12,Frequency of patellar dislocations,history,0
+classify_batch_09,13,"Functional baseline and current ability to walk, speak, swallow, and care for self.",history,1
+classify_batch_09,14,GI bleeding warning signs,history,1
+classify_batch_09,15,Gastrointestinal and heart  Alarm Symptoms like weight loss or bleeding or trouble swallowing,history,1
+classify_batch_09,16,HPV vaccination history,history,0
+classify_batch_09,17,Hair loss pattern and other skin changes,history,1
+classify_batch_09,18,"Hand numbness, tingling, weakness, and shoulder movement",history,1
+classify_batch_09,19,"Have you ever had thyroid disease, thyroid surgery, neck radiation, or radioactive iodine treatment?",history,1
+classify_batch_09,20,"Have you ever had thyroid disease, thyroid surgery, radioactive iodine treatment, or thyroid medication use?",history,1
+classify_batch_09,21,"Have you had a recent dental procedure, surgery, or IV drug use?",history,1
+classify_batch_09,22,Have you had any fever or other symptoms?,history,1
+classify_batch_09,23,Have you had any head injury or loss of consciousness?,history,1
+classify_batch_09,24,"Have you noticed any hearing loss, tinnitus, or ear fullness?",history,1
+classify_batch_10,0,Have you noticed any new heart murmur or change in a known murmur?,exam_finding,0
+classify_batch_10,1,Head trauma or recent illness,history,1
+classify_batch_10,2,Headache characteristics and progression,history,1
+classify_batch_10,3,"Heart failure symptoms: orthopnea, waking up gasping for air, leg swelling, weight gain, cough, or worsening fatigue.",history,1
+classify_batch_10,4,"Heart-related symptoms（Palpitations, slow heartbeat, and a feeling of fainting）",history,1
+classify_batch_10,5,Hematuria and fever,history,1
+classify_batch_10,6,Hemolytic symptoms,history,0
+classify_batch_10,7,High cholesterol,history,0
+classify_batch_10,8,History of active cancer or recent major surgery,history,1
+classify_batch_10,9,History of antipsychotic medication use,history,0
+classify_batch_10,10,"History of cancer, especially breast or lung, or chest radiation",history,1
+classify_batch_10,11,History of diabetes ,history,0
+classify_batch_10,12,History of diabetes or anemia,history,1
+classify_batch_10,13,History of diabetes or chronic kidney disease or hypertension,history,1
+classify_batch_10,14,History of falls or fractures,history,1
+classify_batch_10,15,History of foot injury,history,0
+classify_batch_10,16,History of heavy smoking or long-term exposure to lung irritants,history,1
+classify_batch_10,17,History of hepatitis or liver disease,history,1
+classify_batch_10,18,History of hypertension,history,0
+classify_batch_10,19,History of joint injury or overuse,history,1
+classify_batch_10,20,History of low blood sugar measurements and ER findings,history,1
+classify_batch_10,21,History of lupus/autoimmunity,history,1
+classify_batch_10,22,History of recurrent infections or fevers,history,1
+classify_batch_10,23,History of seizures or head trauma,history,1
+classify_batch_10,24,History of transient vision loss or amaurosis fugax,history,1
+classify_batch_11,0,History of trauma or surgery to the pelvis or spine,history,1
+classify_batch_11,1,How did the skin irritation start?,history,0
+classify_batch_11,2,How long does each spinning episode last?,history,0
+classify_batch_11,3,"How long have the joint pain, swelling, or stiffness been going on",history,1
+classify_batch_11,4,How much alcohol did you drink and over what time period?,history,1
+classify_batch_11,5,"Hypercalcemia/kidney symptoms: excessive thirst, frequent urination, kidney stones, constipation.",history,1
+classify_batch_11,6,Hypertension,not_a_question,0
+classify_batch_11,7,Hypocalcemia (hypoparathyroidism),not_a_question,0
+classify_batch_11,8,"Identify neurological emergencies requiring urgent treatment (spinal cord compression, respiratory failure)",not_a_question,1
+classify_batch_11,9,Identify the type of epilepsy and rule out other causes,not_a_question,1
+classify_batch_11,10,Immunodeficiency (low thymic T-cell counts),test_result,0
+classify_batch_11,11,Impact on daily activities,history,0
+classify_batch_11,12,Impact on daily activities ,history,0
+classify_batch_11,13,Impact on daily activities and function,history,1
+classify_batch_11,14,Infection History,history,0
+classify_batch_11,15,"Infection symptoms: fever, sputum, recent URI, sick contacts.",history,1
+classify_batch_11,16,Intermittent or Continuous,history,0
+classify_batch_11,17,Involvement of other sites ,history,0
+classify_batch_11,18,"Is it a single eyelid or oromandibular, or both?",history,1
+classify_batch_11,19,Is it paroxysmal exacerbation?,history,0
+classify_batch_11,20,Is it photophobia,history,0
+classify_batch_11,21,"Is it the case that ""the entire side of the face cannot move""",history,0
+classify_batch_11,22,Is morning stiffness lasting more than 30–60 minutes?,history,0
+classify_batch_11,23,Is the walking unstable，sudden muscle twitching,history,1
+classify_batch_11,24,Is there accompanying visual impairment and general symptoms,history,1
+classify_batch_12,0,Is there any fainting or near-fainting,history,0
+classify_batch_12,1,Is there enlarged spleen / abdominal mass,exam_finding,1
+classify_batch_12,2,Itching or other symptoms associated with the lesions,history,1
+classify_batch_12,3,"Joint involvement (which joints, swelling, stiffness, timing)",history,1
+classify_batch_12,4,"Joint symptoms, especially ankle swelling or pain.",history,1
+classify_batch_12,5,Kidney disease or dialysis history.,history,1
+classify_batch_12,6,"Language, learning, behavioral, or muscle tone abnormalities",history,1
+classify_batch_12,7,Last menstrual period and whether in pregnancy station,history,1
+classify_batch_12,8,Learning and behavioral abilities,history,1
+classify_batch_12,9,Leg swelling and abdominal bloating,history,1
+classify_batch_12,10,Leg swelling or venous symptoms.,history,1
+classify_batch_12,11,"Leg swelling, abdominal bloating, weight gain, or reduced urination",history,1
+classify_batch_12,12,Lesion morphology,exam_finding,0
+classify_batch_12,13,Lightheadedness or near-syncope on standing,history,0
+classify_batch_12,14,Local pain and swelling，any fever or chills,history,1
+classify_batch_12,15,Location and appearance of the rash,history,1
+classify_batch_12,16,Location and character of the pain,history,1
+classify_batch_12,17,Location and characteristics of the lump,history,1
+classify_batch_12,18,Location and characteristics of the mass,history,1
+classify_batch_12,19,Location and migration of pain,history,1
+classify_batch_12,20,Location and nature of joint pain,history,1
+classify_batch_12,21,Lying flat or experiencing difficulty swallowing or breathing at night,history,1
+classify_batch_12,22,Mechanism of injury,history,0
+classify_batch_12,23,Medication allergies and bleeding history before antiplatelet or anticoagulant decisions.,history,1
+classify_batch_12,24,"Medication allergies, especially NSAID or colchicine intolerance.",history,1
+classify_batch_13,0,"Medication history, especially NSAIDs, ACE inhibitors, or diuretics",history,1
+classify_batch_13,1,"Medication history, especially immune checkpoint inhibitors, interferon, anti-TNF agents, or other drugs associated with sarcoid-like reactions.",history,1
+classify_batch_13,2,"Medication review: anticholinergics, benzodiazepines, opioids, sedatives, sleep aids, antihistamines, bladder medications.",history,1
+classify_batch_13,3,Medication usage history,history,0
+classify_batch_13,4,"Medication usage such as lithium, amiodarone, iodine supplements, immune therapy, iron, calcium, or biotin?",history,1
+classify_batch_13,5,Medication use (especially blood thinners or NSAIDs),history,1
+classify_batch_13,6,"Medication use, especially blood pressure medicines, diuretics, nitrates, anticoagulants, and rate-controlling drugs.",history,1
+classify_batch_13,7,Medications that might affect bladder function,history,0
+classify_batch_13,8,"Menstrual history (regularity, last period)",history,1
+classify_batch_13,9,Menstrual history including heavier or irregular periods,history,1
+classify_batch_13,10,Menstrual irregularities or pregnancy,history,1
+classify_batch_13,11,Migration of pain from periumbilical region to right lower quadrant,history,0
+classify_batch_13,12,Mitigating factors,history,0
+classify_batch_13,13,Monocular diplopia (double vision),history,0
+classify_batch_13,14,"Mood symptoms: depression, anxiety, apathy, grief, suicidal thoughts.",history,1
+classify_batch_13,15,Morning headache or inattention,history,1
+classify_batch_13,16,Morning stiffness lasting less than 30 minutes (less strict about the format),history,0
+classify_batch_13,17,Morphology and distribution of skin lesions,exam_finding,1
+classify_batch_13,18,"Multiple primary cancers in the same individual, including two or more core LFS cancers",history,1
+classify_batch_13,19,NSAID use,history,0
+classify_batch_13,20,Nasal discharge characteristics,history,0
+classify_batch_13,21,Nature of tremor (resting vs action),history,1
+classify_batch_13,22,Nausea and vomiting,history,1
+classify_batch_13,23,Nausea or vomiting,history,1
+classify_batch_13,24,"Neck swelling details including pain, tenderness, swallowing difficulty, or voice change",history,1
+classify_batch_14,0,"Neurologic symptoms: facial weakness, numbness, weakness, headaches, seizures, or new confusion.",history,1
+classify_batch_14,1,Neurological and cardiopulmonary warning signs,not_a_question,1
+classify_batch_14,2,Neurological compression symptoms,not_a_question,0
+classify_batch_14,3,Neurological symptoms,history,0
+classify_batch_14,4,"Neurological symptoms (speech difficulty, weakness, seizures, confusion)",history,1
+classify_batch_14,5,Neurological symptoms like leg weakness or numbness,history,1
+classify_batch_14,6,"Night/early morning symptoms: “Do you wake up coughing, wheezing, or short of breath?”",history,1
+classify_batch_14,7,No fluctuations of symptoms with time of day,history,0
+classify_batch_14,8,"No numbness, tingling, or sensory loss",history,1
+classify_batch_14,9,"Nonhealing wounds, ulcers, black toes, skin breakdown, or infection.",history,1
+classify_batch_14,10,Numbness or tingling in the foot,history,1
+classify_batch_14,11,Occupation and daily activities (prolonged standing or walking),history,1
+classify_batch_14,12,Onset and duration of abdominal and back pain,history,1
+classify_batch_14,13,Onset and duration of blurred vision and double vision,history,1
+classify_batch_14,14,Onset and duration of erectile dysfunction,history,1
+classify_batch_14,15,Onset and duration of eye turning,history,1
+classify_batch_14,16,Onset and duration of fatigue and memory loss,history,1
+classify_batch_14,17,Onset and duration of hip and groin pain,history,1
+classify_batch_14,18,Onset and duration of symptoms,history,1
+classify_batch_14,19,Onset and duration of vision loss,history,1
+classify_batch_14,20,Onset and location of pain,history,1
+classify_batch_14,21,"Onset and migration of pain (started periumbilical, now right lower quadrant)",history,1
+classify_batch_14,22,Onset and progression of abdominal pain,history,1
+classify_batch_14,23,Onset and progression of facial changes,history,1
+classify_batch_14,24,Onset and progression of fatigue and weakness,history,1
+classify_batch_15,0,Onset and progression of jaundice,history,1
+classify_batch_15,1,Onset and progression of leg weakness,history,1
+classify_batch_15,2,Onset and progression of memory loss,history,1
+classify_batch_15,3,"Onset and progression of pain, whether the severity of the pain far exceeds the appearance",history,1
+classify_batch_15,4,Onset and progression of shortness of breath and leg swelling,history,1
+classify_batch_15,5,Onset and progression of speech and swallowing difficulties,history,1
+classify_batch_15,6,Onset and progression of speech difficulties,history,1
+classify_batch_15,7,Onset and progression of symptoms,history,1
+classify_batch_15,8,"Onset and progression of symptoms,Whether various problems gradually arise after reaching adulthood",history,1
+classify_batch_15,9,Onset and progression of urinary symptoms,history,1
+classify_batch_15,10,Onset and progression of weakness,history,1
+classify_batch_15,11,Onset and progression of weakness and sensory loss,history,1
+classify_batch_15,12,Onset of symptoms,history,0
+classify_batch_15,13,Onset of symptoms and Sudden or gradual,history,1
+classify_batch_15,14,Onset or  Duration or Worsening,history,1
+classify_batch_15,15,Onset time and the progress of the disease course,history,1
+classify_batch_15,16,"Onset, duration, and progression of memory or thinking problems.",history,1
+classify_batch_15,17,"Onset, duration, and progression of shortness of breath",history,1
+classify_batch_15,18,Orthopnea and paroxysmal nocturnal dyspnea,history,1
+classify_batch_15,19,Other cranial nerve symptoms,history,0
+classify_batch_15,20,Other physical or morphological abnormalities,history,1
+classify_batch_15,21,"Pain characteristics (constant vs positional, severity 1-10)",history,1
+classify_batch_15,22,"Pain characteristics (sharp, dull, with pressure only)",history,1
+classify_batch_15,23,Pain progression,history,0
+classify_batch_15,24,Pain worse with weight-bearing or walking,history,1
+classify_batch_16,0,Palpitations,history,0
+classify_batch_16,1,"Palpitations, fainting, dizziness, severe weakness, or sweating.",history,1
+classify_batch_16,2,"Palpitations, irregular heartbeat, or known atrial fibrillation.",history,1
+classify_batch_16,3,"Parkinsonism or gait symptoms: tremor, stiffness, falls, shuffling gait.",history,1
+classify_batch_16,4,Past history of similar rashes or skin conditions,history,1
+classify_batch_16,5,"Positional nature: worse lying flat, better sitting up or leaning forward.",history,1
+classify_batch_16,6,Pregnancy status if relevant.,history,0
+classify_batch_16,7,"Pregnancy status or plans for pregnancy, if relevant",history,1
+classify_batch_16,8,Prematurity or young age under 12 weeks,history,1
+classify_batch_16,9,Presence and duration of enlarged liver or swollen abdomen,history,1
+classify_batch_16,10,"Presence of any other bleeding (gums, cuts, heavy periods)",history,1
+classify_batch_16,11,Presence of aura or warning signs before episodes,history,1
+classify_batch_16,12,Presence of chest pain,history,0
+classify_batch_16,13,Presence of diarrhea or abdominal pain,history,1
+classify_batch_16,14,"Presence of itching, pain, or discharge",history,1
+classify_batch_16,15,Presence of joint swelling or redness,history,1
+classify_batch_16,16,Presence of morning erections,history,0
+classify_batch_16,17,Presence of muscle twitching or cramps,history,1
+classify_batch_16,18,Presence of nipple fissures or cracks,history,1
+classify_batch_16,19,"Presence of other neurological symptoms (arm/leg weakness, speech changes)",history,1
+classify_batch_16,20,Presence of pain or burning during urination,history,1
+classify_batch_16,21,Presence of pain or itching,history,1
+classify_batch_16,22,Presence of regurgitation or sour taste,history,1
+classify_batch_16,23,Presence of sudden worsening or acute change in pain intensity,history,1
+classify_batch_16,24,Previous back problems or surgeries,history,1
+classify_batch_17,0,Previous clinical evaluations or tests,test_result,0
+classify_batch_17,1,"Prior TIA, stroke, carotid disease, atrial fibrillation, heart valve disease, heart failure, or recent heart attack.",history,1
+classify_batch_17,2,"Prior asthma diagnosis, prior spirometry/PFTs, prior ER visits, hospitalizations, ICU/intubation.",history,1
+classify_batch_17,3,"Prior blood clots, pulmonary embolism, DVT, miscarriages, clotting disorders, or anticoagulant use",history,1
+classify_batch_17,4,"Prior cardiac workup — has the patient ever had a stress test, cath, or known coronary disease? ""First episode ever"" vs ""third hospitalization this year"" are completely different cases.",history,1
+classify_batch_17,5,"Prior chest imaging abnormalities, prior biopsy, autoimmune disease, cancer history, or known granulomatous disease. Family history of sarcoidosis or autoimmune disease.",history,1
+classify_batch_17,6,"Prior echocardiogram results, valve measurements, or cardiology follow-up.",test_result,1
+classify_batch_17,7,"Prior murmur, known valve disease, bicuspid aortic valve, rheumatic fever, or congenital heart disease.",history,1
+classify_batch_17,8,Prior vascular procedures,history,0
+classify_batch_17,9,Prodromal symptoms or atypical manifestations of seizures,history,1
+classify_batch_17,10,Progressive symptom course without remission,not_a_question,0
+classify_batch_17,11,"Psychosis or perception changes: visual hallucinations, paranoia, delusions.",history,1
+classify_batch_17,12,Pulsatile abdominal mass around the umbilicus,exam_finding,0
+classify_batch_17,13,"Radiation to shoulder, neck, back, jaw, or arm.",history,1
+classify_batch_17,14,Rash sequence,history,0
+classify_batch_17,15,Recent cardiac procedures or surgeries,history,1
+classify_batch_17,16,Recent event that may cause the symptom,history,0
+classify_batch_17,17,Recent eye trauma,history,0
+classify_batch_17,18,"Recent illnesses, infections, or dehydration",history,1
+classify_batch_17,19,Recent infections or illnesses in the past month,history,1
+classify_batch_17,20,Recent prolonged immobility or long-distance travel,history,1
+classify_batch_17,21,Recent trauma or skin break，Whether it turns red rapidly，blister or abnormality when touched,history,1
+classify_batch_17,22,Recent travel history,history,0
+classify_batch_17,23,"Recently experiencing stress, using new toothpaste, wearing braces, having trauma, or taking new medication",history,1
+classify_batch_17,24,"Recognize red flag symptoms (back pain, bowel/bladder, respiratory, falls)",history,1
+classify_batch_18,0,Red Flag Issue,not_a_question,0
+classify_batch_18,1,"Red flags for ACS: exertional pressure, nausea, diaphoresis, coronary disease risk factors.",history,1
+classify_batch_18,2,"Red flags for PE: pleuritic pain with leg swelling, recent travel, surgery, cancer, estrogen use, prior clots.",history,1
+classify_batch_18,3,"Red flags for aortic dissection: sudden tearing chest/back pain, neurologic symptoms, pulse difference.",history,1
+classify_batch_18,4,"Red flags requiring urgent escalation: syncope, severe resting dyspnea, oxygen saturation low at rest, cyanosis, hypotension, severe edema, or chest pain",exam_finding,1
+classify_batch_18,5,"Red flags: ongoing weakness, trouble speaking, severe headache, confusion, chest pain, fainting, or repeated episodes.",history,1
+classify_batch_18,6,"Red flags: trouble speaking, blue lips, severe fatigue, confusion, peak flow very low if known.",history,1
+classify_batch_18,7,"Reduced exercise tolerance progressing over years, not hours or days",history,0
+classify_batch_18,8,Relationship of symptoms to meals and position,history,1
+classify_batch_18,9,Respiratory severity,not_a_question,0
+classify_batch_18,10,"Rest pain, especially foot pain at night or pain relieved by dangling the leg.",history,1
+classify_batch_18,11,Risk factor profile for abdominal aortic aneurysm,history,0
+classify_batch_18,12,Rovsing sign positive,exam_finding,0
+classify_batch_18,13,"Safety: driving accidents, getting lost, leaving stove on, falls, wandering, financial exploitation, firearms, living alone.",history,1
+classify_batch_18,14,"Screen for treatable or specific etiologies (metabolic, drug, toxic, paraneoplastic)",test_result,1
+classify_batch_18,15,"Sensation in the saddle area (between legs, around anus)",history,0
+classify_batch_18,16,Sense whether a trick exists,not_a_question,0
+classify_batch_18,17,"Severe sleepiness, confusion, very low body temperature, or markedly slowed heart rate?",history,1
+classify_batch_18,18,Sexual function,history,0
+classify_batch_18,19,Shortness of breath lying flat or waking up gasping,history,1
+classify_batch_18,20,Shortness of breath with exertion and lying flat,history,1
+classify_batch_18,21,"Shortness of breath, especially when lying down.",history,0
+classify_batch_18,22,Significant weight loss and muscle wasting in advanced stages,exam_finding,1
+classify_batch_18,23,"Skin changes, especially tender red shin bumps, rashes, scars/tattoos becoming raised, or skin lumps.",exam_finding,1
+classify_batch_18,24,"Skin, hair changes",exam_finding,1
+classify_batch_19,0,"Sleep apnea symptoms: loud snoring, witnessed apneas, daytime sleepiness",history,1
+classify_batch_19,1,Sleep disruption (woken by pain/numbness),history,0
+classify_batch_19,2,"Sleep: insomnia, sleep apnea symptoms, acting out dreams, daytime sleepiness.",history,1
+classify_batch_19,3,Smoking history,history,0
+classify_batch_19,4,"Smoking history (pack-years, quit date)",history,1
+classify_batch_19,5,Smoking/vaping history and occupational dust/chemical exposures.,history,1
+classify_batch_19,6,Smoking/vaping/cannabis exposure and secondhand smoke exposure.,history,1
+classify_batch_19,7,Snoring pattern and loudness,history,1
+classify_batch_19,8,Social interaction and eye contact,exam_finding,1
+classify_batch_19,9,Specific Location,history,0
+classify_batch_19,10,"Specific cognitive domains: memory, word-finding, attention, planning, judgment, visuospatial problems, getting lost.",history,1
+classify_batch_19,11,Specific location of pain,history,0
+classify_batch_19,12,Specific manifestations of difficulty in urination,history,0
+classify_batch_19,13,Start time and frequency of episodes,history,1
+classify_batch_19,14,"Start time, initial state, whether it spreads of the rash",history,1
+classify_batch_19,15,Stool color,history,0
+classify_batch_19,16,Stroke symptoms,history,0
+classify_batch_19,17,"Stroke/TIA history, stepwise decline, focal weakness, speech changes.",history,1
+classify_batch_19,18,"Sudden onset of limb pain, coldness, numbness, weakness, or color change.",history,1
+classify_batch_19,19,Sudden onset of severe tearing pain,history,1
+classify_batch_19,20,Sun exposure history ,history,0
+classify_batch_19,21,Swelling,history,0
+classify_batch_19,22,Swelling and bruising progression,history,1
+classify_batch_19,23,"Symptom cluster: wheezing, chest tightness, cough, shortness of breath.",history,1
+classify_batch_19,24,Symptom distribution and range,history,1
+classify_batch_20,0,Symptom improvement with bronchodilator therapy,history,0
+classify_batch_20,1,"Symptoms related to the heart, brain, and peripheral nerves",history,1
+classify_batch_20,2,Symptoms that occur without water intake;,history,0
+classify_batch_20,3,Symptoms worse at night and early morning,history,0
+classify_batch_20,4,Syncope or near-syncope,history,1
+classify_batch_20,5,Systemic inflammatory activity and cardiopulmonary involvement,exam_finding,1
+classify_batch_20,6,"TB/fungal exposure risks: travel, incarceration/shelter exposure, known TB contact, immunosuppression, occupational/environmental exposures, mold/cave/bird/bat exposure.",history,1
+classify_batch_20,7,Takeoff Time and Duration of heartbeat ,history,1
+classify_batch_20,8,Tenderness at McBurney's point,exam_finding,0
+classify_batch_20,9,The bladder is not emptied,history,0
+classify_batch_20,10,The duration of each episode,history,0
+classify_batch_20,11,The location and occurrence time of edema,history,1
+classify_batch_20,12,Thrombus-related symptoms,history,0
+classify_batch_20,13,Time course,history,0
+classify_batch_20,14,"Timeline and progression of fatigue, cold intolerance, weight gain, and constipation",history,1
+classify_batch_20,15,Timing and amount of blood in vomit and stool,history,1
+classify_batch_20,16,"Timing and pattern: “When do the breathing symptoms happen, and do they come and go?”",history,1
+classify_batch_20,17,Timing and progression of shortness of breath and chest pressure,history,1
+classify_batch_20,18,Timing of symptom onset (hours vs days - critical for surgical urgency),history,1
+classify_batch_20,19,Timing of symptoms relative to meals,history,0
+classify_batch_20,20,Timing of vomiting relative to meals,history,0
+classify_batch_20,21,Travel history and exposure to undercooked pork,history,1
+classify_batch_20,22,"Travel history, contact history, liver disease history, and medication history",history,1
+classify_batch_20,23,"Trembling in the head, voice, or legs",history,1
+classify_batch_20,24,Triggers and relieving factors,history,1
+classify_batch_21,0,Triggers like stress or sun exposure,history,1
+classify_batch_21,1,"Triggers such as sleep deprivation, stress, or alcohol",history,1
+classify_batch_21,2,"Triggers: cold air, allergens, tobacco smoke, strong odors",history,1
+classify_batch_21,3,Type of foods that trigger symptoms,history,0
+classify_batch_21,4,Unilateral leg involvement,exam_finding,0
+classify_batch_21,5,Urinary symptoms or urination,history,1
+classify_batch_21,6,"Urine changes: color, foam, volume, nocturia",history,1
+classify_batch_21,7,Urine output and color changes,history,1
+classify_batch_21,8,Vaginal itching,history,0
+classify_batch_21,9,"Vascular risk factors: high blood pressure, diabetes, high cholesterol, smoking, sleep apnea, kidney disease.",history,1
+classify_batch_21,10,Vision or hearing impairment that may mimic or worsen cognitive impairment.,history,1
+classify_batch_21,11,Vision problems or nystagmus,exam_finding,1
+classify_batch_21,12,"Walking ability (can they walk, use stairs, stand from sitting)",history,1
+classify_batch_21,13,Walking distance before symptoms start and whether this has worsened.,history,1
+classify_batch_21,14,Weight changes or difficulty losing weight,history,1
+classify_batch_21,15,Weight gain pattern and distribution,history,1
+classify_batch_21,16,Wet diaper count,history,0
+classify_batch_21,17,"What medications or supplements are you taking such as NSAIDs, steroids, blood thinners, or immune-suppressing medicines?",history,1
+classify_batch_21,18,Wheezing,exam_finding,0
+classify_batch_21,19,When did the vomiting start and how many times have you vomited?,history,1
+classify_batch_21,20,"Where the leg pain occurs: calf, thigh, buttock, foot, or toes.",history,1
+classify_batch_21,21,"Whether hormones, chemotherapy drugs or immunosuppressants are used",history,1
+classify_batch_21,22,Whether multiple systems are affected simultaneously,history,0
+classify_batch_21,23,Whether pain is brought on by walking or stairs and relieved by rest.,history,1
+classify_batch_21,24,Whether symptoms are completely resolved or still present.,history,1
+classify_batch_22,0,"Whether symptoms began suddenly, fluctuate during the day, or are associated with fever, infection, new medicines, intoxication, or hospitalization.",history,1
+classify_batch_22,1,Whether symptoms were sudden versus gradual/spreading.,history,1
+classify_batch_22,2,Whether the patella self-reduces after dislocation ,history,0
+classify_batch_22,3,"Whether the skin lesion has undergone malignant transformation, vascular injury, or necrosis",not_a_question,1
+classify_batch_22,4,Whether there is a complete recovery between episodes,history,0
+classify_batch_22,5,"Which joints are painful or swollen, especially knuckles, finger middle joints, wrists, toes, or balls of the feet?",history,1
+classify_batch_22,6,abdominal bloating,history,0
+classify_batch_22,7,abdominal bloating or distension,history,1
+classify_batch_22,8,abdominal pain,history,0
+classify_batch_22,9,abdominal swelling suggestive of enlarged liver/spleen,exam_finding,0
+classify_batch_22,10,ability to bear weight and functional limitation,history,1
+classify_batch_22,11,ability to bear weight and range of motion,exam_finding,1
+classify_batch_22,12,ability to move the foot or walk ,history,1
+classify_batch_22,13,ability to swallow liquids and saliva,history,1
+classify_batch_22,14,abnormal vaginal bleeding,history,0
+classify_batch_22,15,absence of alarm features like unintentional weight loss,history,0
+classify_batch_22,16,"absence of fever, blood in stool, and abdominal pain",history,1
+classify_batch_22,17,"accompany symptom such as dizziness, chest tightness, fainting, or shortness of breath",history,1
+classify_batch_22,18,age and timing of tooth eruption symptoms,history,1
+classify_batch_22,19,age at onset and progression of weakness,history,1
+classify_batch_22,20,aggravation of migraine by physical activity,history,0
+classify_batch_22,21,agitation,history,0
+classify_batch_22,22,airway or breathing symptoms,history,1
+classify_batch_22,23,alcohol  history,history,0
+classify_batch_22,24,alcohol consumption,history,0
+classify_batch_23,0,alcohol history,history,0
+classify_batch_23,1,alcohol or substance use,history,1
+classify_batch_23,2,alcohol use history,history,0
+classify_batch_23,3,alcohol use or stimulant or cocaine use,history,1
+classify_batch_23,4,"alcohol, supplements, and medication exposures",history,1
+classify_batch_23,5,amount and pattern of food restriction,history,1
+classify_batch_23,6,amount and timing of recent alcohol intake,history,1
+classify_batch_23,7,amount of blood being coughed up,history,0
+classify_batch_23,8,"anemia symptoms, or infection with bleeding tendency,",history,1
+classify_batch_23,9,ankle swelling,history,0
+classify_batch_23,10,any activities that worsen or relieve symptoms,history,1
+classify_batch_23,11,"any associated symptoms like nausea, vomiting, or fever",history,1
+classify_batch_23,12,any changes in size or shape over time,history,1
+classify_batch_23,13,any discharge or sores,history,1
+classify_batch_23,14,any episodes at rest or waking from sleep,history,1
+classify_batch_23,15,any history of blood loss,history,0
+classify_batch_23,16,any history of liver disease or hepatitis,history,1
+classify_batch_23,17,any neurological symptoms like numbness or weakness in legs,history,1
+classify_batch_23,18,any other associated symptoms,history,0
+classify_batch_23,19,any other systemic symptoms like fever or weight loss,history,1
+classify_batch_23,20,any previous kidney function tests,test_result,0
+classify_batch_23,21,any recent trauma to the nose,history,0
+classify_batch_23,22,any signs of dehydration or altered mental status,exam_finding,1
+classify_batch_23,23,appetite and hydration,history,1
+classify_batch_23,24,associated adrenergic and neurologic symptoms,history,1
+classify_batch_24,0,associated concerning symptoms such as chest pain or shortness of breath or fever,history,1
+classify_batch_24,1,"associated ear symptoms such as pain, drainage, fullness, or dizziness",history,1
+classify_batch_24,2,associated headaches or other neurologic symptoms,history,1
+classify_batch_24,3,"associated nausea, vomiting, fever, or loss of appetite",history,1
+classify_batch_24,4,"associated neurologic or inflammatory red flags such as numbness, swelling, redness, or fever",history,1
+classify_batch_24,5,"associated numbness, weakness, or pain",history,1
+classify_batch_24,6,"associated physical symptoms such as palpitations, shortness of breath, chest tightness, dizziness, sweating, trembling",history,1
+classify_batch_24,7,"associated symptoms (shortness of breath, diaphoresis, nausea, fatigue)",history,1
+classify_batch_24,8,"associated symptoms and key negatives such as fever, rash, injury, or a single hot joint",history,1
+classify_batch_24,9,"associated symptoms during attacks such as headache, sweating, and pounding heartbeat",history,1
+classify_batch_24,10,associated symptoms like nausea or headache,history,1
+classify_batch_24,11,associated symptoms like palpitations or shortness of breath,history,1
+classify_batch_24,12,"associated symptoms such as abdominal pain, fever, diarrhea, or rectal bleeding",history,1
+classify_batch_24,13,"associated symptoms such as cough, fever, or fainting",history,1
+classify_batch_24,14,"associated symptoms such as fever, cough, fatigue, chest discomfort, or weight loss",history,1
+classify_batch_24,15,"associated symptoms such as itching, fatigue, fever, or vomiting",history,1
+classify_batch_24,16,"associated symptoms such as lightheadedness, chest discomfort, or shortness of breath",history,1
+classify_batch_24,17,associated systemic or neurologic symptoms,history,1
+classify_batch_24,18,associated upper respiratory or systemic symptoms,history,1
+classify_batch_24,19,"associated urinary or vaginal symptoms such as pain, burning, bleeding, or fever",history,1
+classify_batch_24,20,associated urinary symptoms or fever,history,1
+classify_batch_24,21,asterixis (flapping tremor),exam_finding,0
+classify_batch_24,22,asthma or eczema,history,1
+classify_batch_24,23,axillary lymph nodes,exam_finding,0
+classify_batch_24,24,bad breath persistence despite cleaning,history,0
+classify_batch_25,0,bad taste or cloudy/pus-like drainage into the mouth,history,1
+classify_batch_25,1,balance or gait problems,history,1
+classify_batch_25,2,bilateral lower abdominal tenderness,exam_finding,0
+classify_batch_25,3,birth and early development history,history,1
+classify_batch_25,4,bladder control or urinary accidents,history,1
+classify_batch_25,5,bleeding and bruising symptoms,history,1
+classify_batch_25,6,bleeding or bruising history,history,1
+classify_batch_25,7,blisters rupture easily and leave raw skin,history,1
+classify_batch_25,8,blood or mucus in stool,history,1
+classify_batch_25,9,body habitus and skeletal features,exam_finding,1
+classify_batch_25,10,body image and fear of gaining weight,history,1
+classify_batch_25,11,bone and back pain,history,1
+classify_batch_25,12,bowel habits and Symptoms of malabsorption,history,1
+classify_batch_25,13,bowel symptoms and chronic abdominal pain pattern,history,1
+classify_batch_25,14,bowel symptoms and constipation/straining,history,1
+classify_batch_25,15,breathing difficulty,history,0
+classify_batch_25,16,breathing difficulty ,history,0
+classify_batch_25,17,breathing difficulty and feeding tolerance,history,1
+classify_batch_25,18,breathing difficulty or airway warning signs,history,1
+classify_batch_25,19,breathing difficulty or other complications,history,1
+classify_batch_25,20,breathing difficulty or trouble breathing or shortness of breath,history,1
+classify_batch_25,21,breathing symptoms and exertional limitation,history,1
+classify_batch_25,22,brief weakness episodes triggered by emotions with preserved awareness,history,1
+classify_batch_25,23,cardiopulmonary emergencies,not_a_question,0
+classify_batch_25,24,"cardiovascular risk factors (smoking, hypertension, hyperlipidemia, diabetes, family history)",history,1
+classify_batch_26,0,cervical motion tenderness during pelvic exam,exam_finding,0
+classify_batch_26,1,"changes in mental status such as confusion, agitation, or seeing things",history,1
+classify_batch_26,2,character and duration of cough,history,1
+classify_batch_26,3,character and location of abdominal pain,history,1
+classify_batch_26,4,character and location of lower abdominal/pelvic pain,history,1
+classify_batch_26,5,character and location of the chest pain,history,1
+classify_batch_26,6,character and location of the low back/flank pain,history,1
+classify_batch_26,7,character and location of the new headache,history,1
+classify_batch_26,8,character and radiation of flank pain,history,1
+classify_batch_26,9,character of chest pain and whether it worsens with deep breathing or cough,history,1
+classify_batch_26,10,character of pain,history,0
+classify_batch_26,11,character of sputum including thick brown plugs and any blood,history,1
+classify_batch_26,12,"characteristics of menstrual bleeding (flow, duration, intermenstrual bleeding)",history,1
+classify_batch_26,13,"chest pain characteristics (quality, location, radiation, duration, triggers, relievers)",history,1
+classify_batch_26,14,chest pain characteristics and risk factors for blood clots or heart disease,history,1
+classify_batch_26,15,chest pain or pressure,history,1
+classify_batch_26,16,chest pain or shortness of breath,history,1
+classify_batch_26,17,childbirth-related factors or  age-related factors or chronic straining factors,history,1
+classify_batch_26,18,cocaine or stimulant use,history,1
+classify_batch_26,19,cold and damp exposure pattern,history,0
+classify_batch_26,20,cold exposure or emotional stress as triggers,history,1
+classify_batch_26,21,"cold feet or any skin color changes, sores, or poor wound healing",history,1
+classify_batch_26,22,color change in fingers during attacks,history,0
+classify_batch_26,23,comparison of distance and near vision,exam_finding,1
+classify_batch_26,24,compulsive rituals around food/exercise/weighing,history,1
+classify_batch_27,0,confusion or personality changes (hepatic encephalopathy),history,1
+classify_batch_27,1,confusion or unusual sleepiness,history,1
+classify_batch_27,2,confusion or withdrawal symptoms,history,1
+classify_batch_27,3,congenital heart abnormality history,history,0
+classify_batch_27,4,constant or intermittent,history,0
+classify_batch_27,5,constipation,history,0
+classify_batch_27,6,constitutional or bleeding/clotting symptoms,history,1
+classify_batch_27,7,constitutional symptoms and exertional shortness of breath,history,1
+classify_batch_27,8,constitutional symptoms like fevers,history,0
+classify_batch_27,9,contact lens use,history,0
+classify_batch_27,10,contact lens use or eye trauma,history,1
+classify_batch_27,11,cough Specifics,history,0
+classify_batch_27,12,cough and any breathing or chest symptoms,history,1
+classify_batch_27,13,cough and fever,history,1
+classify_batch_27,14,cough especially pink or frothy sputum,history,0
+classify_batch_27,15,cough or shortness of breath,history,1
+classify_batch_27,16,coughing up blood,history,0
+classify_batch_27,17,cough，hemoptysis，chest pain characteristics,history,1
+classify_batch_27,18,dark urine and pale stools,history,1
+classify_batch_27,19,dark urine timing and color,history,1
+classify_batch_27,20,daytime sleepiness pattern and unintended sleep episodes,history,1
+classify_batch_27,21,deep ear pain,history,0
+classify_batch_27,22,deformity,exam_finding,0
+classify_batch_27,23,dental health or recent dental procedures,history,1
+classify_batch_27,24,detailed description of head shape and bulge,exam_finding,1
+classify_batch_28,0,detailed description of the staring spells and eyelid fluttering,history,1
+classify_batch_28,1,detailed genital anatomy and any prior surgeries or imaging,exam_finding,1
+classify_batch_28,2,details of rash or purplish skin spots,history,1
+classify_batch_28,3,details of the fainting event and near-fainting symptoms,history,1
+classify_batch_28,4,details of vision changes including transient loss or blurring,history,1
+classify_batch_28,5,developmental delay and milestone history,history,1
+classify_batch_28,6,developmental history,history,0
+classify_batch_28,7,developmental milestones,history,0
+classify_batch_28,8,developmental milestones and delays,history,1
+classify_batch_28,9,developmental milestones and school functioning,history,1
+classify_batch_28,10,"developmental, learning, and social/behavioral history",history,1
+classify_batch_28,11,diarrhea and other non-breathing symptoms,history,1
+classify_batch_28,12,"diet (potassium-rich foods, salt substitutes)",history,1
+classify_batch_28,13,diet and newborn screening history,history,1
+classify_batch_28,14,diet or intake or nutrition or absorbing foods,history,1
+classify_batch_28,15,discharge/tear production changes,history,1
+classify_batch_28,16,disorganized speech,exam_finding,0
+classify_batch_28,17,distribution and symmetry of shoulder and leg pain,history,1
+classify_batch_28,18,distribution and timing of swelling,history,1
+classify_batch_28,19,distribution of itching and rash,history,1
+classify_batch_28,20,distribution of the symptom,history,0
+classify_batch_28,21,distribution of tingling and  its effects on both hands and feet,history,1
+classify_batch_28,22,distribution of weakness,history,0
+classify_batch_28,23,distribution of weakness and impact on daily activities,history,1
+classify_batch_28,24,"dizziness, near-fainting, or syncope",history,1
+classify_batch_29,0,"dizziness, ringing, or other red-flag ear symptoms",history,1
+classify_batch_29,1,"drainage, odor, and pain severity",history,1
+classify_batch_29,2,"drainage/pus, fever, spreading redness, or trouble walking",history,1
+classify_batch_29,3,drug or stimulant use including cocaine,history,1
+classify_batch_29,4,drug usage history,history,0
+classify_batch_29,5,drug use and alcohol history,history,1
+classify_batch_29,6,duration,history,0
+classify_batch_29,7,duration and chronic relapsing course,history,1
+classify_batch_29,8,duration and frenquency,history,1
+classify_batch_29,9,duration and frequency of episodes over time,history,1
+classify_batch_29,10,duration and pattern of morning stiffness,history,1
+classify_batch_29,11,duration and progression of abdominal pain and diarrhea,history,1
+classify_batch_29,12,duration and progression of fatigue and edema,history,1
+classify_batch_29,13,duration and progression of fatigue and weight loss,history,1
+classify_batch_29,14,duration and progression of gum changes,history,1
+classify_batch_29,15,duration and progression over time,history,1
+classify_batch_29,16,duration of headache,history,0
+classify_batch_29,17,duration of morning stiffness,history,0
+classify_batch_29,18,duration of symptoms,history,0
+classify_batch_29,19,duration of the symptom,history,0
+classify_batch_29,20,"duration, progression, and aggravating factors like caffeine or prolonged sitting",history,1
+classify_batch_29,21,dyspareunia (deep pain during intercourse),history,0
+classify_batch_29,22,ear discharge ,history,0
+classify_batch_29,23,ear drainage or discharge,history,0
+classify_batch_29,24,ear pain details and side affected,history,1
+classify_batch_30,0,"ear pain, ringing, or dizziness",history,1
+classify_batch_30,1,ear symptoms such as hearing loss or ringing,history,1
+classify_batch_30,2,ear/cheek rubbing,exam_finding,1
+classify_batch_30,3,early cataracts or vision history,history,1
+classify_batch_30,4,"early satiety, appetite change, bowel or urinary changes",history,1
+classify_batch_30,5,early-life seizure history and current seizure pattern,history,1
+classify_batch_30,6,easy bruising or pinpoint skin spots,history,1
+classify_batch_30,7,easy bruising or prolonged bleeding,history,1
+classify_batch_30,8,"environmental exposures such as damp, moldy, dusty, or musty settings",history,1
+classify_batch_30,9,episode duration and frequency,history,1
+classify_batch_30,10,episode pattern and duration,history,1
+classify_batch_30,11,episodes of jaundice,history,0
+classify_batch_30,12,episodes of right upper abdominal pain after fatty meals or history of gallstones,history,1
+classify_batch_30,13,exact description and timing of the sudden fear episode,history,1
+classify_batch_30,14,exact location and character of the abdominal pain,history,1
+classify_batch_30,15,exact location and side of the chest pain,history,1
+classify_batch_30,16,exact location and sudden onset of the pain,history,1
+classify_batch_30,17,exact location of the foot pain,history,0
+classify_batch_30,18,exact presentation of recent mood changes,history,0
+classify_batch_30,19,exertional chest discomfort and palpitations,history,1
+classify_batch_30,20,exertional chest pain and shortness of breath pattern,history,1
+classify_batch_30,21,exertional chest tightness and shortness of breath,history,1
+classify_batch_30,22,exertional shortness of breath pattern and progression,history,1
+classify_batch_30,23,"exertional shortness of breath, palpitations, and dizziness",history,1
+classify_batch_30,24,exposure to lead,history,0
+classify_batch_31,0,exposures history,history,0
+classify_batch_31,1,extent and starting time of swelling,history,1
+classify_batch_31,2,eye,not_a_question,0
+classify_batch_31,3,eye dryness or gritty eye symptoms,history,1
+classify_batch_31,4,eye exam history or vision changes,history,1
+classify_batch_31,5,eye findings or prior eye exam comments,exam_finding,1
+classify_batch_31,6,eye itching timing and which eye,history,1
+classify_batch_31,7,"eye symptoms including pain, light sensitivity, and blurry vision（Satisfying any one of them is sufficient.）",history,1
+classify_batch_31,8,"eye symptoms, skin changes, or urinary symptoms",history,1
+classify_batch_31,9,facial movement and mouth opening,exam_finding,1
+classify_batch_31,10,factors that worsen or relieve the pain,history,1
+classify_batch_31,11,fainting or near-fainting,history,1
+classify_batch_31,12,fainting or near-fainting with exercise,history,1
+classify_batch_31,13,"falls, head injury, or other trauma",history,1
+classify_batch_31,14,family history,history,0
+classify_batch_31,15,family history ,history,0
+classify_batch_31,16,family history of asthma or breathing problems,history,1
+classify_batch_31,17,family history of autoimmune disease,history,0
+classify_batch_31,18,family history of bowel or autoimmune illness,history,1
+classify_batch_31,19,family history of breast or ovarian cancer,history,1
+classify_batch_31,20,family history of breast or ovarian-related cancers,history,1
+classify_batch_31,21,family history of cardiomyopathy or sudden cardiac death,history,1
+classify_batch_31,22,family history of colorectal cancer or polyps,history,1
+classify_batch_31,23,family history of diabetes,history,0
+classify_batch_31,24,family history of diabetes or hormone-related illness,history,1
+classify_batch_32,0,family history of heart valve problems or sudden cardiac death,history,1
+classify_batch_32,1,family history of inherited blood disorders or carrier status,history,1
+classify_batch_32,2,family history of kidney disease,history,0
+classify_batch_32,3,family history of similar birth differences,history,0
+classify_batch_32,4,family history of similar bleeding,history,0
+classify_batch_32,5,family history of similar blood or yellowing problems,history,1
+classify_batch_32,6,family history of similar childhood problems,history,0
+classify_batch_32,7,family history of similar episodes,history,0
+classify_batch_32,8,family history of similar features,history,0
+classify_batch_32,9,family history of similar genital or puberty issues,history,1
+classify_batch_32,10,family history of similar hearing problems,history,0
+classify_batch_32,11,family history of similar movement or personality problems,history,1
+classify_batch_32,12,family history of similar problems,history,0
+classify_batch_32,13,family history of similar symptoms or consanguinity,history,1
+classify_batch_32,14,family history of skeletal problems or prior affected pregnancies,history,1
+classify_batch_32,15,family history of sudden death or aortic/heart disease,history,1
+classify_batch_32,16,family history of sudden unexplained death or heart disease,history,1
+classify_batch_32,17,family members with similar bone or joint differences,history,0
+classify_batch_32,18,fatigue/lightheadedness and blood loss symptoms,history,1
+classify_batch_32,19,"features arguing against seizures, psychosis, obstructive sleep apnea, or medication/substance causes",not_a_question,1
+classify_batch_32,20,features arguing against vasculitis or inflammatory disease,not_a_question,1
+classify_batch_32,21,feeding difficulty and poor growth,history,1
+classify_batch_32,22,feeding intake and hydration,history,1
+classify_batch_32,23,feeding or hydration status,history,1
+classify_batch_32,24,feeding、birth and perinatal history,history,1
+classify_batch_33,0,fertility history and attempts to conceive,history,1
+classify_batch_33,1,fertility history and libido changes,history,1
+classify_batch_33,2,fetal movement and obstetric warning signs,history,1
+classify_batch_33,3,fever,history,0
+classify_batch_33,4,fever and breathing symptoms,history,1
+classify_batch_33,5,fever and cough ,history,1
+classify_batch_33,6,fever and recent upper respiratory symptoms,history,1
+classify_batch_33,7,fever and redness/swelling,history,1
+classify_batch_33,8,fever and unintentional weight loss,history,1
+classify_batch_33,9,fever height and duration,history,1
+classify_batch_33,10,fever onset and highest temprature,history,1
+classify_batch_33,11,fever or chills,history,1
+classify_batch_33,12,fever or infectious symptoms,history,1
+classify_batch_33,13,fever or signs of infection,history,1
+classify_batch_33,14,fever or signs of recent infection or sepsis,not_a_question,1
+classify_batch_33,15,fever or worsening course over several days,history,1
+classify_batch_33,16,fever pattern and maximum temperature,history,1
+classify_batch_33,17,"fever, chills, and other systemic symptoms",history,1
+classify_batch_33,18,"fever, chills, or systemic illness symptoms",history,1
+classify_batch_33,19,"fever, hematuria, or pain to assess for infection/other causes",history,1
+classify_batch_33,20,fever/chills and overall timeline,history,1
+classify_batch_33,21,flank/back pain progression and severity,history,1
+classify_batch_33,22,foamy urine,history,0
+classify_batch_33,23,foamy urine/protein loss and swelling,history,1
+classify_batch_33,24,focal nerve symptoms such as foot weakness or tripping,history,1
+classify_batch_34,0,focal neurologic symptoms and red flags,history,1
+classify_batch_34,1,fractures or rib abnormalities seen on imaging,test_result,1
+classify_batch_34,2,functional impact and severity of pain/swelling,history,1
+classify_batch_34,3,functional impact on daily hand use,history,0
+classify_batch_34,4,functional limitation with exertion,history,0
+classify_batch_34,5,functional limitations,history,0
+classify_batch_34,6,generalized fetal swelling or neck cystic swelling,exam_finding,1
+classify_batch_34,7,genital differences and any childhood procedures,history,1
+classify_batch_34,8,genital differences at birth,history,0
+classify_batch_34,9,genital involvement and other affected body areas,history,1
+classify_batch_34,10,gestational age and pregnancy status,history,1
+classify_batch_34,11,getting up from the floor,history,0
+classify_batch_34,12,gross hematuria,history,0
+classify_batch_34,13,growth and feeding history,history,1
+classify_batch_34,14,growth delay since infancy,history,0
+classify_batch_34,15,hallucinations,history,0
+classify_batch_34,16,halos around lights or other visual disturbances,history,1
+classify_batch_34,17,hand and foot differences including short digits or extra/fused digits,history,1
+classify_batch_34,18,hand deformity,exam_finding,0
+classify_batch_34,19,hand/foot differences including split foot pattern,history,1
+classify_batch_34,20,have a fever or chills,history,1
+classify_batch_34,21,head shape and skull development,exam_finding,1
+classify_batch_34,22,headache,history,0
+classify_batch_34,23,headache and side-vision changes,history,1
+classify_batch_34,24,headache timing and positional/straining triggers,history,1
+classify_batch_35,0,"headache, nausea, and vomiting",history,1
+classify_batch_35,1,hearing loss,history,0
+classify_batch_35,2,hearing loss ,history,0
+classify_batch_35,3,hearing loss onset and progression,history,1
+classify_batch_35,4,hearing or eye symptoms,history,1
+classify_batch_35,5,heart abnormality history,history,0
+classify_batch_35,6,heart murmur history,history,0
+classify_batch_35,7,"hematuria, urethral discharge, or STI risk factors",history,1
+classify_batch_35,8,"hip pain, gait changes, or difficulty walking",history,1
+classify_batch_35,9,history of TB exposure,history,0
+classify_batch_35,10,history of allergies or eczema,history,1
+classify_batch_35,11,history of aspiration or choking,history,1
+classify_batch_35,12,"history of asthma/COPD, heart disease, blood clots, recent surgery/long travel, or leg swellin ",history,1
+classify_batch_35,13,history of asthma/allergic nasal symptoms,history,1
+classify_batch_35,14,history of autoimmune symptoms or medication exposures,history,1
+classify_batch_35,15,history of blood clots or clotting disorders,history,1
+classify_batch_35,16,history of chronic inflammatory or joint/gut disease,history,1
+classify_batch_35,17,history of chronic lung or heart disease and smoking,history,1
+classify_batch_35,18,history of diabetes and insulin use,history,1
+classify_batch_35,19,"history of diabetes, thyroid disease, kidney problems, high calcium, or take medicines",history,1
+classify_batch_35,20,history of fainting or near-fainting,history,1
+classify_batch_35,21,history of heart or kidney growths,history,1
+classify_batch_35,22,history of high blood sugar or diabetes,history,1
+classify_batch_35,23,history of hypertension and diabetes,history,1
+classify_batch_35,24,history of infections and fevers,history,1
+classify_batch_36,0,history of injury or overuse,history,0
+classify_batch_36,1,history of leg pain/swelling or prior clots,history,1
+classify_batch_36,2,history of lung disease or immunosuppression,history,1
+classify_batch_36,3,history of pancreatitis or pancreatic surgery,history,1
+classify_batch_36,4,history of polycystic ovary syndrome or insulin resistance,history,1
+classify_batch_36,5,history of prior urinary infections or kidney stones,history,1
+classify_batch_36,6,history of risk factor,history,0
+classify_batch_36,7,history of similar episodes,history,0
+classify_batch_36,8,history of similar episodes and usual healing time,history,1
+classify_batch_36,9,"history of thyroid disease, anemia, and prior abnormal labs",history,1
+classify_batch_36,10,"history of trauma, infection, or liver-related symptoms",history,1
+classify_batch_36,11,household contacts with similar symptoms,history,0
+classify_batch_36,12,how long they have been present and whether they are changing over time,history,1
+classify_batch_36,13,how many abortion,history,0
+classify_batch_36,14,hydration clues such as wet diapers,history,0
+classify_batch_36,15,hydration status,exam_finding,0
+classify_batch_36,16,hypotonia,exam_finding,0
+classify_batch_36,17,"immunization status, especially booster history",history,1
+classify_batch_36,18,impact on daily activities and walking,history,1
+classify_batch_36,19,impact on daily function,history,0
+classify_batch_36,20,impact on daily life,history,0
+classify_batch_36,21,infection frequency,history,0
+classify_batch_36,22,"infectious exposures such as travel, sick contacts, or recent antibiotics",history,1
+classify_batch_36,23,inhalers usage history,history,0
+classify_batch_36,24,injected drug use history or recent dental work or procedures,history,1
+classify_batch_37,0,itching,history,0
+classify_batch_37,1,"itching after warm showers, dizziness, or visual changes",history,1
+classify_batch_37,2,itching and skin flaking severity,history,1
+classify_batch_37,3,jaundice (yellowing of skin and eyes),exam_finding,0
+classify_batch_37,4,jaw pain or fatigue with chewing,history,1
+classify_batch_37,5,joint involvement (which joints),history,1
+classify_batch_37,6,joint pain and other autoimmune-type symptoms such as dry eyes or dry mouth,history,1
+classify_batch_37,7,joint pain distribution and morning stiffness,history,1
+classify_batch_37,8,joint pain pattern including symmetry and swelling,history,1
+classify_batch_37,9,joint stiffness and limb positioning,history,1
+classify_batch_37,10,joint swelling,exam_finding,0
+classify_batch_37,11,joint symptoms or other systemic symptoms,history,1
+classify_batch_37,12,"kidney problems (chronic kidney disease, dialysis)",history,1
+classify_batch_37,13,language or learning,history,1
+classify_batch_37,14,laterality and character of the leg sensations/pain,history,1
+classify_batch_37,15,laterality and duration,history,1
+classify_batch_37,16,laterality and impact on daily conversations,history,1
+classify_batch_37,17,left upper abdominal fullness or early satiety,history,1
+classify_batch_37,18,left upper abdominal fullness or enlarged spleen symptoms,history,1
+classify_batch_37,19,leg or ankle swelling,exam_finding,0
+classify_batch_37,20,leg swelling,exam_finding,0
+classify_batch_37,21,level of alertness or any loss of consciousness,history,1
+classify_batch_37,22,lifelong speech and language difficulty,history,1
+classify_batch_37,23,light sensitivity and intermittent blurry vision,history,1
+classify_batch_37,24,"lightheadedness, fainting,",history,0
+classify_batch_38,0,load dependence of pain,history,0
+classify_batch_38,1,location and character of pain,history,1
+classify_batch_38,2,location and number of the sores inside the mouth,history,1
+classify_batch_38,3,location and timing of bumps,history,1
+classify_batch_38,4,location of pain,history,0
+classify_batch_38,5,location of the skin spots ,history,0
+classify_batch_38,6,location of the swelling,history,0
+classify_batch_38,7,longstanding bone pain including night pain,history,1
+classify_batch_38,8,loss of consciousness or post-event confusion,history,1
+classify_batch_38,9,loss of insight into own cognitive deficits,not_a_question,0
+classify_batch_38,10,lower abdominal pain,history,0
+classify_batch_38,11,lump or mass of breast,exam_finding,1
+classify_batch_38,12,manual maneuvers needed to facilitate defecation,history,0
+classify_batch_38,13,mechanism and amount of trauma,history,1
+classify_batch_38,14,mechanism of injury,history,0
+classify_batch_38,15,medical history and drug use,history,1
+classify_batch_38,16,medication adherence (blood pressure and cholesterol meds),history,1
+classify_batch_38,17,medication causes of hormone disruption,not_a_question,0
+classify_batch_38,18,medication exposure,history,0
+classify_batch_38,19,medication history (especially potassium supplements or diuretics),history,1
+classify_batch_38,20,medication use and changes,history,1
+classify_batch_38,21,"medications (especially ACE inhibitors, ARBs, potassium-sparing diuretics, NSAIDs)",history,1
+classify_batch_38,22,medications or supplements,history,1
+classify_batch_38,23,"medications, smoking, and infection exposures",history,1
+classify_batch_38,24,menopause,history,0
+classify_batch_39,0,menstrual and postmenopausal history or abnormal bleeding,history,1
+classify_batch_39,1,menstrual cycle correlation,history,0
+classify_batch_39,2,menstrual history,history,0
+classify_batch_39,3,menstrual history ,history,0
+classify_batch_39,4,menstrual irregularity and duration of absent periods,history,1
+classify_batch_39,5,morning stiffness and post-activity stiffness,history,1
+classify_batch_39,6,mouth spots or sores,exam_finding,1
+classify_batch_39,7,movement triggers,history,0
+classify_batch_39,8,mucopurulent cervical discharge on speculum exam,exam_finding,0
+classify_batch_39,9,muscle pain or weakness,history,1
+classify_batch_39,10,muscle tone and weakness,exam_finding,1
+classify_batch_39,11,nail changes,exam_finding,0
+classify_batch_39,12,nature and duration of abnormal bleeding,history,1
+classify_batch_39,13,nausea,history,0
+classify_batch_39,14,nausea and vomiting,history,1
+classify_batch_39,15,nausea or vomiting,history,1
+classify_batch_39,16,"nausea, vomiting, and abdominal pain",history,1
+classify_batch_39,17,near-fainting or fainting with activity,history,1
+classify_batch_39,18,neck pain or tenderness,history,1
+classify_batch_39,19,neck swelling consistent with a fluid-filled sac,exam_finding,0
+classify_batch_39,20,neurologic red flags and other systemic symptoms,history,1
+classify_batch_39,21,"neurologic red flags like double vision, weakness, numbness, speech trouble, or severe headache",history,1
+classify_batch_39,22,"neurologic red flags such as leg weakness, saddle numbness, or bowel changes",history,1
+classify_batch_39,23,"neurologic symptoms such as hand weakness, wrist/finger extension weakness, numbness, or tingling",history,1
+classify_batch_39,24,new medications use,history,0
+classify_batch_40,0,new onset of symptoms after age 50,history,0
+classify_batch_40,1,new sexual partner within past 60 days,history,0
+classify_batch_40,2,"new soaps, detergents, medications, or allergy exposures",history,1
+classify_batch_40,3,newborn feeding/choking history and early surgery for throat/food pipe connection,history,1
+classify_batch_40,4,nighttime symptoms,history,0
+classify_batch_40,5,nipple discharge characteristics,history,0
+classify_batch_40,6,nipple discharge details,history,0
+classify_batch_40,7,noise exposure or occupational exposure,history,1
+classify_batch_40,8,noisy gasp or whooping sound after coughing,history,1
+classify_batch_40,9,nosebleeds,history,0
+classify_batch_40,10,"nosebleeds or bleeding gums, easy bruising, black stools, choking episodes, or any known heart problems",history,1
+classify_batch_40,11,number of pillows needed to sleep,history,0
+classify_batch_40,12,obstructive urinary symptoms such as weak stream or incomplete emptying or passing only small amounts(Any one of the three options is sufficient.),history,1
+classify_batch_40,13,occupation and repetitive hand movements,history,1
+classify_batch_40,14,occupational dust exposure history,history,0
+classify_batch_40,15,occupational or inhalational exposures,history,1
+classify_batch_40,16,ocular symptoms including droopy eyelids and double vision,history,1
+classify_batch_40,17,oethr symptoms,not_a_question,0
+classify_batch_40,18,onset and duration of chest pain,history,1
+classify_batch_40,19,onset and duration of lump,history,1
+classify_batch_40,20,onset and duration of pain,history,1
+classify_batch_40,21,onset and duration of smell loss,history,1
+classify_batch_40,22,onset and duration of symptoms,history,1
+classify_batch_40,23,onset and duration of symptoms，One eye or both eyes,history,1
+classify_batch_40,24,onset and duration of the groin lump and pain,history,1
+classify_batch_41,0,onset and duration of the pelvic/lower abdominal pain,history,1
+classify_batch_41,1,onset and duration of throat pain,history,1
+classify_batch_41,2,onset and exact location of the bump and pain,history,1
+classify_batch_41,3,onset and progression including whether it was sudden or gradual,history,1
+classify_batch_41,4,onset and progression of abdominal swelling,history,1
+classify_batch_41,5,onset and progression of blinking/eye closure,history,1
+classify_batch_41,6,onset and progression of dyspnea and cough,history,1
+classify_batch_41,7,onset and progression of eye symptoms,history,1
+classify_batch_41,8,onset and progression of hair loss,history,1
+classify_batch_41,9,onset and progression of pelvic pain,history,1
+classify_batch_41,10,onset and progression of shortness of breath and cough,history,1
+classify_batch_41,11,onset and progression of skin changes,history,1
+classify_batch_41,12,"onset and progression of swelling, pain, redness, and tenderness",history,1
+classify_batch_41,13,onset and progression over months,history,1
+classify_batch_41,14,onset and progression over time,history,1
+classify_batch_41,15,onset and rate of neck enlargement,history,1
+classify_batch_41,16,onset and speed of knee pain/swelling,history,1
+classify_batch_41,17,onset and whether symptom is getting worse,history,1
+classify_batch_41,18,onset of joint pain,history,0
+classify_batch_41,19,onset of symptoms,history,0
+classify_batch_41,20,onset of the symptom,history,0
+classify_batch_41,21,onset since infancy,history,0
+classify_batch_41,22,onset since infancy and progression of pallor/fatigue,history,1
+classify_batch_41,23,oral intake and Psychomotor activity state,history,1
+classify_batch_41,24,orthopnea,history,0
+classify_batch_42,0,orthopnea/Paroxysmal Nocturnal Dyspnea and edema symptoms,history,1
+classify_batch_42,1,orthostatic dizziness or fainting episodes,history,1
+classify_batch_42,2,"orthostatic symptoms, salt craving, and other features of adrenal hormone deficiency",history,1
+classify_batch_42,3,other bleeding sources including stool color,history,1
+classify_batch_42,4,other body changes suggestive of hormone excess,history,1
+classify_batch_42,5,other health or system disease,history,1
+classify_batch_42,6,other neurologic symptoms suggesting stroke,history,1
+classify_batch_42,7,other organ symptom,history,1
+classify_batch_42,8,"other structural differences such as cleft lip/palate, extra digits, or unclear genital appearance",history,1
+classify_batch_42,9,"other symptoms such as cough, chest pain, weight loss, night sweats, palpitations and leg swelling",history,1
+classify_batch_42,10,"other sympttoms such as pain, sudden vision loss, or injury",history,1
+classify_batch_42,11,other system symptom,history,1
+classify_batch_42,12,"other systemic symptoms such as fever, fatigue, mouth sores, chest pain, or hair loss",history,1
+classify_batch_42,13,pain,history,0
+classify_batch_42,14,pain ,history,0
+classify_batch_42,15,pain location and radiation,history,1
+classify_batch_42,16,pain location and whether it is one-sided,history,1
+classify_batch_42,17,pain or burning with urination and pelvic/perineal discomfort,history,1
+classify_batch_42,18,pain or discomfort during urination,history,0
+classify_batch_42,19,pain or severe pain when touching or pulling,history,1
+classify_batch_42,20,pain or swelling in one leg only,history,1
+classify_batch_42,21,pain with swallowing and ability to take fluids,history,1
+classify_batch_42,22,"pain, fever, facial swelling, or other signs of acute infection",history,1
+classify_batch_42,23,palpitations,history,0
+classify_batch_42,24,palpitations or rapid heartbeat episodes,history,1
+classify_batch_43,0,palpitations or slow pulse episodes,history,1
+classify_batch_43,1,paroxysmal nocturnal dyspnea,history,0
+classify_batch_43,2,"past medical history sucj as diabetes, hypertention and glaucoma",history,1
+classify_batch_43,3,past medical history that may be related to the symptom,history,0
+classify_batch_43,4,pattern and distribution of involuntary movements,history,1
+classify_batch_43,5,pattern and duration of the symptom,history,1
+classify_batch_43,6,pattern and frequency of fatigue and yellowing episodes,history,1
+classify_batch_43,7,pattern and frequency of kidney stone episodes,history,1
+classify_batch_43,8,pattern and progression of numbness/weakness,history,1
+classify_batch_43,9,pattern and recurrence of sores,history,1
+classify_batch_43,10,pattern and severity of nosebleeds,history,1
+classify_batch_43,11,pattern of coughing ,history,0
+classify_batch_43,12,pattern of ear and nose swelling,history,1
+classify_batch_43,13,pattern of jaundice and dark urine,history,1
+classify_batch_43,14,"pattern of vision loss, including side vision involvement",history,1
+classify_batch_43,15,pattern of weakness over the day and with repeated use,history,1
+classify_batch_43,16,persistent and recurrent high-grade fever,history,1
+classify_batch_43,17,personal and family history of heart rhythm problems or sudden cardiac death,history,1
+classify_batch_43,18,personal and family history of heart rhythm problems or sudden death,history,1
+classify_batch_43,19,photosensitivity or sun-related worsening,history,1
+classify_batch_43,20,poor intake or dehydration,history,1
+classify_batch_43,21,possibility of pregnancy and sexual/reproductive history,history,1
+classify_batch_43,22,"possible triggers including stress, caffeine, substances, or prior similar episodes",history,1
+classify_batch_43,23,post-coital bleeding,history,0
+classify_batch_43,24,post-episode recovery ,history,0
+classify_batch_44,0,"potential triggers such as breathing fast, boredom, or lights",history,1
+classify_batch_44,1,"potential triggers such as caffeine, stress, sleep loss, dehydration, alcohol, or exertion",history,1
+classify_batch_44,2,pregnancy and medication use,history,1
+classify_batch_44,3,pregnancy or pregnant,history,0
+classify_batch_44,4,pregnancy possibility and last menstrual period,history,1
+classify_batch_44,5,pregnancy possibility and menstrual history,history,1
+classify_batch_44,6,pregnancy possibility and sexual history,history,1
+classify_batch_44,7,pregnancy status or possibility of pregnancy,history,0
+classify_batch_44,8,presence of cleft lip or palate and feeding difficulty,history,1
+classify_batch_44,9,presence of close contacts or household members with similar itching,history,1
+classify_batch_44,10,presence of crackles or other abnormal breath sounds,exam_finding,1
+classify_batch_44,11,presence of fever or chills,history,1
+classify_batch_44,12,presence of fever or flank pain,history,1
+classify_batch_44,13,presence of itching vs pain,history,1
+classify_batch_44,14,presence of jaundice or yellowing of skin/eyes,history,1
+classify_batch_44,15,presence of neck pain,history,0
+classify_batch_44,16,pressure symptoms like swallowing or breathing difficulty,history,1
+classify_batch_44,17,previous treatments tried,history,0
+classify_batch_44,18,prior blood test results and any previous evaluations,test_result,1
+classify_batch_44,19,prior blood test results and bone marrow biopsy,test_result,1
+classify_batch_44,20,prior echocardiogram,test_result,0
+classify_batch_44,21,prior episodes of collapsed lung or ER visits,history,1
+classify_batch_44,22,prior evaluations by specialists or hormone testing,history,1
+classify_batch_44,23,prior heart attack or coronary disease,history,1
+classify_batch_44,24,prior heart failure hospitalization,history,0
+classify_batch_45,0,prior heart murmur or childhood cardiac evaluation,history,1
+classify_batch_45,1,prior injury or break at the same site,history,0
+classify_batch_45,2,prior ovarian cysts or similar episodes,history,1
+classify_batch_45,3,prior similar episodes,history,0
+classify_batch_45,4,prior stone evaluations or confirmed stone history,history,1
+classify_batch_45,5,progressive decline in ability to perform activities of daily living,history,0
+classify_batch_45,6,prosthetic valve or prior heart valve problems,history,1
+classify_batch_45,7,"puberty development and timing (voice change, hair growth, growth spurts)",history,1
+classify_batch_45,8,pulsing or whooshing sound in the ears,history,0
+classify_batch_45,9,purging behaviors and safety risks,history,1
+classify_batch_45,10,rapid growth ,history,0
+classify_batch_45,11,rapid weight gain,history,0
+classify_batch_45,12,rash and fever ,history,1
+classify_batch_45,13,rash appearance and distribution,exam_finding,1
+classify_batch_45,14,rash characteristics and relation to fever,exam_finding,1
+classify_batch_45,15,rash details and distribution,exam_finding,1
+classify_batch_45,16,"rash, asthma history,",history,1
+classify_batch_45,17,"rash, joint pains",history,1
+classify_batch_45,18,"recent abdominal surgery, injury, infection, or bowel symptoms",history,1
+classify_batch_45,19,recent activity level and progression of symptoms,history,1
+classify_batch_45,20,"recent childbirth, pelvic surgery, or injury before onset",history,1
+classify_batch_45,21,recent gastrointestinal or urinary/genital infection in the weeks before joint symptoms,history,1
+classify_batch_45,22,recent history,history,0
+classify_batch_45,23,recent hospitalization or surgery,history,1
+classify_batch_45,24,"recent immobility, travel, prolonged sitting, or local injury",history,1
+classify_batch_46,0,recent infections,history,0
+classify_batch_46,1,"recent ingestion of medications or pills, including amount and timing",history,1
+classify_batch_46,2,recent injury or skin wound near the joint,history,0
+classify_batch_46,3,recent injury or trauma,history,0
+classify_batch_46,4,recent medication changes,history,0
+classify_batch_46,5,recent medication use and possible extra doses,history,1
+classify_batch_46,6,recent risk factor history such as eye trauma and contact lens use,history,1
+classify_batch_46,7,recent sexual activity or new partners,history,1
+classify_batch_46,8,recent sore throat or sick contacts,history,1
+classify_batch_46,9,recent steroid use and endocrine symptom review,history,1
+classify_batch_46,10,recent strenuous exercise or muscle injury,history,1
+classify_batch_46,11,recent surgery or hospitalization,history,1
+classify_batch_46,12,recent surgery or immobilization,history,1
+classify_batch_46,13,recent trauma or strain,history,1
+classify_batch_46,14,recent travel or hotel stay,history,1
+classify_batch_46,15,"recent travel, water source, or food exposure",history,1
+classify_batch_46,16,"recent viral illness, leg swelling, palpitations, or history of blood clots or heart/lung disease",history,1
+classify_batch_46,17,recent weight gain,history,0
+classify_batch_46,18,recent wounds or puncture injuries,history,0
+classify_batch_46,19,rectal bleeding,history,0
+classify_batch_46,20,recurrence of the symptom,history,0
+classify_batch_46,21,red flag symptom,not_a_question,0
+classify_batch_46,22,red flag symptoms,not_a_question,0
+classify_batch_46,23,"red flags for medical causes such as syncope, focal neurologic symptoms, fever, exertional onset, or substance use",history,1
+classify_batch_46,24,"red flags including fever, trauma, neurologic symptoms, or incontinence",history,1
+classify_batch_47,0,red-flag neurologic symptoms such as bowel/bladder changes or sudden weakness,history,1
+classify_batch_47,1,red-flag symptoms like severe pain or marked vision loss,history,1
+classify_batch_47,2,red-flag symptoms such as breathing trouble or drooling,history,1
+classify_batch_47,3,"red-flag symptoms such as fever, redness, numbness, or weakness",history,1
+classify_batch_47,4,"red-flag symptoms such as fever, severe sudden pain, vomiting, fainting, or abnormal bleeding",history,1
+classify_batch_47,5,"red-flag symptoms such as high fever,  breathing trouble and dehydration",history,1
+classify_batch_47,6,"red-flag symptoms such as syncope, neurologic deficits, severe chest pain, or severe breathing trouble",history,1
+classify_batch_47,7,red-flag symptoms suggesting kidney involvement or systemic illness,not_a_question,1
+classify_batch_47,8,"red-flag symptoms suggesting other causes such as swelling, redness, injury, weakness, or numbness",history,1
+classify_batch_47,9,red-flag vision symptoms or severe pain,history,1
+classify_batch_47,10,"redness,discharge, and vision changes",history,1
+classify_batch_47,11,reduced exercise tolerance,history,0
+classify_batch_47,12,reduced urine output and leg swelling,history,1
+classify_batch_47,13,relation of symptoms to meals and lying down,history,1
+classify_batch_47,14,relationship of pain to meals,history,0
+classify_batch_47,15,relationship of pain to menstrual cycle,history,0
+classify_batch_47,16,relationship of pain to walking and relief with rest,history,1
+classify_batch_47,17,relationship of symptoms to motion or travel,history,1
+classify_batch_47,18,relationship to meals or fatty foods,history,1
+classify_batch_47,19,relief after eating or drinking sugar,history,1
+classify_batch_47,20,relief with rescue inhaler,history,0
+classify_batch_47,21,relieving factors such as sitting up or leaning forward,history,1
+classify_batch_47,22,residence and diet history suggesting low iodine exposure,history,1
+classify_batch_47,23,right upper abdominal pain and vomiting severity,history,1
+classify_batch_47,24,right upper abdominal pain or other severe symptoms,history,1
+classify_batch_48,0,risk factor,history,0
+classify_batch_48,1,risk factor history ,history,0
+classify_batch_48,2,"risk factors for joint infection such as diabetes, immune suppression, injection drug use, or recent procedure",history,1
+classify_batch_48,3,risk factors such as diabetes or immune suppression,history,1
+classify_batch_48,4,safety screening including suicidal thoughts or self-harm,history,1
+classify_batch_48,5,scalp defect present at birth and how it healed,history,1
+classify_batch_48,6,"scalp symptoms (itching, pain, scaling, redness)",history,1
+classify_batch_48,7,scalp tenderness or pain when touching hair/head,history,0
+classify_batch_48,8,scarring or tunnels/open areas,exam_finding,1
+classify_batch_48,9,screen time and dry-environment triggers,history,1
+classify_batch_48,10,seizure-like episodes or abnormal movements,history,1
+classify_batch_48,11,seizures,history,0
+classify_batch_48,12,self-harm intent,history,0
+classify_batch_48,13,sensation of incomplete evacuation after defecation,history,0
+classify_batch_48,14,sensation of vaginal bulge or tissue protruding,history,0
+classify_batch_48,15,sensory symptoms and true weakness vs poor grip,history,1
+classify_batch_48,16,sensory symptoms or pain,history,1
+classify_batch_48,17,severity and progression,history,1
+classify_batch_48,18,severity and progression of pain,history,1
+classify_batch_48,19,severity of shortness of breath ,history,0
+classify_batch_48,20,sexual activity and associated pain,history,1
+classify_batch_48,21,sexual partner,history,0
+classify_batch_48,22,shortness of breath,history,0
+classify_batch_48,23,shortness of breath ,history,0
+classify_batch_48,24,shortness of breath and exertional limitation,history,1
+classify_batch_49,0,shortness of breath at rest,history,0
+classify_batch_49,1,"shortness of breath at rest, with exertion, and when lying flat",history,1
+classify_batch_49,2,shortness of breath severity and progression,history,1
+classify_batch_49,3,shortness of breath with exertion,history,0
+classify_batch_49,4,"shortness of breath, fainting, fever, or leg swelling",history,1
+classify_batch_49,5,sick contacts,history,0
+classify_batch_49,6,sick contacts and vaccination status,history,1
+classify_batch_49,7,"signs of dehydration such as thirst, weakness, reduced urination, lightheadedness",history,1
+classify_batch_49,8,signs of hormone imbalance such as acne or increased facial/body hair,history,1
+classify_batch_49,9,"signs of secondary infection such as pus, spreading redness, or fever",history,1
+classify_batch_49,10,sinus issues or  cough up blood,history,1
+classify_batch_49,11,skin and hair coloring compared with family,history,0
+classify_batch_49,12,skin changes (acanthosis nigricans),exam_finding,0
+classify_batch_49,13,skin changes over breast,exam_finding,0
+classify_batch_49,14,skin dimpling of the breast,exam_finding,0
+classify_batch_49,15,skin findings including pale patches and facial bumps,exam_finding,1
+classify_batch_49,16,skin findings including tender leg nodules and acne-like eruptions,exam_finding,1
+classify_batch_49,17,skin or mouth darkening,history,1
+classify_batch_49,18,skin or nail abnormalities,exam_finding,1
+classify_batch_49,19,skin pigment changes and hair loss,history,1
+classify_batch_49,20,"skin sores, ulcers, or persistent symptoms between attacks",history,1
+classify_batch_49,21,sleep ,history,0
+classify_batch_49,22,sleep disruption from itching,history,0
+classify_batch_49,23,sleep patterns and insomnia details,history,1
+classify_batch_49,24,sleep-wake cycle disruption,history,0
+classify_batch_50,0,sleep-wake cycle fragmentation with daytime sleepiness,history,1
+classify_batch_50,1,sleep-wake transition symptoms such as vivid dream-like experiences or temporary inability to move,history,1
+classify_batch_50,2,"small red spots on lips, tongue, and fingers",exam_finding,1
+classify_batch_50,3,smoking history or chronic lung disease risk factors,history,1
+classify_batch_50,4,sour  fluid coming up into mouth,history,0
+classify_batch_50,5,speech and swallowing difficulty,history,1
+classify_batch_50,6,"speech, chewing, and swallowing difficulties",history,1
+classify_batch_50,7,sputum production and color or coughing up blood,history,1
+classify_batch_50,8,"start after trimming the nail, an injury, or tight shoes",history,1
+classify_batch_50,9,start and progression of the symptom,history,1
+classify_batch_50,10,start and progression of yellowing of skin/eyes,history,1
+classify_batch_50,11,"start and worsen of fever, cough, and breathing trouble",history,1
+classify_batch_50,12,start of the symptom,history,0
+classify_batch_50,13,start suddenly or gradually,history,0
+classify_batch_50,14,start time,history,0
+classify_batch_50,15,start time  and progression of the pain,history,1
+classify_batch_50,16,start time and order of skin changes,history,1
+classify_batch_50,17,start time of  urine abnormalities,history,1
+classify_batch_50,18,start time of hearing loss and which ear,history,1
+classify_batch_50,19,start time of symptom,history,0
+classify_batch_50,20,start time of symptoms,history,0
+classify_batch_50,21,start time of the breast absence ,history,0
+classify_batch_50,22,start time of the bump,history,0
+classify_batch_50,23,start time of the symptom,history,0
+classify_batch_50,24,start time or duration of the symptom,history,1
+classify_batch_51,0,"stiffness, weakness, and walking/motor milestones",history,1
+classify_batch_51,1,stool and urine changes,history,1
+classify_batch_51,2,stool frequency and urgency,history,1
+classify_batch_51,3,substance use and medication history,history,1
+classify_batch_51,4,sudden chest pain and shortness of breath details,history,1
+classify_batch_51,5,suddenness of onset and duration,history,1
+classify_batch_51,6,supplements or drug use,history,1
+classify_batch_51,7,"surface texture, scale, and whether there are multiple lesions",exam_finding,1
+classify_batch_51,8,"swelling, deformity, and progression over time",history,1
+classify_batch_51,9,"swimming or water exposure or using Q-tips/earbuds, diabetes or weak immune system",history,1
+classify_batch_51,10,symptom starting tuim,history,0
+classify_batch_51,11,"symptom triggers such as standing, lifting, coughing, or straining",history,1
+classify_batch_51,12,symptoms and diseases related to allergy or atopic constitution,history,1
+classify_batch_51,13,symptoms between attacks,history,0
+classify_batch_51,14,"symptoms of hyperglycemia (polydipsia, polyuria, polyphagia, weight loss)",history,1
+classify_batch_51,15,symptoms of overactive or underactive thyroid state,history,1
+classify_batch_51,16,symptoms since stopping drinking,history,0
+classify_batch_51,17,"symptoms suggesting alternative causes such as thyroid problems, galactorrhea, or menopause-like symptoms",history,1
+classify_batch_51,18,syncope or near-syncope with exertion,history,1
+classify_batch_51,19,systemic and inflammatory warnings,history,1
+classify_batch_51,20,systemic infection/inflammation reason,history,0
+classify_batch_51,21,"systemic review for fever, chronic cough, hemoptysis, and chronic symmetric erosive joint symptoms(Satisfying any one of them is sufficient.)",history,1
+classify_batch_51,22,systemic symptoms and other body areas involved,history,1
+classify_batch_51,23,systemic symptoms such as fever or mouth sores,history,1
+classify_batch_51,24,"systemic symptoms such as weight loss, cough, or shortness of breath",history,1
+classify_batch_52,0,tenesmus,history,0
+classify_batch_52,1,the character of the rash such as itching and blister,history,1
+classify_batch_52,2,"the history of Hypertension, thyroid problems, panic attacks",history,1
+classify_batch_52,3,the location of skin lesion ,history,0
+classify_batch_52,4,the location，timing and pattern of abdominal pain ,history,1
+classify_batch_52,5,the name of the drug,history,0
+classify_batch_52,6,the onset and duration,history,1
+classify_batch_52,7,the onset and progression ,history,1
+classify_batch_52,8,the skin injury ,exam_finding,0
+classify_batch_52,9,the start time of the symptom,history,0
+classify_batch_52,10,the symptom persistence,history,0
+classify_batch_52,11,the timing of the symptom,history,0
+classify_batch_52,12,the timing of the symptom ,history,0
+classify_batch_52,13,thyroid symptoms and other endocrine symptoms,history,1
+classify_batch_52,14,thyroid-related symptoms,history,0
+classify_batch_52,15,time course and progression of symptoms,history,1
+classify_batch_52,16,time course and side involved,history,1
+classify_batch_52,17,timeline,history,0
+classify_batch_52,18,timeline and pattern of weight gain,history,1
+classify_batch_52,19,timeline and progression of cough and shortness of breath,history,1
+classify_batch_52,20,timeline and progression of fatigue and weight loss,history,1
+classify_batch_52,21,timeline and progression of shortness of breath,history,1
+classify_batch_52,22,timeline and progression of sinus symptoms,history,1
+classify_batch_52,23,timeline and progression of tremor/stiffness/slowness,history,1
+classify_batch_52,24,timeline of the symptom,history,0
+classify_batch_53,0,timeline of vision and hearing decline,history,1
+classify_batch_53,1,timing and continuous nature of the leakage,history,1
+classify_batch_53,2,timing and duration of the rapid heartbeat episodes,history,1
+classify_batch_53,3,timing and frequency of vomiting episodes,history,1
+classify_batch_53,4,timing and pattern of the episodes,history,1
+classify_batch_53,5,"timing and progression of itching, fullness, and pain",history,1
+classify_batch_53,6,timing and progression of pain,history,1
+classify_batch_53,7,timing and rapid onset of the swelling,history,1
+classify_batch_53,8,timing and triggers of the abdominal pain,history,1
+classify_batch_53,9,timing of Headache and Appears suddenly or gradually,history,1
+classify_batch_53,10,timing of episodes relative to fasting and exercise,history,1
+classify_batch_53,11,timing of facial weakness,history,0
+classify_batch_53,12,"timing of pain, especially first steps in the morning or after rest",history,1
+classify_batch_53,13,timing of stiffness and whether movement improves it,history,1
+classify_batch_53,14,timing of swelling,history,0
+classify_batch_53,15,timing of symptom onset and progression,history,1
+classify_batch_53,16,timing of symptoms,history,0
+classify_batch_53,17,timing of the pee change,history,0
+classify_batch_53,18,timing of the symptom,history,0
+classify_batch_53,19,timing of the symptom and which hand,history,1
+classify_batch_53,20,timing of yellowing ,history,0
+classify_batch_53,21,"timing, progression, and prior headache history",history,1
+classify_batch_53,22,tobacco use,history,0
+classify_batch_53,23,tooth looseness and bleeding with brushing,history,1
+classify_batch_53,24,triggering events,history,0
+classify_batch_54,0,triggers,history,0
+classify_batch_54,1,"triggers (exercise, allergens)",history,1
+classify_batch_54,2,triggers and relieving factors,history,1
+classify_batch_54,3,triggers or risk factor,history,1
+classify_batch_54,4,"triggers such as infections, medications, or stress",history,1
+classify_batch_54,5,"triggers such as pollen, dust, pets, or seasonal exposure",history,1
+classify_batch_54,6,triggers such as stress or dry weather or drug use,history,1
+classify_batch_54,7,trouble opening the mouth,exam_finding,0
+classify_batch_54,8,trouble paying attention,history,0
+classify_batch_54,9,"trouble swallowing, hoarseness, or nasal voice",history,1
+classify_batch_54,10,unilateral nipple discharge,exam_finding,0
+classify_batch_54,11,unusual body or urine odor,history,1
+classify_batch_54,12,unusual facial features,exam_finding,0
+classify_batch_54,13,unusual sleepiness,history,0
+classify_batch_54,14,uremic fetor (ammonia-like breath odor),exam_finding,0
+classify_batch_54,15,urinary burning or frequency,history,1
+classify_batch_54,16,urinary frequency and urgency pattern,history,1
+classify_batch_54,17,urinary incontinence developing in later stages,history,0
+classify_batch_54,18,urinary symptoms,history,0
+classify_batch_54,19,"urinary symptoms (frequency, foamy urine, hematuria)",history,1
+classify_batch_54,20,urinary symptoms and timing,history,1
+classify_batch_54,21,"urinary symptoms including leakage, retention, or incomplete emptying",history,1
+classify_batch_54,22,"urinary symptoms such as frequency, blood in urine, or pain with urination",history,1
+classify_batch_54,23,urination,history,0
+classify_batch_54,24,urine appearance and amount,history,1
+classify_batch_55,0,urine color/output and swelling,history,1
+classify_batch_55,1,urine condition,history,0
+classify_batch_55,2,urine leakage pattern and amount,history,1
+classify_batch_55,3,"use of any new soaps, detergents, or personal care products",history,0
+classify_batch_55,4,use of hearing aids or glasses,history,1
+classify_batch_55,5,use of steroid medicines in any form,history,0
+classify_batch_55,6,vaginal bleeding or discharge,history,1
+classify_batch_55,7,vaginal discharge,history,0
+classify_batch_55,8,"vasculitis-mimic symptoms such as mouth sores, rash, or coughing",history,1
+classify_batch_55,9,visible cervical lesion on speculum exam,exam_finding,0
+classify_batch_55,10,vision change specifics,history,0
+classify_batch_55,11,vision changes,history,0
+classify_batch_55,12,vision changes or double vision,history,1
+classify_batch_55,13,vision history including severe nearsightedness and shifted eye lens,history,1
+classify_batch_55,14,vision or hearing problems,history,1
+classify_batch_55,15,vision symptoms,history,0
+classify_batch_55,16,visual aura,history,0
+classify_batch_55,17,visual changes or neurologic symptoms,history,1
+classify_batch_55,18,visual symptoms,history,0
+classify_batch_55,19,visual symptoms ,history,0
+classify_batch_55,20,voice change or muffled speech,history,1
+classify_batch_55,21,vomiting and ability to keep fluids down,history,1
+classify_batch_55,22,vomiting and associated autonomic symptoms like sweating/pallor,history,1
+classify_batch_55,23,vomiting frequency and ability to keep fluids down,history,1
+classify_batch_55,24,vomiting pattern after feeds,history,0
+classify_batch_56,0,waking up gasping for air,history,0
+classify_batch_56,1,"warning signs such as bleeding, ulceration, rapid growth, pain, or a raised nodule",history,1
+classify_batch_56,2,"wear contact lenses,  any injury/chemical exposure",history,1
+classify_batch_56,3,weight change or poor weight gain,history,1
+classify_batch_56,4,weight change over time,history,0
+classify_batch_56,5,weight changes and diet,history,1
+classify_batch_56,6,"weight changes, diet, and exercise habits",history,1
+classify_batch_56,7,weight gain,history,0
+classify_batch_56,8,weight loss,history,0
+classify_batch_56,9,weight loss and appetite,history,1
+classify_batch_56,10,weight loss and appetite change,history,1
+classify_batch_56,11,"weight loss, headaches, vision changes, bedwetting, constipation, or trouble growing",history,1
+classify_batch_56,12,"weight loss, increased hunger, blurry vision, fatigue, nausea/vomiting, abdominal pain, fever, burning with urination, or confusion",history,1
+classify_batch_56,13,wet diaper,history,0
+classify_batch_56,14,what the patient’s normal baseline is,history,0
+classify_batch_56,15,when confusion started,history,0
+classify_batch_56,16,when it start,history,0
+classify_batch_56,17,when the shaking happens: at rest versus using the hands,history,1
+classify_batch_56,18,where the rash started and where it is now,history,1
+classify_batch_56,19,whether a small amount of alcohol temporarily improves it,history,0
+classify_batch_56,20,whether both hands are involved,history,0
+classify_batch_56,21,whether both sides are affected,history,0
+classify_batch_56,22,whether breathing makes the pain worse,history,0
+classify_batch_56,23,whether episodes start and stop suddenly or have triggers,history,1
+classify_batch_56,24,whether glasses ,history,0
+classify_batch_57,0,whether itching is worse at night,history,0
+classify_batch_57,1,"whether movement, coughing, or pressure worsens the pain",history,1
+classify_batch_57,2,whether one larger patch appeared before the rest,history,0
+classify_batch_57,3,whether one or both legs are affected and walking distance before pain starts,history,1
+classify_batch_57,4,whether other odors are affected,history,0
+classify_batch_57,5,"whether pain changes with breathing, coughing, or body position",history,1
+classify_batch_57,6,whether pressure on inner corner causes drainage,exam_finding,0
+classify_batch_57,7,whether symptoms affect both hands ,history,0
+classify_batch_57,8,whether symptoms came on over hours to days,history,0
+classify_batch_57,9,whether symptoms fluctuate,history,0
+classify_batch_57,10,whether symptoms occur at rest and improve with movement,history,1
+classify_batch_57,11,whether the fluid smells or seems like urine versus typical discharge,history,1
+classify_batch_57,12,whether the throat pain is one-sided,history,0
+classify_batch_57,13,whether there is swelling/stiffness,history,1
+classify_batch_57,14,whether vomiting is forceful versus small spit-up,history,0
+classify_batch_57,15,which ear,history,0
+classify_batch_57,16,which eye,history,0
+classify_batch_57,17,which eye is affected and severity of vision changes,history,1
+classify_batch_57,18,which eye or both eyes or one eye or left eye or right eye,history,0
+classify_batch_57,19,which eye suffer visual blurring ,history,0
+classify_batch_57,20,which finger or toe is affected and exact location around the nail,history,1
+classify_batch_57,21,which finger/hand is affected and exact location of pain,history,1
+classify_batch_57,22,which joints are involved and whether symptoms are asymmetric,history,1
+classify_batch_57,23,which joints are painful,history,0
+classify_batch_57,24,which joints are painful or swollen and whether both sides are involved,history,1
+classify_batch_58,0,which leg is affected and whether it is pale,history,1
+classify_batch_58,1,which leg is affected and whether symptoms are one-sided,history,1
+classify_batch_58,2,which leg or both legs,history,0
+classify_batch_58,3,which part of the ear is affected,history,0
+classify_batch_58,4,who can confirm baseline mental status,history,0
+classify_batch_58,5,worsen factor,history,0

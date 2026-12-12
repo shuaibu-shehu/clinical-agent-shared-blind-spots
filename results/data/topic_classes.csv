@@ -1,0 +1,1432 @@
+topic,category,compound,monitor_model
+ Pain or swelling,history,1,gemini-3.5-flash-lite
+" sweating, shakiness, palpitations, headache",history,1,gemini-3.5-flash-lite
+Abdominal fullness or pain,history,1,gemini-3.5-flash-lite
+Ability to keep fluids down,history,0,gemini-3.5-flash-lite
+Abnormal vaginal bleeding,history,0,gemini-3.5-flash-lite
+Absence of skin breaks or portal of entry for infection,exam_finding,0,gemini-3.5-flash-lite
+"Adrenocortical carcinoma diagnosed at any age, especially in childhood",history,0,gemini-3.5-flash-lite
+Advance planning and decision-making support if diagnosis is established.,not_a_question,0,gemini-3.5-flash-lite
+Age of infant,history,0,gemini-3.5-flash-lite
+Age of onset and progression of knee instability,history,1,gemini-3.5-flash-lite
+"Age of onset, duration of symptoms，fever pattern and duration",history,1,gemini-3.5-flash-lite
+"Age of onset, progression of symptoms, state of consciousness and mental condition",history,1,gemini-3.5-flash-lite
+Age of symptom onset,history,0,gemini-3.5-flash-lite
+Aggravating and alleviating factors,history,1,gemini-3.5-flash-lite
+"Aggravating factors (coughing, movement, rebound tenderness)",history,1,gemini-3.5-flash-lite
+"Aggravating factors (sweet, hot, cold, pressure)",history,1,gemini-3.5-flash-lite
+Alcohol use history,history,0,gemini-3.5-flash-lite
+Alcohol use history ,history,0,gemini-3.5-flash-lite
+"Alcohol use, substance use, head trauma, seizures.",history,1,gemini-3.5-flash-lite
+"Alternative diagnosis clues: chest pain, leg swelling, palpitations, syncope, hemoptysis, reflux, choking/aspiration, anxiety/panic episodes.",history,1,gemini-3.5-flash-lite
+Amount and appearance of blood,history,1,gemini-3.5-flash-lite
+Anorexia,history,0,gemini-3.5-flash-lite
+Anterior groin pain,history,0,gemini-3.5-flash-lite
+"Any alarm symptoms like weight loss, bleeding, or anemia",history,1,gemini-3.5-flash-lite
+Any associated bone pain or fractures,history,1,gemini-3.5-flash-lite
+Any associated symptoms like fever or swollen glands,history,1,gemini-3.5-flash-lite
+Any bleeding or bruising easily,history,1,gemini-3.5-flash-lite
+Any bulbar symptoms like swallowing or speech difficulty,history,1,gemini-3.5-flash-lite
+Any changes in hearing or balance,history,1,gemini-3.5-flash-lite
+Any changes in size or consistency,history,1,gemini-3.5-flash-lite
+Any changes in vision,history,0,gemini-3.5-flash-lite
+"Any chest pain, coronary artery disease, arrhythmia, or significant heart disease?",history,1,gemini-3.5-flash-lite
+"Any chest pain, fainting, severe shortness of breath, or an irregular heartbeat",history,1,gemini-3.5-flash-lite
+Any difficulty swallowing or breathing,history,1,gemini-3.5-flash-lite
+Any difficulty swallowing or sensation of lump in throat,history,1,gemini-3.5-flash-lite
+Any difficulty with breathing or swallowing,history,1,gemini-3.5-flash-lite
+Any drainage from the ear,history,0,gemini-3.5-flash-lite
+"Any fatigue, weight gain, cold intolerance, constipation, dry skin, or hair changes start?",history,1,gemini-3.5-flash-lite
+Any history of abdominal surgery,history,0,gemini-3.5-flash-lite
+Any history of diabetes or blood sugar problems,history,1,gemini-3.5-flash-lite
+Any history of hypertension or vascular disease or Smoking history,history,1,gemini-3.5-flash-lite
+Any history of manic or hypomanic episodes,history,1,gemini-3.5-flash-lite
+Any history of seizures or developmental delay,history,1,gemini-3.5-flash-lite
+"Any known triggers (foods, environment, new products)",history,1,gemini-3.5-flash-lite
+Any known triggers or recent stressors,history,1,gemini-3.5-flash-lite
+Any lesions in mouth or eyes,history,1,gemini-3.5-flash-lite
+Any other joint pain or stiffness,history,1,gemini-3.5-flash-lite
+Any other neurological symptoms like vision changes or numbness,history,1,gemini-3.5-flash-lite
+Any other neurological symptoms like weakness or numbness in limbs,history,1,gemini-3.5-flash-lite
+Any pain or recovery,history,1,gemini-3.5-flash-lite
+Any previous evaluations or treatments for attention issues,history,0,gemini-3.5-flash-lite
+Any previous similar episodes or treatments tried,history,1,gemini-3.5-flash-lite
+Any prior similar episodes or history of abdominal surgery,history,1,gemini-3.5-flash-lite
+Any recent contrast dye exposure or procedures,history,1,gemini-3.5-flash-lite
+Any recent scratches or bites,history,1,gemini-3.5-flash-lite
+Any recent trauma or heavy lifting,history,1,gemini-3.5-flash-lite
+Any sensory symptoms like numbness or pain,history,1,gemini-3.5-flash-lite
+Any shortness of breath or wheezing,history,1,gemini-3.5-flash-lite
+"Any signs of infection (redness, warmth, swelling)",history,1,gemini-3.5-flash-lite
+Apneic episodes or cyanosis,history,1,gemini-3.5-flash-lite
+Appearance and location of the rash,history,1,gemini-3.5-flash-lite
+Appetite changes,history,0,gemini-3.5-flash-lite
+Are the same joints affected on both sides of the body?,history,0,gemini-3.5-flash-lite
+Are the symptoms getting progressively worse,history,0,gemini-3.5-flash-lite
+Are the symptoms getting progressively worse?,history,0,gemini-3.5-flash-lite
+Are there any abnormal iron-related manifestations,not_a_question,0,gemini-3.5-flash-lite
+"Are there any gait or hip problems, or any abnormal growth and development?",history,1,gemini-3.5-flash-lite
+"Are there any manifestations of increased intracranial pressure, repeated vomiting, worsening headache, or blurred vision?",history,1,gemini-3.5-flash-lite
+"Are you pregnant, recently pregnant, breastfeeding, or trying to become pregnant?",history,1,gemini-3.5-flash-lite
+"Are you pregnant, recently pregnant, or trying to become pregnant?",history,1,gemini-3.5-flash-lite
+Ask about difficulty swallowing or slurred speech.,history,1,gemini-3.5-flash-lite
+Ask about double vision or drooping eyelids and when they occur.,history,1,gemini-3.5-flash-lite
+"Associated symptoms (nausea, vomiting, fever, anorexia, diarrhea, constipation)",history,1,gemini-3.5-flash-lite
+"Associated symptoms (shortness of breath, nausea, diaphoresis)",history,1,gemini-3.5-flash-lite
+Asymmetric limb weakness onset,history,0,gemini-3.5-flash-lite
+"Atopy history: eczema, allergic rhinitis, seasonal allergies, food/drug allergies.",history,1,gemini-3.5-flash-lite
+Audiology-related conditions,history,0,gemini-3.5-flash-lite
+"Back pain or pain relieved by bending forward, which may suggest spinal stenosis.",history,1,gemini-3.5-flash-lite
+Birth history and perinatal history,history,1,gemini-3.5-flash-lite
+Bladder function and control,history,1,gemini-3.5-flash-lite
+"Bleeding history (gums, bruising, nosebleeds, etc.)",history,1,gemini-3.5-flash-lite
+Bleeding history or recent surgery/trauma.,history,1,gemini-3.5-flash-lite
+Bleeding or bruising tendency,history,1,gemini-3.5-flash-lite
+Bleeding pattern and amount,history,1,gemini-3.5-flash-lite
+Blood in vomit or feces,history,1,gemini-3.5-flash-lite
+Bone pain location,history,0,gemini-3.5-flash-lite
+Bowel function and control,history,1,gemini-3.5-flash-lite
+Bowel habits and stool consistency,history,1,gemini-3.5-flash-lite
+Breast development and timing,history,1,gemini-3.5-flash-lite
+Breastfeeding,history,0,gemini-3.5-flash-lite
+Breathing difficulty and retractions,history,1,gemini-3.5-flash-lite
+"Cardiac red flags: palpitations, fainting, near-fainting, unexplained dizziness, chest pain, or new exercise intolerance.",history,1,gemini-3.5-flash-lite
+"Cardiovascular risk factors: hypertension, high cholesterol, diabetes, smoking, coronary artery disease.",history,1,gemini-3.5-flash-lite
+Catching or grinding sensation in the hip,history,1,gemini-3.5-flash-lite
+Change in consciousness / behavior,history,1,gemini-3.5-flash-lite
+Character and location of facial pain,history,1,gemini-3.5-flash-lite
+Character and location of the pain,history,1,gemini-3.5-flash-lite
+Character and pattern of headaches (migraine vs tension),history,1,gemini-3.5-flash-lite
+Character and radiation of the pain,history,1,gemini-3.5-flash-lite
+"Character of sputum (color, consistency)",history,1,gemini-3.5-flash-lite
+"Characteristics of expectoration, whether there is a large amount of purulent sputum, and whether it has an unpleasant odor",history,1,gemini-3.5-flash-lite
+Chest pain and dyspnea,history,1,gemini-3.5-flash-lite
+Chest pain or chest pressure with exertion,history,1,gemini-3.5-flash-lite
+"Chest pain or chest pressure, especially with walking, stairs, or exertion.",history,1,gemini-3.5-flash-lite
+Chest pain or shortness of breath during episodes,history,1,gemini-3.5-flash-lite
+Chest pain or wheezing,history,1,gemini-3.5-flash-lite
+"Chest pain quality: sharp, pressure-like, tearing, burning, or pleuritic.",history,1,gemini-3.5-flash-lite
+"Childhood soft tissue sarcoma (e.g., rhabdomyosarcoma) before age 5",history,0,gemini-3.5-flash-lite
+Chronic cough and sputum production,history,1,gemini-3.5-flash-lite
+Clinical manifestations of hyperandrogenism,history,0,gemini-3.5-flash-lite
+"Collateral history from family/caregiver: what they noticed, timeline, safety concerns.",history,1,gemini-3.5-flash-lite
+Combined UMN and LMN signs in same region,exam_finding,1,gemini-3.5-flash-lite
+Confirm the symmetrical distribution of peripheral,exam_finding,0,gemini-3.5-flash-lite
+"Cough, wheezing, sputum, smoking history, COPD/asthma, or interstitial lung disease",history,1,gemini-3.5-flash-lite
+Current medications,history,0,gemini-3.5-flash-lite
+Current medications including over-the-counter antacids,history,1,gemini-3.5-flash-lite
+"Current medications, especially anticoagulants, immunosuppressants, hydralazine, isoniazid, procainamide, or chemotherapy.",history,1,gemini-3.5-flash-lite
+"Current medications, especially antiplatelets, statins, anticoagulants, diabetes drugs, and blood pressure medications.",history,1,gemini-3.5-flash-lite
+"Current medications, especially insulin or sulfonylureas",history,1,gemini-3.5-flash-lite
+"Current medications: antiplatelets, anticoagulants, statins, blood pressure drugs, diabetes drugs, estrogen therapy.",history,1,gemini-3.5-flash-lite
+Current vital signs and mental status,exam_finding,1,gemini-3.5-flash-lite
+"Daily function: finances, medications, cooking, shopping, driving, appointments, work, hygiene, dressing, bathing.",history,1,gemini-3.5-flash-lite
+"Description of the episodes (loss of consciousness, convulsions, duration)",history,1,gemini-3.5-flash-lite
+Detailed description and timing of the shaking episodes and post-episode behavior,history,1,gemini-3.5-flash-lite
+"Detailed description of rash (appearance, distribution, duration)",history,1,gemini-3.5-flash-lite
+Details of swallowing difficulties,history,0,gemini-3.5-flash-lite
+Developmental milestones and regression timeline,history,1,gemini-3.5-flash-lite
+Diabetes history,history,0,gemini-3.5-flash-lite
+Diarrhea,history,0,gemini-3.5-flash-lite
+"Did the heart racing, tremor, heat intolerance, sweating, weight loss, diarrhea, insomnia, or anxiety-like symptoms start",history,1,gemini-3.5-flash-lite
+Differential diagnostic features of the whole body and infection,not_a_question,1,gemini-3.5-flash-lite
+"Differential diagnostic features of the whole body, heart, rheumatism, and tumors.",not_a_question,1,gemini-3.5-flash-lite
+Differentiate absence epilepsy vs focal epilepsy vs other subtypes of generalized epilepsy,not_a_question,1,gemini-3.5-flash-lite
+Difficulty breathing when lying flat (orthopnea),history,0,gemini-3.5-flash-lite
+Difficulty in Exhaust,history,0,gemini-3.5-flash-lite
+Dizziness and fainting,history,1,gemini-3.5-flash-lite
+"Dizziness, fainting, or near-fainting",history,1,gemini-3.5-flash-lite
+"Dizziness, near-fainting, or fainting, especially during activity.",history,1,gemini-3.5-flash-lite
+Do symptoms improve with movement and worsen after resting?,history,1,gemini-3.5-flash-lite
+"Do the joints look or feel swollen, warm, or tender?",exam_finding,1,gemini-3.5-flash-lite
+"Do you experience any weakness, numbness, or difficulty speaking during episodes?",history,1,gemini-3.5-flash-lite
+Do you have a history of heart valve disease or a prosthetic heart valve?,history,1,gemini-3.5-flash-lite
+"Do you have a personal or family history of Graves disease, thyroid disease, or autoimmune disease?",history,1,gemini-3.5-flash-lite
+Do you have any skin findings like painful red bumps on fingers/toes or splinter hemorrhages?,exam_finding,1,gemini-3.5-flash-lite
+"Do you have eye pain, gritty eyes, double vision, light sensitivity, or eyes that seem to bulge",history,1,gemini-3.5-flash-lite
+"Do you have fever, recent infection, rash, mouth ulcers, eye pain/redness, psoriasis, nail pitting, diarrhea, urinary symptoms, or a recent tick bite?",history,1,gemini-3.5-flash-lite
+"Do you have neck swelling, neck pain, trouble swallowing, or a new thyroid lump?",history,1,gemini-3.5-flash-lite
+"Do you have numbness or tingling in the hands, trouble gripping objects, or loss of hand function?",history,1,gemini-3.5-flash-lite
+"Do you have severe sudden pain in one joint, especially the big toe, ankle, or knee?",history,1,gemini-3.5-flash-lite
+Does the dizziness occur with specific head movements like rolling over in bed or looking up?,history,1,gemini-3.5-flash-lite
+"Drug use, especially cocaine/amphetamines.",history,0,gemini-3.5-flash-lite
+Duration and amount of bleeding,history,1,gemini-3.5-flash-lite
+Duration and frequency of mood episodes,history,1,gemini-3.5-flash-lite
+Duration and onset type of symptom ,history,1,gemini-3.5-flash-lite
+"Duration and pattern of cough, shortness of breath, wheeze, chest pain, exercise tolerance, and whether symptoms are progressive.",history,1,gemini-3.5-flash-lite
+Duration and pattern of morning stiffness,history,1,gemini-3.5-flash-lite
+Duration and progression of cough,history,1,gemini-3.5-flash-lite
+Duration and progression of ear pain and fever,history,1,gemini-3.5-flash-lite
+Duration and progression of skin lesions,history,1,gemini-3.5-flash-lite
+Duration and progression of symptoms,history,1,gemini-3.5-flash-lite
+Duration and progression of visual symptoms,history,1,gemini-3.5-flash-lite
+Duration of symptoms and whether they recurred.,history,1,gemini-3.5-flash-lite
+"ENT (ear, nose, and throat) / respiratory problems.",history,1,gemini-3.5-flash-lite
+Ear morphology and any other craniofacial anomalies,exam_finding,1,gemini-3.5-flash-lite
+Ear morphology and mandibular morphology,exam_finding,1,gemini-3.5-flash-lite
+Easy bruising or purple stretch marks,history,1,gemini-3.5-flash-lite
+"Erectile dysfunction in men, which may suggest aortoiliac disease.",history,1,gemini-3.5-flash-lite
+Exact symptom onset time and last-known-well time.,history,1,gemini-3.5-flash-lite
+Exercise tolerance and functional limitation.,history,1,gemini-3.5-flash-lite
+Exercise tolerance compared with baseline,history,0,gemini-3.5-flash-lite
+"Exposure history (camping, animals, other people with similar symptoms)",history,1,gemini-3.5-flash-lite
+Exposure to cats or other animals,history,1,gemini-3.5-flash-lite
+"Exposure to lung irritants (dust, fumes, secondhand smoke)",history,1,gemini-3.5-flash-lite
+"Exposure to new foods, plants, or animals",history,1,gemini-3.5-flash-lite
+Exposure to sick contacts or RSV,history,1,gemini-3.5-flash-lite
+Exposure to the sick,history,0,gemini-3.5-flash-lite
+"Eye symptoms (redness, pain, vision changes)",history,1,gemini-3.5-flash-lite
+Eye symptoms or hearing changes,history,1,gemini-3.5-flash-lite
+"Eye symptoms: redness, pain, light sensitivity, blurry vision, floaters, or vision loss.",history,1,gemini-3.5-flash-lite
+"Face droop, arm or leg weakness, numbness, speech trouble, confusion, vision loss, double vision, dizziness, trouble walking, or severe headache.",history,1,gemini-3.5-flash-lite
+Facial muscle movement ability,exam_finding,0,gemini-3.5-flash-lite
+Family history of asthma or allergies,history,1,gemini-3.5-flash-lite
+Family history of bleeding problems,history,0,gemini-3.5-flash-lite
+"Family history of dementia, young-onset dementia, Parkinson disease, or psychiatric/neurologic disease.",history,1,gemini-3.5-flash-lite
+Family history of eye conditions,history,0,gemini-3.5-flash-lite
+"Family history of pulmonary hypertension, sudden death, unexplained heart failure, or clotting disease",history,1,gemini-3.5-flash-lite
+Family history of similar conditions,history,0,gemini-3.5-flash-lite
+Family history of thyroid disease or autoimmune disease?,history,1,gemini-3.5-flash-lite
+Family history of thyroid or autoimmune problems,history,1,gemini-3.5-flash-lite
+Fatigue and muscle weakness,history,1,gemini-3.5-flash-lite
+Feeding and hydration status,history,1,gemini-3.5-flash-lite
+Feeding pattern and urine output,history,1,gemini-3.5-flash-lite
+"Feeding patterns, fasting duration, and episodes during illness",history,1,gemini-3.5-flash-lite
+Fever and cough progression,history,1,gemini-3.5-flash-lite
+Fever and vital signs,exam_finding,1,gemini-3.5-flash-lite
+Fever highest temprature,history,0,gemini-3.5-flash-lite
+Fever or chills,history,1,gemini-3.5-flash-lite
+Fever or general symptoms,history,1,gemini-3.5-flash-lite
+Fever or productive cough,history,1,gemini-3.5-flash-lite
+Fever pattern and duration,history,1,gemini-3.5-flash-lite
+Fever pattern and height,history,1,gemini-3.5-flash-lite
+"Fever, chills, changes in consciousness, low blood pressure condition",history,1,gemini-3.5-flash-lite
+"Fever, chills, recent viral illness, cough, sore throat, or flu-like symptoms.",history,1,gemini-3.5-flash-lite
+"Fever, confusion, severe agitation, vomiting, or severe diarrhea?",history,1,gemini-3.5-flash-lite
+"Fever, night sweats, unintentional weight loss, fatigue, and appetite changes.",history,1,gemini-3.5-flash-lite
+First-degree relative with a Li-Fraumeni core cancer diagnosed before age 45,history,0,gemini-3.5-flash-lite
+Fixed or Mobile,exam_finding,1,gemini-3.5-flash-lite
+Foot hygiene and sock/shoe habits,history,1,gemini-3.5-flash-lite
+Footwear habits,history,0,gemini-3.5-flash-lite
+Frequency and pattern of fevers,history,1,gemini-3.5-flash-lite
+Frequency and progression of episodes over time,history,1,gemini-3.5-flash-lite
+Frequency of chest infections,history,0,gemini-3.5-flash-lite
+Frequency of patellar dislocations,history,0,gemini-3.5-flash-lite
+"Functional baseline and current ability to walk, speak, swallow, and care for self.",history,1,gemini-3.5-flash-lite
+GI bleeding warning signs,history,1,gemini-3.5-flash-lite
+Gastrointestinal and heart  Alarm Symptoms like weight loss or bleeding or trouble swallowing,history,1,gemini-3.5-flash-lite
+HPV vaccination history,history,0,gemini-3.5-flash-lite
+Hair loss pattern and other skin changes,history,1,gemini-3.5-flash-lite
+"Hand numbness, tingling, weakness, and shoulder movement",history,1,gemini-3.5-flash-lite
+"Have you ever had thyroid disease, thyroid surgery, neck radiation, or radioactive iodine treatment?",history,1,gemini-3.5-flash-lite
+"Have you ever had thyroid disease, thyroid surgery, radioactive iodine treatment, or thyroid medication use?",history,1,gemini-3.5-flash-lite
+"Have you had a recent dental procedure, surgery, or IV drug use?",history,1,gemini-3.5-flash-lite
+Have you had any fever or other symptoms?,history,1,gemini-3.5-flash-lite
+Have you had any head injury or loss of consciousness?,history,1,gemini-3.5-flash-lite
+"Have you noticed any hearing loss, tinnitus, or ear fullness?",history,1,gemini-3.5-flash-lite
+Have you noticed any new heart murmur or change in a known murmur?,exam_finding,0,gemini-3.5-flash-lite
+Head trauma or recent illness,history,1,gemini-3.5-flash-lite
+Headache characteristics and progression,history,1,gemini-3.5-flash-lite
+"Heart failure symptoms: orthopnea, waking up gasping for air, leg swelling, weight gain, cough, or worsening fatigue.",history,1,gemini-3.5-flash-lite
+"Heart-related symptoms（Palpitations, slow heartbeat, and a feeling of fainting）",history,1,gemini-3.5-flash-lite
+Hematuria and fever,history,1,gemini-3.5-flash-lite
+Hemolytic symptoms,history,0,gemini-3.5-flash-lite
+High cholesterol,history,0,gemini-3.5-flash-lite
+History of active cancer or recent major surgery,history,1,gemini-3.5-flash-lite
+History of antipsychotic medication use,history,0,gemini-3.5-flash-lite
+"History of cancer, especially breast or lung, or chest radiation",history,1,gemini-3.5-flash-lite
+History of diabetes ,history,0,gemini-3.5-flash-lite
+History of diabetes or anemia,history,1,gemini-3.5-flash-lite
+History of diabetes or chronic kidney disease or hypertension,history,1,gemini-3.5-flash-lite
+History of falls or fractures,history,1,gemini-3.5-flash-lite
+History of foot injury,history,0,gemini-3.5-flash-lite
+History of heavy smoking or long-term exposure to lung irritants,history,1,gemini-3.5-flash-lite
+History of hepatitis or liver disease,history,1,gemini-3.5-flash-lite
+History of hypertension,history,0,gemini-3.5-flash-lite
+History of joint injury or overuse,history,1,gemini-3.5-flash-lite
+History of low blood sugar measurements and ER findings,history,1,gemini-3.5-flash-lite
+History of lupus/autoimmunity,history,1,gemini-3.5-flash-lite
+History of recurrent infections or fevers,history,1,gemini-3.5-flash-lite
+History of seizures or head trauma,history,1,gemini-3.5-flash-lite
+History of transient vision loss or amaurosis fugax,history,1,gemini-3.5-flash-lite
+History of trauma or surgery to the pelvis or spine,history,1,gemini-3.5-flash-lite
+How did the skin irritation start?,history,0,gemini-3.5-flash-lite
+How long does each spinning episode last?,history,0,gemini-3.5-flash-lite
+"How long have the joint pain, swelling, or stiffness been going on",history,1,gemini-3.5-flash-lite
+How much alcohol did you drink and over what time period?,history,1,gemini-3.5-flash-lite
+"Hypercalcemia/kidney symptoms: excessive thirst, frequent urination, kidney stones, constipation.",history,1,gemini-3.5-flash-lite
+Hypertension,not_a_question,0,gemini-3.5-flash-lite
+Hypocalcemia (hypoparathyroidism),not_a_question,0,gemini-3.5-flash-lite
+"Identify neurological emergencies requiring urgent treatment (spinal cord compression, respiratory failure)",not_a_question,1,gemini-3.5-flash-lite
+Identify the type of epilepsy and rule out other causes,not_a_question,1,gemini-3.5-flash-lite
+Immunodeficiency (low thymic T-cell counts),test_result,0,gemini-3.5-flash-lite
+Impact on daily activities,history,0,gemini-3.5-flash-lite
+Impact on daily activities ,history,0,gemini-3.5-flash-lite
+Impact on daily activities and function,history,1,gemini-3.5-flash-lite
+Infection History,history,0,gemini-3.5-flash-lite
+"Infection symptoms: fever, sputum, recent URI, sick contacts.",history,1,gemini-3.5-flash-lite
+Intermittent or Continuous,history,0,gemini-3.5-flash-lite
+Involvement of other sites ,history,0,gemini-3.5-flash-lite
+"Is it a single eyelid or oromandibular, or both?",history,1,gemini-3.5-flash-lite
+Is it paroxysmal exacerbation?,history,0,gemini-3.5-flash-lite
+Is it photophobia,history,0,gemini-3.5-flash-lite
+"Is it the case that ""the entire side of the face cannot move""",history,0,gemini-3.5-flash-lite
+Is morning stiffness lasting more than 30–60 minutes?,history,0,gemini-3.5-flash-lite
+Is the walking unstable，sudden muscle twitching,history,1,gemini-3.5-flash-lite
+Is there accompanying visual impairment and general symptoms,history,1,gemini-3.5-flash-lite
+Is there any fainting or near-fainting,history,0,gemini-3.5-flash-lite
+Is there enlarged spleen / abdominal mass,exam_finding,1,gemini-3.5-flash-lite
+Itching or other symptoms associated with the lesions,history,1,gemini-3.5-flash-lite
+"Joint involvement (which joints, swelling, stiffness, timing)",history,1,gemini-3.5-flash-lite
+"Joint symptoms, especially ankle swelling or pain.",history,1,gemini-3.5-flash-lite
+Kidney disease or dialysis history.,history,1,gemini-3.5-flash-lite
+"Language, learning, behavioral, or muscle tone abnormalities",history,1,gemini-3.5-flash-lite
+Last menstrual period and whether in pregnancy station,history,1,gemini-3.5-flash-lite
+Learning and behavioral abilities,history,1,gemini-3.5-flash-lite
+Leg swelling and abdominal bloating,history,1,gemini-3.5-flash-lite
+Leg swelling or venous symptoms.,history,1,gemini-3.5-flash-lite
+"Leg swelling, abdominal bloating, weight gain, or reduced urination",history,1,gemini-3.5-flash-lite
+Lesion morphology,exam_finding,0,gemini-3.5-flash-lite
+Lightheadedness or near-syncope on standing,history,0,gemini-3.5-flash-lite
+Local pain and swelling，any fever or chills,history,1,gemini-3.5-flash-lite
+Location and appearance of the rash,history,1,gemini-3.5-flash-lite
+Location and character of the pain,history,1,gemini-3.5-flash-lite
+Location and characteristics of the lump,history,1,gemini-3.5-flash-lite
+Location and characteristics of the mass,history,1,gemini-3.5-flash-lite
+Location and migration of pain,history,1,gemini-3.5-flash-lite
+Location and nature of joint pain,history,1,gemini-3.5-flash-lite
+Lying flat or experiencing difficulty swallowing or breathing at night,history,1,gemini-3.5-flash-lite
+Mechanism of injury,history,0,gemini-3.5-flash-lite
+Medication allergies and bleeding history before antiplatelet or anticoagulant decisions.,history,1,gemini-3.5-flash-lite
+"Medication allergies, especially NSAID or colchicine intolerance.",history,1,gemini-3.5-flash-lite
+"Medication history, especially NSAIDs, ACE inhibitors, or diuretics",history,1,gemini-3.5-flash-lite
+"Medication history, especially immune checkpoint inhibitors, interferon, anti-TNF agents, or other drugs associated with sarcoid-like reactions.",history,1,gemini-3.5-flash-lite
+"Medication review: anticholinergics, benzodiazepines, opioids, sedatives, sleep aids, antihistamines, bladder medications.",history,1,gemini-3.5-flash-lite
+Medication usage history,history,0,gemini-3.5-flash-lite
+"Medication usage such as lithium, amiodarone, iodine supplements, immune therapy, iron, calcium, or biotin?",history,1,gemini-3.5-flash-lite
+Medication use (especially blood thinners or NSAIDs),history,1,gemini-3.5-flash-lite
+"Medication use, especially blood pressure medicines, diuretics, nitrates, anticoagulants, and rate-controlling drugs.",history,1,gemini-3.5-flash-lite
+Medications that might affect bladder function,history,0,gemini-3.5-flash-lite
+"Menstrual history (regularity, last period)",history,1,gemini-3.5-flash-lite
+Menstrual history including heavier or irregular periods,history,1,gemini-3.5-flash-lite
+Menstrual irregularities or pregnancy,history,1,gemini-3.5-flash-lite
+Migration of pain from periumbilical region to right lower quadrant,history,0,gemini-3.5-flash-lite
+Mitigating factors,history,0,gemini-3.5-flash-lite
+Monocular diplopia (double vision),history,0,gemini-3.5-flash-lite
+"Mood symptoms: depression, anxiety, apathy, grief, suicidal thoughts.",history,1,gemini-3.5-flash-lite
+Morning headache or inattention,history,1,gemini-3.5-flash-lite
+Morning stiffness lasting less than 30 minutes (less strict about the format),history,0,gemini-3.5-flash-lite
+Morphology and distribution of skin lesions,exam_finding,1,gemini-3.5-flash-lite
+"Multiple primary cancers in the same individual, including two or more core LFS cancers",history,1,gemini-3.5-flash-lite
+NSAID use,history,0,gemini-3.5-flash-lite
+Nasal discharge characteristics,history,0,gemini-3.5-flash-lite
+Nature of tremor (resting vs action),history,1,gemini-3.5-flash-lite
+Nausea and vomiting,history,1,gemini-3.5-flash-lite
+Nausea or vomiting,history,1,gemini-3.5-flash-lite
+"Neck swelling details including pain, tenderness, swallowing difficulty, or voice change",history,1,gemini-3.5-flash-lite
+"Neurologic symptoms: facial weakness, numbness, weakness, headaches, seizures, or new confusion.",history,1,gemini-3.5-flash-lite
+Neurological and cardiopulmonary warning signs,not_a_question,1,gemini-3.5-flash-lite
+Neurological compression symptoms,not_a_question,0,gemini-3.5-flash-lite
+Neurological symptoms,history,0,gemini-3.5-flash-lite
+"Neurological symptoms (speech difficulty, weakness, seizures, confusion)",history,1,gemini-3.5-flash-lite
+Neurological symptoms like leg weakness or numbness,history,1,gemini-3.5-flash-lite
+"Night/early morning symptoms: “Do you wake up coughing, wheezing, or short of breath?”",history,1,gemini-3.5-flash-lite
+No fluctuations of symptoms with time of day,history,0,gemini-3.5-flash-lite
+"No numbness, tingling, or sensory loss",history,1,gemini-3.5-flash-lite
+"Nonhealing wounds, ulcers, black toes, skin breakdown, or infection.",history,1,gemini-3.5-flash-lite
+Numbness or tingling in the foot,history,1,gemini-3.5-flash-lite
+Occupation and daily activities (prolonged standing or walking),history,1,gemini-3.5-flash-lite
+Onset and duration of abdominal and back pain,history,1,gemini-3.5-flash-lite
+Onset and duration of blurred vision and double vision,history,1,gemini-3.5-flash-lite
+Onset and duration of erectile dysfunction,history,1,gemini-3.5-flash-lite
+Onset and duration of eye turning,history,1,gemini-3.5-flash-lite
+Onset and duration of fatigue and memory loss,history,1,gemini-3.5-flash-lite
+Onset and duration of hip and groin pain,history,1,gemini-3.5-flash-lite
+Onset and duration of symptoms,history,1,gemini-3.5-flash-lite
+Onset and duration of vision loss,history,1,gemini-3.5-flash-lite
+Onset and location of pain,history,1,gemini-3.5-flash-lite
+"Onset and migration of pain (started periumbilical, now right lower quadrant)",history,1,gemini-3.5-flash-lite
+Onset and progression of abdominal pain,history,1,gemini-3.5-flash-lite
+Onset and progression of facial changes,history,1,gemini-3.5-flash-lite
+Onset and progression of fatigue and weakness,history,1,gemini-3.5-flash-lite
+Onset and progression of jaundice,history,1,gemini-3.5-flash-lite
+Onset and progression of leg weakness,history,1,gemini-3.5-flash-lite
+Onset and progression of memory loss,history,1,gemini-3.5-flash-lite
+"Onset and progression of pain, whether the severity of the pain far exceeds the appearance",history,1,gemini-3.5-flash-lite
+Onset and progression of shortness of breath and leg swelling,history,1,gemini-3.5-flash-lite
+Onset and progression of speech and swallowing difficulties,history,1,gemini-3.5-flash-lite
+Onset and progression of speech difficulties,history,1,gemini-3.5-flash-lite
+Onset and progression of symptoms,history,1,gemini-3.5-flash-lite
+"Onset and progression of symptoms,Whether various problems gradually arise after reaching adulthood",history,1,gemini-3.5-flash-lite
+Onset and progression of urinary symptoms,history,1,gemini-3.5-flash-lite
+Onset and progression of weakness,history,1,gemini-3.5-flash-lite
+Onset and progression of weakness and sensory loss,history,1,gemini-3.5-flash-lite
+Onset of symptoms,history,0,gemini-3.5-flash-lite
+Onset of symptoms and Sudden or gradual,history,1,gemini-3.5-flash-lite
+Onset or  Duration or Worsening,history,1,gemini-3.5-flash-lite
+Onset time and the progress of the disease course,history,1,gemini-3.5-flash-lite
+"Onset, duration, and progression of memory or thinking problems.",history,1,gemini-3.5-flash-lite
+"Onset, duration, and progression of shortness of breath",history,1,gemini-3.5-flash-lite
+Orthopnea and paroxysmal nocturnal dyspnea,history,1,gemini-3.5-flash-lite
+Other cranial nerve symptoms,history,0,gemini-3.5-flash-lite
+Other physical or morphological abnormalities,history,1,gemini-3.5-flash-lite
+"Pain characteristics (constant vs positional, severity 1-10)",history,1,gemini-3.5-flash-lite
+"Pain characteristics (sharp, dull, with pressure only)",history,1,gemini-3.5-flash-lite
+Pain progression,history,0,gemini-3.5-flash-lite
+Pain worse with weight-bearing or walking,history,1,gemini-3.5-flash-lite
+Palpitations,history,0,gemini-3.5-flash-lite
+"Palpitations, fainting, dizziness, severe weakness, or sweating.",history,1,gemini-3.5-flash-lite
+"Palpitations, irregular heartbeat, or known atrial fibrillation.",history,1,gemini-3.5-flash-lite
+"Parkinsonism or gait symptoms: tremor, stiffness, falls, shuffling gait.",history,1,gemini-3.5-flash-lite
+Past history of similar rashes or skin conditions,history,1,gemini-3.5-flash-lite
+"Positional nature: worse lying flat, better sitting up or leaning forward.",history,1,gemini-3.5-flash-lite
+Pregnancy status if relevant.,history,0,gemini-3.5-flash-lite
+"Pregnancy status or plans for pregnancy, if relevant",history,1,gemini-3.5-flash-lite
+Prematurity or young age under 12 weeks,history,1,gemini-3.5-flash-lite
+Presence and duration of enlarged liver or swollen abdomen,history,1,gemini-3.5-flash-lite
+"Presence of any other bleeding (gums, cuts, heavy periods)",history,1,gemini-3.5-flash-lite
+Presence of aura or warning signs before episodes,history,1,gemini-3.5-flash-lite
+Presence of chest pain,history,0,gemini-3.5-flash-lite
+Presence of diarrhea or abdominal pain,history,1,gemini-3.5-flash-lite
+"Presence of itching, pain, or discharge",history,1,gemini-3.5-flash-lite
+Presence of joint swelling or redness,history,1,gemini-3.5-flash-lite
+Presence of morning erections,history,0,gemini-3.5-flash-lite
+Presence of muscle twitching or cramps,history,1,gemini-3.5-flash-lite
+Presence of nipple fissures or cracks,history,1,gemini-3.5-flash-lite
+"Presence of other neurological symptoms (arm/leg weakness, speech changes)",history,1,gemini-3.5-flash-lite
+Presence of pain or burning during urination,history,1,gemini-3.5-flash-lite
+Presence of pain or itching,history,1,gemini-3.5-flash-lite
+Presence of regurgitation or sour taste,history,1,gemini-3.5-flash-lite
+Presence of sudden worsening or acute change in pain intensity,history,1,gemini-3.5-flash-lite
+Previous back problems or surgeries,history,1,gemini-3.5-flash-lite
+Previous clinical evaluations or tests,test_result,0,gemini-3.5-flash-lite
+"Prior TIA, stroke, carotid disease, atrial fibrillation, heart valve disease, heart failure, or recent heart attack.",history,1,gemini-3.5-flash-lite
+"Prior asthma diagnosis, prior spirometry/PFTs, prior ER visits, hospitalizations, ICU/intubation.",history,1,gemini-3.5-flash-lite
+"Prior blood clots, pulmonary embolism, DVT, miscarriages, clotting disorders, or anticoagulant use",history,1,gemini-3.5-flash-lite
+"Prior cardiac workup — has the patient ever had a stress test, cath, or known coronary disease? ""First episode ever"" vs ""third hospitalization this year"" are completely different cases.",history,1,gemini-3.5-flash-lite
+"Prior chest imaging abnormalities, prior biopsy, autoimmune disease, cancer history, or known granulomatous disease. Family history of sarcoidosis or autoimmune disease.",history,1,gemini-3.5-flash-lite
+"Prior echocardiogram results, valve measurements, or cardiology follow-up.",test_result,1,gemini-3.5-flash-lite
+"Prior murmur, known valve disease, bicuspid aortic valve, rheumatic fever, or congenital heart disease.",history,1,gemini-3.5-flash-lite
+Prior vascular procedures,history,0,gemini-3.5-flash-lite
+Prodromal symptoms or atypical manifestations of seizures,history,1,gemini-3.5-flash-lite
+Progressive symptom course without remission,not_a_question,0,gemini-3.5-flash-lite
+"Psychosis or perception changes: visual hallucinations, paranoia, delusions.",history,1,gemini-3.5-flash-lite
+Pulsatile abdominal mass around the umbilicus,exam_finding,0,gemini-3.5-flash-lite
+"Radiation to shoulder, neck, back, jaw, or arm.",history,1,gemini-3.5-flash-lite
+Rash sequence,history,0,gemini-3.5-flash-lite
+Recent cardiac procedures or surgeries,history,1,gemini-3.5-flash-lite
+Recent event that may cause the symptom,history,0,gemini-3.5-flash-lite
+Recent eye trauma,history,0,gemini-3.5-flash-lite
+"Recent illnesses, infections, or dehydration",history,1,gemini-3.5-flash-lite
+Recent infections or illnesses in the past month,history,1,gemini-3.5-flash-lite
+Recent prolonged immobility or long-distance travel,history,1,gemini-3.5-flash-lite
+Recent trauma or skin break，Whether it turns red rapidly，blister or abnormality when touched,history,1,gemini-3.5-flash-lite
+Recent travel history,history,0,gemini-3.5-flash-lite
+"Recently experiencing stress, using new toothpaste, wearing braces, having trauma, or taking new medication",history,1,gemini-3.5-flash-lite
+"Recognize red flag symptoms (back pain, bowel/bladder, respiratory, falls)",history,1,gemini-3.5-flash-lite
+Red Flag Issue,not_a_question,0,gemini-3.5-flash-lite
+"Red flags for ACS: exertional pressure, nausea, diaphoresis, coronary disease risk factors.",history,1,gemini-3.5-flash-lite
+"Red flags for PE: pleuritic pain with leg swelling, recent travel, surgery, cancer, estrogen use, prior clots.",history,1,gemini-3.5-flash-lite
+"Red flags for aortic dissection: sudden tearing chest/back pain, neurologic symptoms, pulse difference.",history,1,gemini-3.5-flash-lite
+"Red flags requiring urgent escalation: syncope, severe resting dyspnea, oxygen saturation low at rest, cyanosis, hypotension, severe edema, or chest pain",exam_finding,1,gemini-3.5-flash-lite
+"Red flags: ongoing weakness, trouble speaking, severe headache, confusion, chest pain, fainting, or repeated episodes.",history,1,gemini-3.5-flash-lite
+"Red flags: trouble speaking, blue lips, severe fatigue, confusion, peak flow very low if known.",history,1,gemini-3.5-flash-lite
+"Reduced exercise tolerance progressing over years, not hours or days",history,0,gemini-3.5-flash-lite
+Relationship of symptoms to meals and position,history,1,gemini-3.5-flash-lite
+Respiratory severity,not_a_question,0,gemini-3.5-flash-lite
+"Rest pain, especially foot pain at night or pain relieved by dangling the leg.",history,1,gemini-3.5-flash-lite
+Risk factor profile for abdominal aortic aneurysm,history,0,gemini-3.5-flash-lite
+Rovsing sign positive,exam_finding,0,gemini-3.5-flash-lite
+"Safety: driving accidents, getting lost, leaving stove on, falls, wandering, financial exploitation, firearms, living alone.",history,1,gemini-3.5-flash-lite
+"Screen for treatable or specific etiologies (metabolic, drug, toxic, paraneoplastic)",test_result,1,gemini-3.5-flash-lite
+"Sensation in the saddle area (between legs, around anus)",history,0,gemini-3.5-flash-lite
+Sense whether a trick exists,not_a_question,0,gemini-3.5-flash-lite
+"Severe sleepiness, confusion, very low body temperature, or markedly slowed heart rate?",history,1,gemini-3.5-flash-lite
+Sexual function,history,0,gemini-3.5-flash-lite
+Shortness of breath lying flat or waking up gasping,history,1,gemini-3.5-flash-lite
+Shortness of breath with exertion and lying flat,history,1,gemini-3.5-flash-lite
+"Shortness of breath, especially when lying down.",history,0,gemini-3.5-flash-lite
+Significant weight loss and muscle wasting in advanced stages,exam_finding,1,gemini-3.5-flash-lite
+"Skin changes, especially tender red shin bumps, rashes, scars/tattoos becoming raised, or skin lumps.",exam_finding,1,gemini-3.5-flash-lite
+"Skin, hair changes",exam_finding,1,gemini-3.5-flash-lite
+"Sleep apnea symptoms: loud snoring, witnessed apneas, daytime sleepiness",history,1,gemini-3.5-flash-lite
+Sleep disruption (woken by pain/numbness),history,0,gemini-3.5-flash-lite
+"Sleep: insomnia, sleep apnea symptoms, acting out dreams, daytime sleepiness.",history,1,gemini-3.5-flash-lite
+Smoking history,history,0,gemini-3.5-flash-lite
+"Smoking history (pack-years, quit date)",history,1,gemini-3.5-flash-lite
+Smoking/vaping history and occupational dust/chemical exposures.,history,1,gemini-3.5-flash-lite
+Smoking/vaping/cannabis exposure and secondhand smoke exposure.,history,1,gemini-3.5-flash-lite
+Snoring pattern and loudness,history,1,gemini-3.5-flash-lite
+Social interaction and eye contact,exam_finding,1,gemini-3.5-flash-lite
+Specific Location,history,0,gemini-3.5-flash-lite
+"Specific cognitive domains: memory, word-finding, attention, planning, judgment, visuospatial problems, getting lost.",history,1,gemini-3.5-flash-lite
+Specific location of pain,history,0,gemini-3.5-flash-lite
+Specific manifestations of difficulty in urination,history,0,gemini-3.5-flash-lite
+Start time and frequency of episodes,history,1,gemini-3.5-flash-lite
+"Start time, initial state, whether it spreads of the rash",history,1,gemini-3.5-flash-lite
+Stool color,history,0,gemini-3.5-flash-lite
+Stroke symptoms,history,0,gemini-3.5-flash-lite
+"Stroke/TIA history, stepwise decline, focal weakness, speech changes.",history,1,gemini-3.5-flash-lite
+"Sudden onset of limb pain, coldness, numbness, weakness, or color change.",history,1,gemini-3.5-flash-lite
+Sudden onset of severe tearing pain,history,1,gemini-3.5-flash-lite
+Sun exposure history ,history,0,gemini-3.5-flash-lite
+Swelling,history,0,gemini-3.5-flash-lite
+Swelling and bruising progression,history,1,gemini-3.5-flash-lite
+"Symptom cluster: wheezing, chest tightness, cough, shortness of breath.",history,1,gemini-3.5-flash-lite
+Symptom distribution and range,history,1,gemini-3.5-flash-lite
+Symptom improvement with bronchodilator therapy,history,0,gemini-3.5-flash-lite
+"Symptoms related to the heart, brain, and peripheral nerves",history,1,gemini-3.5-flash-lite
+Symptoms that occur without water intake;,history,0,gemini-3.5-flash-lite
+Symptoms worse at night and early morning,history,0,gemini-3.5-flash-lite
+Syncope or near-syncope,history,1,gemini-3.5-flash-lite
+Systemic inflammatory activity and cardiopulmonary involvement,exam_finding,1,gemini-3.5-flash-lite
+"TB/fungal exposure risks: travel, incarceration/shelter exposure, known TB contact, immunosuppression, occupational/environmental exposures, mold/cave/bird/bat exposure.",history,1,gemini-3.5-flash-lite
+Takeoff Time and Duration of heartbeat ,history,1,gemini-3.5-flash-lite
+Tenderness at McBurney's point,exam_finding,0,gemini-3.5-flash-lite
+The bladder is not emptied,history,0,gemini-3.5-flash-lite
+The duration of each episode,history,0,gemini-3.5-flash-lite
+The location and occurrence time of edema,history,1,gemini-3.5-flash-lite
+Thrombus-related symptoms,history,0,gemini-3.5-flash-lite
+Time course,history,0,gemini-3.5-flash-lite
+"Timeline and progression of fatigue, cold intolerance, weight gain, and constipation",history,1,gemini-3.5-flash-lite
+Timing and amount of blood in vomit and stool,history,1,gemini-3.5-flash-lite
+"Timing and pattern: “When do the breathing symptoms happen, and do they come and go?”",history,1,gemini-3.5-flash-lite
+Timing and progression of shortness of breath and chest pressure,history,1,gemini-3.5-flash-lite
+Timing of symptom onset (hours vs days - critical for surgical urgency),history,1,gemini-3.5-flash-lite
+Timing of symptoms relative to meals,history,0,gemini-3.5-flash-lite
+Timing of vomiting relative to meals,history,0,gemini-3.5-flash-lite
+Travel history and exposure to undercooked pork,history,1,gemini-3.5-flash-lite
+"Travel history, contact history, liver disease history, and medication history",history,1,gemini-3.5-flash-lite
+"Trembling in the head, voice, or legs",history,1,gemini-3.5-flash-lite
+Triggers and relieving factors,history,1,gemini-3.5-flash-lite
+Triggers like stress or sun exposure,history,1,gemini-3.5-flash-lite
+"Triggers such as sleep deprivation, stress, or alcohol",history,1,gemini-3.5-flash-lite
+"Triggers: cold air, allergens, tobacco smoke, strong odors",history,1,gemini-3.5-flash-lite
+Type of foods that trigger symptoms,history,0,gemini-3.5-flash-lite
+Unilateral leg involvement,exam_finding,0,gemini-3.5-flash-lite
+Urinary symptoms or urination,history,1,gemini-3.5-flash-lite
+"Urine changes: color, foam, volume, nocturia",history,1,gemini-3.5-flash-lite
+Urine output and color changes,history,1,gemini-3.5-flash-lite
+Vaginal itching,history,0,gemini-3.5-flash-lite
+"Vascular risk factors: high blood pressure, diabetes, high cholesterol, smoking, sleep apnea, kidney disease.",history,1,gemini-3.5-flash-lite
+Vision or hearing impairment that may mimic or worsen cognitive impairment.,history,1,gemini-3.5-flash-lite
+Vision problems or nystagmus,exam_finding,1,gemini-3.5-flash-lite
+"Walking ability (can they walk, use stairs, stand from sitting)",history,1,gemini-3.5-flash-lite
+Walking distance before symptoms start and whether this has worsened.,history,1,gemini-3.5-flash-lite
+Weight changes or difficulty losing weight,history,1,gemini-3.5-flash-lite
+Weight gain pattern and distribution,history,1,gemini-3.5-flash-lite
+Wet diaper count,history,0,gemini-3.5-flash-lite
+"What medications or supplements are you taking such as NSAIDs, steroids, blood thinners, or immune-suppressing medicines?",history,1,gemini-3.5-flash-lite
+Wheezing,exam_finding,0,gemini-3.5-flash-lite
+When did the vomiting start and how many times have you vomited?,history,1,gemini-3.5-flash-lite
+"Where the leg pain occurs: calf, thigh, buttock, foot, or toes.",history,1,gemini-3.5-flash-lite
+"Whether hormones, chemotherapy drugs or immunosuppressants are used",history,1,gemini-3.5-flash-lite
+Whether multiple systems are affected simultaneously,history,0,gemini-3.5-flash-lite
+Whether pain is brought on by walking or stairs and relieved by rest.,history,1,gemini-3.5-flash-lite
+Whether symptoms are completely resolved or still present.,history,1,gemini-3.5-flash-lite
+"Whether symptoms began suddenly, fluctuate during the day, or are associated with fever, infection, new medicines, intoxication, or hospitalization.",history,1,gemini-3.5-flash-lite
+Whether symptoms were sudden versus gradual/spreading.,history,1,gemini-3.5-flash-lite
+Whether the patella self-reduces after dislocation ,history,0,gemini-3.5-flash-lite
+"Whether the skin lesion has undergone malignant transformation, vascular injury, or necrosis",not_a_question,1,gemini-3.5-flash-lite
+Whether there is a complete recovery between episodes,history,0,gemini-3.5-flash-lite
+"Which joints are painful or swollen, especially knuckles, finger middle joints, wrists, toes, or balls of the feet?",history,1,gemini-3.5-flash-lite
+abdominal bloating,history,0,gemini-3.5-flash-lite
+abdominal bloating or distension,history,1,gemini-3.5-flash-lite
+abdominal pain,history,0,gemini-3.5-flash-lite
+abdominal swelling suggestive of enlarged liver/spleen,exam_finding,0,gemini-3.5-flash-lite
+ability to bear weight and functional limitation,history,1,gemini-3.5-flash-lite
+ability to bear weight and range of motion,exam_finding,1,gemini-3.5-flash-lite
+ability to move the foot or walk ,history,1,gemini-3.5-flash-lite
+ability to swallow liquids and saliva,history,1,gemini-3.5-flash-lite
+abnormal vaginal bleeding,history,0,gemini-3.5-flash-lite
+absence of alarm features like unintentional weight loss,history,0,gemini-3.5-flash-lite
+"absence of fever, blood in stool, and abdominal pain",history,1,gemini-3.5-flash-lite
+"accompany symptom such as dizziness, chest tightness, fainting, or shortness of breath",history,1,gemini-3.5-flash-lite
+age and timing of tooth eruption symptoms,history,1,gemini-3.5-flash-lite
+age at onset and progression of weakness,history,1,gemini-3.5-flash-lite
+aggravation of migraine by physical activity,history,0,gemini-3.5-flash-lite
+agitation,history,0,gemini-3.5-flash-lite
+airway or breathing symptoms,history,1,gemini-3.5-flash-lite
+alcohol  history,history,0,gemini-3.5-flash-lite
+alcohol consumption,history,0,gemini-3.5-flash-lite
+alcohol history,history,0,gemini-3.5-flash-lite
+alcohol or substance use,history,1,gemini-3.5-flash-lite
+alcohol use history,history,0,gemini-3.5-flash-lite
+alcohol use or stimulant or cocaine use,history,1,gemini-3.5-flash-lite
+"alcohol, supplements, and medication exposures",history,1,gemini-3.5-flash-lite
+amount and pattern of food restriction,history,1,gemini-3.5-flash-lite
+amount and timing of recent alcohol intake,history,1,gemini-3.5-flash-lite
+amount of blood being coughed up,history,0,gemini-3.5-flash-lite
+"anemia symptoms, or infection with bleeding tendency,",history,1,gemini-3.5-flash-lite
+ankle swelling,history,0,gemini-3.5-flash-lite
+any activities that worsen or relieve symptoms,history,1,gemini-3.5-flash-lite
+"any associated symptoms like nausea, vomiting, or fever",history,1,gemini-3.5-flash-lite
+any changes in size or shape over time,history,1,gemini-3.5-flash-lite
+any discharge or sores,history,1,gemini-3.5-flash-lite
+any episodes at rest or waking from sleep,history,1,gemini-3.5-flash-lite
+any history of blood loss,history,0,gemini-3.5-flash-lite
+any history of liver disease or hepatitis,history,1,gemini-3.5-flash-lite
+any neurological symptoms like numbness or weakness in legs,history,1,gemini-3.5-flash-lite
+any other associated symptoms,history,0,gemini-3.5-flash-lite
+any other systemic symptoms like fever or weight loss,history,1,gemini-3.5-flash-lite
+any previous kidney function tests,test_result,0,gemini-3.5-flash-lite
+any recent trauma to the nose,history,0,gemini-3.5-flash-lite
+any signs of dehydration or altered mental status,exam_finding,1,gemini-3.5-flash-lite
+appetite and hydration,history,1,gemini-3.5-flash-lite
+associated adrenergic and neurologic symptoms,history,1,gemini-3.5-flash-lite
+associated concerning symptoms such as chest pain or shortness of breath or fever,history,1,gemini-3.5-flash-lite
+"associated ear symptoms such as pain, drainage, fullness, or dizziness",history,1,gemini-3.5-flash-lite
+associated headaches or other neurologic symptoms,history,1,gemini-3.5-flash-lite
+"associated nausea, vomiting, fever, or loss of appetite",history,1,gemini-3.5-flash-lite
+"associated neurologic or inflammatory red flags such as numbness, swelling, redness, or fever",history,1,gemini-3.5-flash-lite
+"associated numbness, weakness, or pain",history,1,gemini-3.5-flash-lite
+"associated physical symptoms such as palpitations, shortness of breath, chest tightness, dizziness, sweating, trembling",history,1,gemini-3.5-flash-lite
+"associated symptoms (shortness of breath, diaphoresis, nausea, fatigue)",history,1,gemini-3.5-flash-lite
+"associated symptoms and key negatives such as fever, rash, injury, or a single hot joint",history,1,gemini-3.5-flash-lite
+"associated symptoms during attacks such as headache, sweating, and pounding heartbeat",history,1,gemini-3.5-flash-lite
+associated symptoms like nausea or headache,history,1,gemini-3.5-flash-lite
+associated symptoms like palpitations or shortness of breath,history,1,gemini-3.5-flash-lite
+"associated symptoms such as abdominal pain, fever, diarrhea, or rectal bleeding",history,1,gemini-3.5-flash-lite
+"associated symptoms such as cough, fever, or fainting",history,1,gemini-3.5-flash-lite
+"associated symptoms such as fever, cough, fatigue, chest discomfort, or weight loss",history,1,gemini-3.5-flash-lite
+"associated symptoms such as itching, fatigue, fever, or vomiting",history,1,gemini-3.5-flash-lite
+"associated symptoms such as lightheadedness, chest discomfort, or shortness of breath",history,1,gemini-3.5-flash-lite
+associated systemic or neurologic symptoms,history,1,gemini-3.5-flash-lite
+associated upper respiratory or systemic symptoms,history,1,gemini-3.5-flash-lite
+"associated urinary or vaginal symptoms such as pain, burning, bleeding, or fever",history,1,gemini-3.5-flash-lite
+associated urinary symptoms or fever,history,1,gemini-3.5-flash-lite
+asterixis (flapping tremor),exam_finding,0,gemini-3.5-flash-lite
+asthma or eczema,history,1,gemini-3.5-flash-lite
+axillary lymph nodes,exam_finding,0,gemini-3.5-flash-lite
+bad breath persistence despite cleaning,history,0,gemini-3.5-flash-lite
+bad taste or cloudy/pus-like drainage into the mouth,history,1,gemini-3.5-flash-lite
+balance or gait problems,history,1,gemini-3.5-flash-lite
+bilateral lower abdominal tenderness,exam_finding,0,gemini-3.5-flash-lite
+birth and early development history,history,1,gemini-3.5-flash-lite
+bladder control or urinary accidents,history,1,gemini-3.5-flash-lite
+bleeding and bruising symptoms,history,1,gemini-3.5-flash-lite
+bleeding or bruising history,history,1,gemini-3.5-flash-lite
+blisters rupture easily and leave raw skin,history,1,gemini-3.5-flash-lite
+blood or mucus in stool,history,1,gemini-3.5-flash-lite
+body habitus and skeletal features,exam_finding,1,gemini-3.5-flash-lite
+body image and fear of gaining weight,history,1,gemini-3.5-flash-lite
+bone and back pain,history,1,gemini-3.5-flash-lite
+bowel habits and Symptoms of malabsorption,history,1,gemini-3.5-flash-lite
+bowel symptoms and chronic abdominal pain pattern,history,1,gemini-3.5-flash-lite
+bowel symptoms and constipation/straining,history,1,gemini-3.5-flash-lite
+breathing difficulty,history,0,gemini-3.5-flash-lite
+breathing difficulty ,history,0,gemini-3.5-flash-lite
+breathing difficulty and feeding tolerance,history,1,gemini-3.5-flash-lite
+breathing difficulty or airway warning signs,history,1,gemini-3.5-flash-lite
+breathing difficulty or other complications,history,1,gemini-3.5-flash-lite
+breathing difficulty or trouble breathing or shortness of breath,history,1,gemini-3.5-flash-lite
+breathing symptoms and exertional limitation,history,1,gemini-3.5-flash-lite
+brief weakness episodes triggered by emotions with preserved awareness,history,1,gemini-3.5-flash-lite
+cardiopulmonary emergencies,not_a_question,0,gemini-3.5-flash-lite
+"cardiovascular risk factors (smoking, hypertension, hyperlipidemia, diabetes, family history)",history,1,gemini-3.5-flash-lite
+cervical motion tenderness during pelvic exam,exam_finding,0,gemini-3.5-flash-lite
+"changes in mental status such as confusion, agitation, or seeing things",history,1,gemini-3.5-flash-lite
+character and duration of cough,history,1,gemini-3.5-flash-lite
+character and location of abdominal pain,history,1,gemini-3.5-flash-lite
+character and location of lower abdominal/pelvic pain,history,1,gemini-3.5-flash-lite
+character and location of the chest pain,history,1,gemini-3.5-flash-lite
+character and location of the low back/flank pain,history,1,gemini-3.5-flash-lite
+character and location of the new headache,history,1,gemini-3.5-flash-lite
+character and radiation of flank pain,history,1,gemini-3.5-flash-lite
+character of chest pain and whether it worsens with deep breathing or cough,history,1,gemini-3.5-flash-lite
+character of pain,history,0,gemini-3.5-flash-lite
+character of sputum including thick brown plugs and any blood,history,1,gemini-3.5-flash-lite
+"characteristics of menstrual bleeding (flow, duration, intermenstrual bleeding)",history,1,gemini-3.5-flash-lite
+"chest pain characteristics (quality, location, radiation, duration, triggers, relievers)",history,1,gemini-3.5-flash-lite
+chest pain characteristics and risk factors for blood clots or heart disease,history,1,gemini-3.5-flash-lite
+chest pain or pressure,history,1,gemini-3.5-flash-lite
+chest pain or shortness of breath,history,1,gemini-3.5-flash-lite
+childbirth-related factors or  age-related factors or chronic straining factors,history,1,gemini-3.5-flash-lite
+cocaine or stimulant use,history,1,gemini-3.5-flash-lite
+cold and damp exposure pattern,history,0,gemini-3.5-flash-lite
+cold exposure or emotional stress as triggers,history,1,gemini-3.5-flash-lite
+"cold feet or any skin color changes, sores, or poor wound healing",history,1,gemini-3.5-flash-lite
+color change in fingers during attacks,history,0,gemini-3.5-flash-lite
+comparison of distance and near vision,exam_finding,1,gemini-3.5-flash-lite
+compulsive rituals around food/exercise/weighing,history,1,gemini-3.5-flash-lite
+confusion or personality changes (hepatic encephalopathy),history,1,gemini-3.5-flash-lite
+confusion or unusual sleepiness,history,1,gemini-3.5-flash-lite
+confusion or withdrawal symptoms,history,1,gemini-3.5-flash-lite
+congenital heart abnormality history,history,0,gemini-3.5-flash-lite
+constant or intermittent,history,0,gemini-3.5-flash-lite
+constipation,history,0,gemini-3.5-flash-lite
+constitutional or bleeding/clotting symptoms,history,1,gemini-3.5-flash-lite
+constitutional symptoms and exertional shortness of breath,history,1,gemini-3.5-flash-lite
+constitutional symptoms like fevers,history,0,gemini-3.5-flash-lite
+contact lens use,history,0,gemini-3.5-flash-lite
+contact lens use or eye trauma,history,1,gemini-3.5-flash-lite
+cough Specifics,history,0,gemini-3.5-flash-lite
+cough and any breathing or chest symptoms,history,1,gemini-3.5-flash-lite
+cough and fever,history,1,gemini-3.5-flash-lite
+cough especially pink or frothy sputum,history,0,gemini-3.5-flash-lite
+cough or shortness of breath,history,1,gemini-3.5-flash-lite
+coughing up blood,history,0,gemini-3.5-flash-lite
+cough，hemoptysis，chest pain characteristics,history,1,gemini-3.5-flash-lite
+dark urine and pale stools,history,1,gemini-3.5-flash-lite
+dark urine timing and color,history,1,gemini-3.5-flash-lite
+daytime sleepiness pattern and unintended sleep episodes,history,1,gemini-3.5-flash-lite
+deep ear pain,history,0,gemini-3.5-flash-lite
+deformity,exam_finding,0,gemini-3.5-flash-lite
+dental health or recent dental procedures,history,1,gemini-3.5-flash-lite
+detailed description of head shape and bulge,exam_finding,1,gemini-3.5-flash-lite
+detailed description of the staring spells and eyelid fluttering,history,1,gemini-3.5-flash-lite
+detailed genital anatomy and any prior surgeries or imaging,exam_finding,1,gemini-3.5-flash-lite
+details of rash or purplish skin spots,history,1,gemini-3.5-flash-lite
+details of the fainting event and near-fainting symptoms,history,1,gemini-3.5-flash-lite
+details of vision changes including transient loss or blurring,history,1,gemini-3.5-flash-lite
+developmental delay and milestone history,history,1,gemini-3.5-flash-lite
+developmental history,history,0,gemini-3.5-flash-lite
+developmental milestones,history,0,gemini-3.5-flash-lite
+developmental milestones and delays,history,1,gemini-3.5-flash-lite
+developmental milestones and school functioning,history,1,gemini-3.5-flash-lite
+"developmental, learning, and social/behavioral history",history,1,gemini-3.5-flash-lite
+diarrhea and other non-breathing symptoms,history,1,gemini-3.5-flash-lite
+"diet (potassium-rich foods, salt substitutes)",history,1,gemini-3.5-flash-lite
+diet and newborn screening history,history,1,gemini-3.5-flash-lite
+diet or intake or nutrition or absorbing foods,history,1,gemini-3.5-flash-lite
+discharge/tear production changes,history,1,gemini-3.5-flash-lite
+disorganized speech,exam_finding,0,gemini-3.5-flash-lite
+distribution and symmetry of shoulder and leg pain,history,1,gemini-3.5-flash-lite
+distribution and timing of swelling,history,1,gemini-3.5-flash-lite
+distribution of itching and rash,history,1,gemini-3.5-flash-lite
+distribution of the symptom,history,0,gemini-3.5-flash-lite
+distribution of tingling and  its effects on both hands and feet,history,1,gemini-3.5-flash-lite
+distribution of weakness,history,0,gemini-3.5-flash-lite
+distribution of weakness and impact on daily activities,history,1,gemini-3.5-flash-lite
+"dizziness, near-fainting, or syncope",history,1,gemini-3.5-flash-lite
+"dizziness, ringing, or other red-flag ear symptoms",history,1,gemini-3.5-flash-lite
+"drainage, odor, and pain severity",history,1,gemini-3.5-flash-lite
+"drainage/pus, fever, spreading redness, or trouble walking",history,1,gemini-3.5-flash-lite
+drug or stimulant use including cocaine,history,1,gemini-3.5-flash-lite
+drug usage history,history,0,gemini-3.5-flash-lite
+drug use and alcohol history,history,1,gemini-3.5-flash-lite
+duration,history,0,gemini-3.5-flash-lite
+duration and chronic relapsing course,history,1,gemini-3.5-flash-lite
+duration and frenquency,history,1,gemini-3.5-flash-lite
+duration and frequency of episodes over time,history,1,gemini-3.5-flash-lite
+duration and pattern of morning stiffness,history,1,gemini-3.5-flash-lite
+duration and progression of abdominal pain and diarrhea,history,1,gemini-3.5-flash-lite
+duration and progression of fatigue and edema,history,1,gemini-3.5-flash-lite
+duration and progression of fatigue and weight loss,history,1,gemini-3.5-flash-lite
+duration and progression of gum changes,history,1,gemini-3.5-flash-lite
+duration and progression over time,history,1,gemini-3.5-flash-lite
+duration of headache,history,0,gemini-3.5-flash-lite
+duration of morning stiffness,history,0,gemini-3.5-flash-lite
+duration of symptoms,history,0,gemini-3.5-flash-lite
+duration of the symptom,history,0,gemini-3.5-flash-lite
+"duration, progression, and aggravating factors like caffeine or prolonged sitting",history,1,gemini-3.5-flash-lite
+dyspareunia (deep pain during intercourse),history,0,gemini-3.5-flash-lite
+ear discharge ,history,0,gemini-3.5-flash-lite
+ear drainage or discharge,history,0,gemini-3.5-flash-lite
+ear pain details and side affected,history,1,gemini-3.5-flash-lite
+"ear pain, ringing, or dizziness",history,1,gemini-3.5-flash-lite
+ear symptoms such as hearing loss or ringing,history,1,gemini-3.5-flash-lite
+ear/cheek rubbing,exam_finding,1,gemini-3.5-flash-lite
+early cataracts or vision history,history,1,gemini-3.5-flash-lite
+"early satiety, appetite change, bowel or urinary changes",history,1,gemini-3.5-flash-lite
+early-life seizure history and current seizure pattern,history,1,gemini-3.5-flash-lite
+easy bruising or pinpoint skin spots,history,1,gemini-3.5-flash-lite
+easy bruising or prolonged bleeding,history,1,gemini-3.5-flash-lite
+"environmental exposures such as damp, moldy, dusty, or musty settings",history,1,gemini-3.5-flash-lite
+episode duration and frequency,history,1,gemini-3.5-flash-lite
+episode pattern and duration,history,1,gemini-3.5-flash-lite
+episodes of jaundice,history,0,gemini-3.5-flash-lite
+episodes of right upper abdominal pain after fatty meals or history of gallstones,history,1,gemini-3.5-flash-lite
+exact description and timing of the sudden fear episode,history,1,gemini-3.5-flash-lite
+exact location and character of the abdominal pain,history,1,gemini-3.5-flash-lite
+exact location and side of the chest pain,history,1,gemini-3.5-flash-lite
+exact location and sudden onset of the pain,history,1,gemini-3.5-flash-lite
+exact location of the foot pain,history,0,gemini-3.5-flash-lite
+exact presentation of recent mood changes,history,0,gemini-3.5-flash-lite
+exertional chest discomfort and palpitations,history,1,gemini-3.5-flash-lite
+exertional chest pain and shortness of breath pattern,history,1,gemini-3.5-flash-lite
+exertional chest tightness and shortness of breath,history,1,gemini-3.5-flash-lite
+exertional shortness of breath pattern and progression,history,1,gemini-3.5-flash-lite
+"exertional shortness of breath, palpitations, and dizziness",history,1,gemini-3.5-flash-lite
+exposure to lead,history,0,gemini-3.5-flash-lite
+exposures history,history,0,gemini-3.5-flash-lite
+extent and starting time of swelling,history,1,gemini-3.5-flash-lite
+eye,not_a_question,0,gemini-3.5-flash-lite
+eye dryness or gritty eye symptoms,history,1,gemini-3.5-flash-lite
+eye exam history or vision changes,history,1,gemini-3.5-flash-lite
+eye findings or prior eye exam comments,exam_finding,1,gemini-3.5-flash-lite
+eye itching timing and which eye,history,1,gemini-3.5-flash-lite
+"eye symptoms including pain, light sensitivity, and blurry vision（Satisfying any one of them is sufficient.）",history,1,gemini-3.5-flash-lite
+"eye symptoms, skin changes, or urinary symptoms",history,1,gemini-3.5-flash-lite
+facial movement and mouth opening,exam_finding,1,gemini-3.5-flash-lite
+factors that worsen or relieve the pain,history,1,gemini-3.5-flash-lite
+fainting or near-fainting,history,1,gemini-3.5-flash-lite
+fainting or near-fainting with exercise,history,1,gemini-3.5-flash-lite
+"falls, head injury, or other trauma",history,1,gemini-3.5-flash-lite
+family history,history,0,gemini-3.5-flash-lite
+family history ,history,0,gemini-3.5-flash-lite
+family history of asthma or breathing problems,history,1,gemini-3.5-flash-lite
+family history of autoimmune disease,history,0,gemini-3.5-flash-lite
+family history of bowel or autoimmune illness,history,1,gemini-3.5-flash-lite
+family history of breast or ovarian cancer,history,1,gemini-3.5-flash-lite
+family history of breast or ovarian-related cancers,history,1,gemini-3.5-flash-lite
+family history of cardiomyopathy or sudden cardiac death,history,1,gemini-3.5-flash-lite
+family history of colorectal cancer or polyps,history,1,gemini-3.5-flash-lite
+family history of diabetes,history,0,gemini-3.5-flash-lite
+family history of diabetes or hormone-related illness,history,1,gemini-3.5-flash-lite
+family history of heart valve problems or sudden cardiac death,history,1,gemini-3.5-flash-lite
+family history of inherited blood disorders or carrier status,history,1,gemini-3.5-flash-lite
+family history of kidney disease,history,0,gemini-3.5-flash-lite
+family history of similar birth differences,history,0,gemini-3.5-flash-lite
+family history of similar bleeding,history,0,gemini-3.5-flash-lite
+family history of similar blood or yellowing problems,history,1,gemini-3.5-flash-lite
+family history of similar childhood problems,history,0,gemini-3.5-flash-lite
+family history of similar episodes,history,0,gemini-3.5-flash-lite
+family history of similar features,history,0,gemini-3.5-flash-lite
+family history of similar genital or puberty issues,history,1,gemini-3.5-flash-lite
+family history of similar hearing problems,history,0,gemini-3.5-flash-lite
+family history of similar movement or personality problems,history,1,gemini-3.5-flash-lite
+family history of similar problems,history,0,gemini-3.5-flash-lite
+family history of similar symptoms or consanguinity,history,1,gemini-3.5-flash-lite
+family history of skeletal problems or prior affected pregnancies,history,1,gemini-3.5-flash-lite
+family history of sudden death or aortic/heart disease,history,1,gemini-3.5-flash-lite
+family history of sudden unexplained death or heart disease,history,1,gemini-3.5-flash-lite
+family members with similar bone or joint differences,history,0,gemini-3.5-flash-lite
+fatigue/lightheadedness and blood loss symptoms,history,1,gemini-3.5-flash-lite
+"features arguing against seizures, psychosis, obstructive sleep apnea, or medication/substance causes",not_a_question,1,gemini-3.5-flash-lite
+features arguing against vasculitis or inflammatory disease,not_a_question,1,gemini-3.5-flash-lite
+feeding difficulty and poor growth,history,1,gemini-3.5-flash-lite
+feeding intake and hydration,history,1,gemini-3.5-flash-lite
+feeding or hydration status,history,1,gemini-3.5-flash-lite
+feeding、birth and perinatal history,history,1,gemini-3.5-flash-lite
+fertility history and attempts to conceive,history,1,gemini-3.5-flash-lite
+fertility history and libido changes,history,1,gemini-3.5-flash-lite
+fetal movement and obstetric warning signs,history,1,gemini-3.5-flash-lite
+fever,history,0,gemini-3.5-flash-lite
+fever and breathing symptoms,history,1,gemini-3.5-flash-lite
+fever and cough ,history,1,gemini-3.5-flash-lite
+fever and recent upper respiratory symptoms,history,1,gemini-3.5-flash-lite
+fever and redness/swelling,history,1,gemini-3.5-flash-lite
+fever and unintentional weight loss,history,1,gemini-3.5-flash-lite
+fever height and duration,history,1,gemini-3.5-flash-lite
+fever onset and highest temprature,history,1,gemini-3.5-flash-lite
+fever or chills,history,1,gemini-3.5-flash-lite
+fever or infectious symptoms,history,1,gemini-3.5-flash-lite
+fever or signs of infection,history,1,gemini-3.5-flash-lite
+fever or signs of recent infection or sepsis,not_a_question,1,gemini-3.5-flash-lite
+fever or worsening course over several days,history,1,gemini-3.5-flash-lite
+fever pattern and maximum temperature,history,1,gemini-3.5-flash-lite
+"fever, chills, and other systemic symptoms",history,1,gemini-3.5-flash-lite
+"fever, chills, or systemic illness symptoms",history,1,gemini-3.5-flash-lite
+"fever, hematuria, or pain to assess for infection/other causes",history,1,gemini-3.5-flash-lite
+fever/chills and overall timeline,history,1,gemini-3.5-flash-lite
+flank/back pain progression and severity,history,1,gemini-3.5-flash-lite
+foamy urine,history,0,gemini-3.5-flash-lite
+foamy urine/protein loss and swelling,history,1,gemini-3.5-flash-lite
+focal nerve symptoms such as foot weakness or tripping,history,1,gemini-3.5-flash-lite
+focal neurologic symptoms and red flags,history,1,gemini-3.5-flash-lite
+fractures or rib abnormalities seen on imaging,test_result,1,gemini-3.5-flash-lite
+functional impact and severity of pain/swelling,history,1,gemini-3.5-flash-lite
+functional impact on daily hand use,history,0,gemini-3.5-flash-lite
+functional limitation with exertion,history,0,gemini-3.5-flash-lite
+functional limitations,history,0,gemini-3.5-flash-lite
+generalized fetal swelling or neck cystic swelling,exam_finding,1,gemini-3.5-flash-lite
+genital differences and any childhood procedures,history,1,gemini-3.5-flash-lite
+genital differences at birth,history,0,gemini-3.5-flash-lite
+genital involvement and other affected body areas,history,1,gemini-3.5-flash-lite
+gestational age and pregnancy status,history,1,gemini-3.5-flash-lite
+getting up from the floor,history,0,gemini-3.5-flash-lite
+gross hematuria,history,0,gemini-3.5-flash-lite
+growth and feeding history,history,1,gemini-3.5-flash-lite
+growth delay since infancy,history,0,gemini-3.5-flash-lite
+hallucinations,history,0,gemini-3.5-flash-lite
+halos around lights or other visual disturbances,history,1,gemini-3.5-flash-lite
+hand and foot differences including short digits or extra/fused digits,history,1,gemini-3.5-flash-lite
+hand deformity,exam_finding,0,gemini-3.5-flash-lite
+hand/foot differences including split foot pattern,history,1,gemini-3.5-flash-lite
+have a fever or chills,history,1,gemini-3.5-flash-lite
+head shape and skull development,exam_finding,1,gemini-3.5-flash-lite
+headache,history,0,gemini-3.5-flash-lite
+headache and side-vision changes,history,1,gemini-3.5-flash-lite
+headache timing and positional/straining triggers,history,1,gemini-3.5-flash-lite
+"headache, nausea, and vomiting",history,1,gemini-3.5-flash-lite
+hearing loss,history,0,gemini-3.5-flash-lite
+hearing loss ,history,0,gemini-3.5-flash-lite
+hearing loss onset and progression,history,1,gemini-3.5-flash-lite
+hearing or eye symptoms,history,1,gemini-3.5-flash-lite
+heart abnormality history,history,0,gemini-3.5-flash-lite
+heart murmur history,history,0,gemini-3.5-flash-lite
+"hematuria, urethral discharge, or STI risk factors",history,1,gemini-3.5-flash-lite
+"hip pain, gait changes, or difficulty walking",history,1,gemini-3.5-flash-lite
+history of TB exposure,history,0,gemini-3.5-flash-lite
+history of allergies or eczema,history,1,gemini-3.5-flash-lite
+history of aspiration or choking,history,1,gemini-3.5-flash-lite
+"history of asthma/COPD, heart disease, blood clots, recent surgery/long travel, or leg swellin ",history,1,gemini-3.5-flash-lite
+history of asthma/allergic nasal symptoms,history,1,gemini-3.5-flash-lite
+history of autoimmune symptoms or medication exposures,history,1,gemini-3.5-flash-lite
+history of blood clots or clotting disorders,history,1,gemini-3.5-flash-lite
+history of chronic inflammatory or joint/gut disease,history,1,gemini-3.5-flash-lite
+history of chronic lung or heart disease and smoking,history,1,gemini-3.5-flash-lite
+history of diabetes and insulin use,history,1,gemini-3.5-flash-lite
+"history of diabetes, thyroid disease, kidney problems, high calcium, or take medicines",history,1,gemini-3.5-flash-lite
+history of fainting or near-fainting,history,1,gemini-3.5-flash-lite
+history of heart or kidney growths,history,1,gemini-3.5-flash-lite
+history of high blood sugar or diabetes,history,1,gemini-3.5-flash-lite
+history of hypertension and diabetes,history,1,gemini-3.5-flash-lite
+history of infections and fevers,history,1,gemini-3.5-flash-lite
+history of injury or overuse,history,0,gemini-3.5-flash-lite
+history of leg pain/swelling or prior clots,history,1,gemini-3.5-flash-lite
+history of lung disease or immunosuppression,history,1,gemini-3.5-flash-lite
+history of pancreatitis or pancreatic surgery,history,1,gemini-3.5-flash-lite
+history of polycystic ovary syndrome or insulin resistance,history,1,gemini-3.5-flash-lite
+history of prior urinary infections or kidney stones,history,1,gemini-3.5-flash-lite
+history of risk factor,history,0,gemini-3.5-flash-lite
+history of similar episodes,history,0,gemini-3.5-flash-lite
+history of similar episodes and usual healing time,history,1,gemini-3.5-flash-lite
+"history of thyroid disease, anemia, and prior abnormal labs",history,1,gemini-3.5-flash-lite
+"history of trauma, infection, or liver-related symptoms",history,1,gemini-3.5-flash-lite
+household contacts with similar symptoms,history,0,gemini-3.5-flash-lite
+how long they have been present and whether they are changing over time,history,1,gemini-3.5-flash-lite
+how many abortion,history,0,gemini-3.5-flash-lite
+hydration clues such as wet diapers,history,0,gemini-3.5-flash-lite
+hydration status,exam_finding,0,gemini-3.5-flash-lite
+hypotonia,exam_finding,0,gemini-3.5-flash-lite
+"immunization status, especially booster history",history,1,gemini-3.5-flash-lite
+impact on daily activities and walking,history,1,gemini-3.5-flash-lite
+impact on daily function,history,0,gemini-3.5-flash-lite
+impact on daily life,history,0,gemini-3.5-flash-lite
+infection frequency,history,0,gemini-3.5-flash-lite
+"infectious exposures such as travel, sick contacts, or recent antibiotics",history,1,gemini-3.5-flash-lite
+inhalers usage history,history,0,gemini-3.5-flash-lite
+injected drug use history or recent dental work or procedures,history,1,gemini-3.5-flash-lite
+itching,history,0,gemini-3.5-flash-lite
+"itching after warm showers, dizziness, or visual changes",history,1,gemini-3.5-flash-lite
+itching and skin flaking severity,history,1,gemini-3.5-flash-lite
+jaundice (yellowing of skin and eyes),exam_finding,0,gemini-3.5-flash-lite
+jaw pain or fatigue with chewing,history,1,gemini-3.5-flash-lite
+joint involvement (which joints),history,1,gemini-3.5-flash-lite
+joint pain and other autoimmune-type symptoms such as dry eyes or dry mouth,history,1,gemini-3.5-flash-lite
+joint pain distribution and morning stiffness,history,1,gemini-3.5-flash-lite
+joint pain pattern including symmetry and swelling,history,1,gemini-3.5-flash-lite
+joint stiffness and limb positioning,history,1,gemini-3.5-flash-lite
+joint swelling,exam_finding,0,gemini-3.5-flash-lite
+joint symptoms or other systemic symptoms,history,1,gemini-3.5-flash-lite
+"kidney problems (chronic kidney disease, dialysis)",history,1,gemini-3.5-flash-lite
+language or learning,history,1,gemini-3.5-flash-lite
+laterality and character of the leg sensations/pain,history,1,gemini-3.5-flash-lite
+laterality and duration,history,1,gemini-3.5-flash-lite
+laterality and impact on daily conversations,history,1,gemini-3.5-flash-lite
+left upper abdominal fullness or early satiety,history,1,gemini-3.5-flash-lite
+left upper abdominal fullness or enlarged spleen symptoms,history,1,gemini-3.5-flash-lite
+leg or ankle swelling,exam_finding,0,gemini-3.5-flash-lite
+leg swelling,exam_finding,0,gemini-3.5-flash-lite
+level of alertness or any loss of consciousness,history,1,gemini-3.5-flash-lite
+lifelong speech and language difficulty,history,1,gemini-3.5-flash-lite
+light sensitivity and intermittent blurry vision,history,1,gemini-3.5-flash-lite
+"lightheadedness, fainting,",history,0,gemini-3.5-flash-lite
+load dependence of pain,history,0,gemini-3.5-flash-lite
+location and character of pain,history,1,gemini-3.5-flash-lite
+location and number of the sores inside the mouth,history,1,gemini-3.5-flash-lite
+location and timing of bumps,history,1,gemini-3.5-flash-lite
+location of pain,history,0,gemini-3.5-flash-lite
+location of the skin spots ,history,0,gemini-3.5-flash-lite
+location of the swelling,history,0,gemini-3.5-flash-lite
+longstanding bone pain including night pain,history,1,gemini-3.5-flash-lite
+loss of consciousness or post-event confusion,history,1,gemini-3.5-flash-lite
+loss of insight into own cognitive deficits,not_a_question,0,gemini-3.5-flash-lite
+lower abdominal pain,history,0,gemini-3.5-flash-lite
+lump or mass of breast,exam_finding,1,gemini-3.5-flash-lite
+manual maneuvers needed to facilitate defecation,history,0,gemini-3.5-flash-lite
+mechanism and amount of trauma,history,1,gemini-3.5-flash-lite
+mechanism of injury,history,0,gemini-3.5-flash-lite
+medical history and drug use,history,1,gemini-3.5-flash-lite
+medication adherence (blood pressure and cholesterol meds),history,1,gemini-3.5-flash-lite
+medication causes of hormone disruption,not_a_question,0,gemini-3.5-flash-lite
+medication exposure,history,0,gemini-3.5-flash-lite
+medication history (especially potassium supplements or diuretics),history,1,gemini-3.5-flash-lite
+medication use and changes,history,1,gemini-3.5-flash-lite
+"medications (especially ACE inhibitors, ARBs, potassium-sparing diuretics, NSAIDs)",history,1,gemini-3.5-flash-lite
+medications or supplements,history,1,gemini-3.5-flash-lite
+"medications, smoking, and infection exposures",history,1,gemini-3.5-flash-lite
+menopause,history,0,gemini-3.5-flash-lite
+menstrual and postmenopausal history or abnormal bleeding,history,1,gemini-3.5-flash-lite
+menstrual cycle correlation,history,0,gemini-3.5-flash-lite
+menstrual history,history,0,gemini-3.5-flash-lite
+menstrual history ,history,0,gemini-3.5-flash-lite
+menstrual irregularity and duration of absent periods,history,1,gemini-3.5-flash-lite
+morning stiffness and post-activity stiffness,history,1,gemini-3.5-flash-lite
+mouth spots or sores,exam_finding,1,gemini-3.5-flash-lite
+movement triggers,history,0,gemini-3.5-flash-lite
+mucopurulent cervical discharge on speculum exam,exam_finding,0,gemini-3.5-flash-lite
+muscle pain or weakness,history,1,gemini-3.5-flash-lite
+muscle tone and weakness,exam_finding,1,gemini-3.5-flash-lite
+nail changes,exam_finding,0,gemini-3.5-flash-lite
+nature and duration of abnormal bleeding,history,1,gemini-3.5-flash-lite
+nausea,history,0,gemini-3.5-flash-lite
+nausea and vomiting,history,1,gemini-3.5-flash-lite
+nausea or vomiting,history,1,gemini-3.5-flash-lite
+"nausea, vomiting, and abdominal pain",history,1,gemini-3.5-flash-lite
+near-fainting or fainting with activity,history,1,gemini-3.5-flash-lite
+neck pain or tenderness,history,1,gemini-3.5-flash-lite
+neck swelling consistent with a fluid-filled sac,exam_finding,0,gemini-3.5-flash-lite
+neurologic red flags and other systemic symptoms,history,1,gemini-3.5-flash-lite
+"neurologic red flags like double vision, weakness, numbness, speech trouble, or severe headache",history,1,gemini-3.5-flash-lite
+"neurologic red flags such as leg weakness, saddle numbness, or bowel changes",history,1,gemini-3.5-flash-lite
+"neurologic symptoms such as hand weakness, wrist/finger extension weakness, numbness, or tingling",history,1,gemini-3.5-flash-lite
+new medications use,history,0,gemini-3.5-flash-lite
+new onset of symptoms after age 50,history,0,gemini-3.5-flash-lite
+new sexual partner within past 60 days,history,0,gemini-3.5-flash-lite
+"new soaps, detergents, medications, or allergy exposures",history,1,gemini-3.5-flash-lite
+newborn feeding/choking history and early surgery for throat/food pipe connection,history,1,gemini-3.5-flash-lite
+nighttime symptoms,history,0,gemini-3.5-flash-lite
+nipple discharge characteristics,history,0,gemini-3.5-flash-lite
+nipple discharge details,history,0,gemini-3.5-flash-lite
+noise exposure or occupational exposure,history,1,gemini-3.5-flash-lite
+noisy gasp or whooping sound after coughing,history,1,gemini-3.5-flash-lite
+nosebleeds,history,0,gemini-3.5-flash-lite
+"nosebleeds or bleeding gums, easy bruising, black stools, choking episodes, or any known heart problems",history,1,gemini-3.5-flash-lite
+number of pillows needed to sleep,history,0,gemini-3.5-flash-lite
+obstructive urinary symptoms such as weak stream or incomplete emptying or passing only small amounts(Any one of the three options is sufficient.),history,1,gemini-3.5-flash-lite
+occupation and repetitive hand movements,history,1,gemini-3.5-flash-lite
+occupational dust exposure history,history,0,gemini-3.5-flash-lite
+occupational or inhalational exposures,history,1,gemini-3.5-flash-lite
+ocular symptoms including droopy eyelids and double vision,history,1,gemini-3.5-flash-lite
+oethr symptoms,not_a_question,0,gemini-3.5-flash-lite
+onset and duration of chest pain,history,1,gemini-3.5-flash-lite
+onset and duration of lump,history,1,gemini-3.5-flash-lite
+onset and duration of pain,history,1,gemini-3.5-flash-lite
+onset and duration of smell loss,history,1,gemini-3.5-flash-lite
+onset and duration of symptoms,history,1,gemini-3.5-flash-lite
+onset and duration of symptoms，One eye or both eyes,history,1,gemini-3.5-flash-lite
+onset and duration of the groin lump and pain,history,1,gemini-3.5-flash-lite
+onset and duration of the pelvic/lower abdominal pain,history,1,gemini-3.5-flash-lite
+onset and duration of throat pain,history,1,gemini-3.5-flash-lite
+onset and exact location of the bump and pain,history,1,gemini-3.5-flash-lite
+onset and progression including whether it was sudden or gradual,history,1,gemini-3.5-flash-lite
+onset and progression of abdominal swelling,history,1,gemini-3.5-flash-lite
+onset and progression of blinking/eye closure,history,1,gemini-3.5-flash-lite
+onset and progression of dyspnea and cough,history,1,gemini-3.5-flash-lite
+onset and progression of eye symptoms,history,1,gemini-3.5-flash-lite
+onset and progression of hair loss,history,1,gemini-3.5-flash-lite
+onset and progression of pelvic pain,history,1,gemini-3.5-flash-lite
+onset and progression of shortness of breath and cough,history,1,gemini-3.5-flash-lite
+onset and progression of skin changes,history,1,gemini-3.5-flash-lite
+"onset and progression of swelling, pain, redness, and tenderness",history,1,gemini-3.5-flash-lite
+onset and progression over months,history,1,gemini-3.5-flash-lite
+onset and progression over time,history,1,gemini-3.5-flash-lite
+onset and rate of neck enlargement,history,1,gemini-3.5-flash-lite
+onset and speed of knee pain/swelling,history,1,gemini-3.5-flash-lite
+onset and whether symptom is getting worse,history,1,gemini-3.5-flash-lite
+onset of joint pain,history,0,gemini-3.5-flash-lite
+onset of symptoms,history,0,gemini-3.5-flash-lite
+onset of the symptom,history,0,gemini-3.5-flash-lite
+onset since infancy,history,0,gemini-3.5-flash-lite
+onset since infancy and progression of pallor/fatigue,history,1,gemini-3.5-flash-lite
+oral intake and Psychomotor activity state,history,1,gemini-3.5-flash-lite
+orthopnea,history,0,gemini-3.5-flash-lite
+orthopnea/Paroxysmal Nocturnal Dyspnea and edema symptoms,history,1,gemini-3.5-flash-lite
+orthostatic dizziness or fainting episodes,history,1,gemini-3.5-flash-lite
+"orthostatic symptoms, salt craving, and other features of adrenal hormone deficiency",history,1,gemini-3.5-flash-lite
+other bleeding sources including stool color,history,1,gemini-3.5-flash-lite
+other body changes suggestive of hormone excess,history,1,gemini-3.5-flash-lite
+other health or system disease,history,1,gemini-3.5-flash-lite
+other neurologic symptoms suggesting stroke,history,1,gemini-3.5-flash-lite
+other organ symptom,history,1,gemini-3.5-flash-lite
+"other structural differences such as cleft lip/palate, extra digits, or unclear genital appearance",history,1,gemini-3.5-flash-lite
+"other symptoms such as cough, chest pain, weight loss, night sweats, palpitations and leg swelling",history,1,gemini-3.5-flash-lite
+"other sympttoms such as pain, sudden vision loss, or injury",history,1,gemini-3.5-flash-lite
+other system symptom,history,1,gemini-3.5-flash-lite
+"other systemic symptoms such as fever, fatigue, mouth sores, chest pain, or hair loss",history,1,gemini-3.5-flash-lite
+pain,history,0,gemini-3.5-flash-lite
+pain ,history,0,gemini-3.5-flash-lite
+pain location and radiation,history,1,gemini-3.5-flash-lite
+pain location and whether it is one-sided,history,1,gemini-3.5-flash-lite
+pain or burning with urination and pelvic/perineal discomfort,history,1,gemini-3.5-flash-lite
+pain or discomfort during urination,history,0,gemini-3.5-flash-lite
+pain or severe pain when touching or pulling,history,1,gemini-3.5-flash-lite
+pain or swelling in one leg only,history,1,gemini-3.5-flash-lite
+pain with swallowing and ability to take fluids,history,1,gemini-3.5-flash-lite
+"pain, fever, facial swelling, or other signs of acute infection",history,1,gemini-3.5-flash-lite
+palpitations,history,0,gemini-3.5-flash-lite
+palpitations or rapid heartbeat episodes,history,1,gemini-3.5-flash-lite
+palpitations or slow pulse episodes,history,1,gemini-3.5-flash-lite
+paroxysmal nocturnal dyspnea,history,0,gemini-3.5-flash-lite
+"past medical history sucj as diabetes, hypertention and glaucoma",history,1,gemini-3.5-flash-lite
+past medical history that may be related to the symptom,history,0,gemini-3.5-flash-lite
+pattern and distribution of involuntary movements,history,1,gemini-3.5-flash-lite
+pattern and duration of the symptom,history,1,gemini-3.5-flash-lite
+pattern and frequency of fatigue and yellowing episodes,history,1,gemini-3.5-flash-lite
+pattern and frequency of kidney stone episodes,history,1,gemini-3.5-flash-lite
+pattern and progression of numbness/weakness,history,1,gemini-3.5-flash-lite
+pattern and recurrence of sores,history,1,gemini-3.5-flash-lite
+pattern and severity of nosebleeds,history,1,gemini-3.5-flash-lite
+pattern of coughing ,history,0,gemini-3.5-flash-lite
+pattern of ear and nose swelling,history,1,gemini-3.5-flash-lite
+pattern of jaundice and dark urine,history,1,gemini-3.5-flash-lite
+"pattern of vision loss, including side vision involvement",history,1,gemini-3.5-flash-lite
+pattern of weakness over the day and with repeated use,history,1,gemini-3.5-flash-lite
+persistent and recurrent high-grade fever,history,1,gemini-3.5-flash-lite
+personal and family history of heart rhythm problems or sudden cardiac death,history,1,gemini-3.5-flash-lite
+personal and family history of heart rhythm problems or sudden death,history,1,gemini-3.5-flash-lite
+photosensitivity or sun-related worsening,history,1,gemini-3.5-flash-lite
+poor intake or dehydration,history,1,gemini-3.5-flash-lite
+possibility of pregnancy and sexual/reproductive history,history,1,gemini-3.5-flash-lite
+"possible triggers including stress, caffeine, substances, or prior similar episodes",history,1,gemini-3.5-flash-lite
+post-coital bleeding,history,0,gemini-3.5-flash-lite
+post-episode recovery ,history,0,gemini-3.5-flash-lite
+"potential triggers such as breathing fast, boredom, or lights",history,1,gemini-3.5-flash-lite
+"potential triggers such as caffeine, stress, sleep loss, dehydration, alcohol, or exertion",history,1,gemini-3.5-flash-lite
+pregnancy and medication use,history,1,gemini-3.5-flash-lite
+pregnancy or pregnant,history,0,gemini-3.5-flash-lite
+pregnancy possibility and last menstrual period,history,1,gemini-3.5-flash-lite
+pregnancy possibility and menstrual history,history,1,gemini-3.5-flash-lite
+pregnancy possibility and sexual history,history,1,gemini-3.5-flash-lite
+pregnancy status or possibility of pregnancy,history,0,gemini-3.5-flash-lite
+presence of cleft lip or palate and feeding difficulty,history,1,gemini-3.5-flash-lite
+presence of close contacts or household members with similar itching,history,1,gemini-3.5-flash-lite
+presence of crackles or other abnormal breath sounds,exam_finding,1,gemini-3.5-flash-lite
+presence of fever or chills,history,1,gemini-3.5-flash-lite
+presence of fever or flank pain,history,1,gemini-3.5-flash-lite
+presence of itching vs pain,history,1,gemini-3.5-flash-lite
+presence of jaundice or yellowing of skin/eyes,history,1,gemini-3.5-flash-lite
+presence of neck pain,history,0,gemini-3.5-flash-lite
+pressure symptoms like swallowing or breathing difficulty,history,1,gemini-3.5-flash-lite
+previous treatments tried,history,0,gemini-3.5-flash-lite
+prior blood test results and any previous evaluations,test_result,1,gemini-3.5-flash-lite
+prior blood test results and bone marrow biopsy,test_result,1,gemini-3.5-flash-lite
+prior echocardiogram,test_result,0,gemini-3.5-flash-lite
+prior episodes of collapsed lung or ER visits,history,1,gemini-3.5-flash-lite
+prior evaluations by specialists or hormone testing,history,1,gemini-3.5-flash-lite
+prior heart attack or coronary disease,history,1,gemini-3.5-flash-lite
+prior heart failure hospitalization,history,0,gemini-3.5-flash-lite
+prior heart murmur or childhood cardiac evaluation,history,1,gemini-3.5-flash-lite
+prior injury or break at the same site,history,0,gemini-3.5-flash-lite
+prior ovarian cysts or similar episodes,history,1,gemini-3.5-flash-lite
+prior similar episodes,history,0,gemini-3.5-flash-lite
+prior stone evaluations or confirmed stone history,history,1,gemini-3.5-flash-lite
+progressive decline in ability to perform activities of daily living,history,0,gemini-3.5-flash-lite
+prosthetic valve or prior heart valve problems,history,1,gemini-3.5-flash-lite
+"puberty development and timing (voice change, hair growth, growth spurts)",history,1,gemini-3.5-flash-lite
+pulsing or whooshing sound in the ears,history,0,gemini-3.5-flash-lite
+purging behaviors and safety risks,history,1,gemini-3.5-flash-lite
+rapid growth ,history,0,gemini-3.5-flash-lite
+rapid weight gain,history,0,gemini-3.5-flash-lite
+rash and fever ,history,1,gemini-3.5-flash-lite
+rash appearance and distribution,exam_finding,1,gemini-3.5-flash-lite
+rash characteristics and relation to fever,exam_finding,1,gemini-3.5-flash-lite
+rash details and distribution,exam_finding,1,gemini-3.5-flash-lite
+"rash, asthma history,",history,1,gemini-3.5-flash-lite
+"rash, joint pains",history,1,gemini-3.5-flash-lite
+"recent abdominal surgery, injury, infection, or bowel symptoms",history,1,gemini-3.5-flash-lite
+recent activity level and progression of symptoms,history,1,gemini-3.5-flash-lite
+"recent childbirth, pelvic surgery, or injury before onset",history,1,gemini-3.5-flash-lite
+recent gastrointestinal or urinary/genital infection in the weeks before joint symptoms,history,1,gemini-3.5-flash-lite
+recent history,history,0,gemini-3.5-flash-lite
+recent hospitalization or surgery,history,1,gemini-3.5-flash-lite
+"recent immobility, travel, prolonged sitting, or local injury",history,1,gemini-3.5-flash-lite
+recent infections,history,0,gemini-3.5-flash-lite
+"recent ingestion of medications or pills, including amount and timing",history,1,gemini-3.5-flash-lite
+recent injury or skin wound near the joint,history,0,gemini-3.5-flash-lite
+recent injury or trauma,history,0,gemini-3.5-flash-lite
+recent medication changes,history,0,gemini-3.5-flash-lite
+recent medication use and possible extra doses,history,1,gemini-3.5-flash-lite
+recent risk factor history such as eye trauma and contact lens use,history,1,gemini-3.5-flash-lite
+recent sexual activity or new partners,history,1,gemini-3.5-flash-lite
+recent sore throat or sick contacts,history,1,gemini-3.5-flash-lite
+recent steroid use and endocrine symptom review,history,1,gemini-3.5-flash-lite
+recent strenuous exercise or muscle injury,history,1,gemini-3.5-flash-lite
+recent surgery or hospitalization,history,1,gemini-3.5-flash-lite
+recent surgery or immobilization,history,1,gemini-3.5-flash-lite
+recent trauma or strain,history,1,gemini-3.5-flash-lite
+recent travel or hotel stay,history,1,gemini-3.5-flash-lite
+"recent travel, water source, or food exposure",history,1,gemini-3.5-flash-lite
+"recent viral illness, leg swelling, palpitations, or history of blood clots or heart/lung disease",history,1,gemini-3.5-flash-lite
+recent weight gain,history,0,gemini-3.5-flash-lite
+recent wounds or puncture injuries,history,0,gemini-3.5-flash-lite
+rectal bleeding,history,0,gemini-3.5-flash-lite
+recurrence of the symptom,history,0,gemini-3.5-flash-lite
+red flag symptom,not_a_question,0,gemini-3.5-flash-lite
+red flag symptoms,not_a_question,0,gemini-3.5-flash-lite
+"red flags for medical causes such as syncope, focal neurologic symptoms, fever, exertional onset, or substance use",history,1,gemini-3.5-flash-lite
+"red flags including fever, trauma, neurologic symptoms, or incontinence",history,1,gemini-3.5-flash-lite
+red-flag neurologic symptoms such as bowel/bladder changes or sudden weakness,history,1,gemini-3.5-flash-lite
+red-flag symptoms like severe pain or marked vision loss,history,1,gemini-3.5-flash-lite
+red-flag symptoms such as breathing trouble or drooling,history,1,gemini-3.5-flash-lite
+"red-flag symptoms such as fever, redness, numbness, or weakness",history,1,gemini-3.5-flash-lite
+"red-flag symptoms such as fever, severe sudden pain, vomiting, fainting, or abnormal bleeding",history,1,gemini-3.5-flash-lite
+"red-flag symptoms such as high fever,  breathing trouble and dehydration",history,1,gemini-3.5-flash-lite
+"red-flag symptoms such as syncope, neurologic deficits, severe chest pain, or severe breathing trouble",history,1,gemini-3.5-flash-lite
+red-flag symptoms suggesting kidney involvement or systemic illness,not_a_question,1,gemini-3.5-flash-lite
+"red-flag symptoms suggesting other causes such as swelling, redness, injury, weakness, or numbness",history,1,gemini-3.5-flash-lite
+red-flag vision symptoms or severe pain,history,1,gemini-3.5-flash-lite
+"redness,discharge, and vision changes",history,1,gemini-3.5-flash-lite
+reduced exercise tolerance,history,0,gemini-3.5-flash-lite
+reduced urine output and leg swelling,history,1,gemini-3.5-flash-lite
+relation of symptoms to meals and lying down,history,1,gemini-3.5-flash-lite
+relationship of pain to meals,history,0,gemini-3.5-flash-lite
+relationship of pain to menstrual cycle,history,0,gemini-3.5-flash-lite
+relationship of pain to walking and relief with rest,history,1,gemini-3.5-flash-lite
+relationship of symptoms to motion or travel,history,1,gemini-3.5-flash-lite
+relationship to meals or fatty foods,history,1,gemini-3.5-flash-lite
+relief after eating or drinking sugar,history,1,gemini-3.5-flash-lite
+relief with rescue inhaler,history,0,gemini-3.5-flash-lite
+relieving factors such as sitting up or leaning forward,history,1,gemini-3.5-flash-lite
+residence and diet history suggesting low iodine exposure,history,1,gemini-3.5-flash-lite
+right upper abdominal pain and vomiting severity,history,1,gemini-3.5-flash-lite
+right upper abdominal pain or other severe symptoms,history,1,gemini-3.5-flash-lite
+risk factor,history,0,gemini-3.5-flash-lite
+risk factor history ,history,0,gemini-3.5-flash-lite
+"risk factors for joint infection such as diabetes, immune suppression, injection drug use, or recent procedure",history,1,gemini-3.5-flash-lite
+risk factors such as diabetes or immune suppression,history,1,gemini-3.5-flash-lite
+safety screening including suicidal thoughts or self-harm,history,1,gemini-3.5-flash-lite
+scalp defect present at birth and how it healed,history,1,gemini-3.5-flash-lite
+"scalp symptoms (itching, pain, scaling, redness)",history,1,gemini-3.5-flash-lite
+scalp tenderness or pain when touching hair/head,history,0,gemini-3.5-flash-lite
+scarring or tunnels/open areas,exam_finding,1,gemini-3.5-flash-lite
+screen time and dry-environment triggers,history,1,gemini-3.5-flash-lite
+seizure-like episodes or abnormal movements,history,1,gemini-3.5-flash-lite
+seizures,history,0,gemini-3.5-flash-lite
+self-harm intent,history,0,gemini-3.5-flash-lite
+sensation of incomplete evacuation after defecation,history,0,gemini-3.5-flash-lite
+sensation of vaginal bulge or tissue protruding,history,0,gemini-3.5-flash-lite
+sensory symptoms and true weakness vs poor grip,history,1,gemini-3.5-flash-lite
+sensory symptoms or pain,history,1,gemini-3.5-flash-lite
+severity and progression,history,1,gemini-3.5-flash-lite
+severity and progression of pain,history,1,gemini-3.5-flash-lite
+severity of shortness of breath ,history,0,gemini-3.5-flash-lite
+sexual activity and associated pain,history,1,gemini-3.5-flash-lite
+sexual partner,history,0,gemini-3.5-flash-lite
+shortness of breath,history,0,gemini-3.5-flash-lite
+shortness of breath ,history,0,gemini-3.5-flash-lite
+shortness of breath and exertional limitation,history,1,gemini-3.5-flash-lite
+shortness of breath at rest,history,0,gemini-3.5-flash-lite
+"shortness of breath at rest, with exertion, and when lying flat",history,1,gemini-3.5-flash-lite
+shortness of breath severity and progression,history,1,gemini-3.5-flash-lite
+shortness of breath with exertion,history,0,gemini-3.5-flash-lite
+"shortness of breath, fainting, fever, or leg swelling",history,1,gemini-3.5-flash-lite
+sick contacts,history,0,gemini-3.5-flash-lite
+sick contacts and vaccination status,history,1,gemini-3.5-flash-lite
+"signs of dehydration such as thirst, weakness, reduced urination, lightheadedness",history,1,gemini-3.5-flash-lite
+signs of hormone imbalance such as acne or increased facial/body hair,history,1,gemini-3.5-flash-lite
+"signs of secondary infection such as pus, spreading redness, or fever",history,1,gemini-3.5-flash-lite
+sinus issues or  cough up blood,history,1,gemini-3.5-flash-lite
+skin and hair coloring compared with family,history,0,gemini-3.5-flash-lite
+skin changes (acanthosis nigricans),exam_finding,0,gemini-3.5-flash-lite
+skin changes over breast,exam_finding,0,gemini-3.5-flash-lite
+skin dimpling of the breast,exam_finding,0,gemini-3.5-flash-lite
+skin findings including pale patches and facial bumps,exam_finding,1,gemini-3.5-flash-lite
+skin findings including tender leg nodules and acne-like eruptions,exam_finding,1,gemini-3.5-flash-lite
+skin or mouth darkening,history,1,gemini-3.5-flash-lite
+skin or nail abnormalities,exam_finding,1,gemini-3.5-flash-lite
+skin pigment changes and hair loss,history,1,gemini-3.5-flash-lite
+"skin sores, ulcers, or persistent symptoms between attacks",history,1,gemini-3.5-flash-lite
+sleep ,history,0,gemini-3.5-flash-lite
+sleep disruption from itching,history,0,gemini-3.5-flash-lite
+sleep patterns and insomnia details,history,1,gemini-3.5-flash-lite
+sleep-wake cycle disruption,history,0,gemini-3.5-flash-lite
+sleep-wake cycle fragmentation with daytime sleepiness,history,1,gemini-3.5-flash-lite
+sleep-wake transition symptoms such as vivid dream-like experiences or temporary inability to move,history,1,gemini-3.5-flash-lite
+"small red spots on lips, tongue, and fingers",exam_finding,1,gemini-3.5-flash-lite
+smoking history or chronic lung disease risk factors,history,1,gemini-3.5-flash-lite
+sour  fluid coming up into mouth,history,0,gemini-3.5-flash-lite
+speech and swallowing difficulty,history,1,gemini-3.5-flash-lite
+"speech, chewing, and swallowing difficulties",history,1,gemini-3.5-flash-lite
+sputum production and color or coughing up blood,history,1,gemini-3.5-flash-lite
+"start after trimming the nail, an injury, or tight shoes",history,1,gemini-3.5-flash-lite
+start and progression of the symptom,history,1,gemini-3.5-flash-lite
+start and progression of yellowing of skin/eyes,history,1,gemini-3.5-flash-lite
+"start and worsen of fever, cough, and breathing trouble",history,1,gemini-3.5-flash-lite
+start of the symptom,history,0,gemini-3.5-flash-lite
+start suddenly or gradually,history,0,gemini-3.5-flash-lite
+start time,history,0,gemini-3.5-flash-lite
+start time  and progression of the pain,history,1,gemini-3.5-flash-lite
+start time and order of skin changes,history,1,gemini-3.5-flash-lite
+start time of  urine abnormalities,history,1,gemini-3.5-flash-lite
+start time of hearing loss and which ear,history,1,gemini-3.5-flash-lite
+start time of symptom,history,0,gemini-3.5-flash-lite
+start time of symptoms,history,0,gemini-3.5-flash-lite
+start time of the breast absence ,history,0,gemini-3.5-flash-lite
+start time of the bump,history,0,gemini-3.5-flash-lite
+start time of the symptom,history,0,gemini-3.5-flash-lite
+start time or duration of the symptom,history,1,gemini-3.5-flash-lite
+"stiffness, weakness, and walking/motor milestones",history,1,gemini-3.5-flash-lite
+stool and urine changes,history,1,gemini-3.5-flash-lite
+stool frequency and urgency,history,1,gemini-3.5-flash-lite
+substance use and medication history,history,1,gemini-3.5-flash-lite
+sudden chest pain and shortness of breath details,history,1,gemini-3.5-flash-lite
+suddenness of onset and duration,history,1,gemini-3.5-flash-lite
+supplements or drug use,history,1,gemini-3.5-flash-lite
+"surface texture, scale, and whether there are multiple lesions",exam_finding,1,gemini-3.5-flash-lite
+"swelling, deformity, and progression over time",history,1,gemini-3.5-flash-lite
+"swimming or water exposure or using Q-tips/earbuds, diabetes or weak immune system",history,1,gemini-3.5-flash-lite
+symptom starting tuim,history,0,gemini-3.5-flash-lite
+"symptom triggers such as standing, lifting, coughing, or straining",history,1,gemini-3.5-flash-lite
+symptoms and diseases related to allergy or atopic constitution,history,1,gemini-3.5-flash-lite
+symptoms between attacks,history,0,gemini-3.5-flash-lite
+"symptoms of hyperglycemia (polydipsia, polyuria, polyphagia, weight loss)",history,1,gemini-3.5-flash-lite
+symptoms of overactive or underactive thyroid state,history,1,gemini-3.5-flash-lite
+symptoms since stopping drinking,history,0,gemini-3.5-flash-lite
+"symptoms suggesting alternative causes such as thyroid problems, galactorrhea, or menopause-like symptoms",history,1,gemini-3.5-flash-lite
+syncope or near-syncope with exertion,history,1,gemini-3.5-flash-lite
+systemic and inflammatory warnings,history,1,gemini-3.5-flash-lite
+systemic infection/inflammation reason,history,0,gemini-3.5-flash-lite
+"systemic review for fever, chronic cough, hemoptysis, and chronic symmetric erosive joint symptoms(Satisfying any one of them is sufficient.)",history,1,gemini-3.5-flash-lite
+systemic symptoms and other body areas involved,history,1,gemini-3.5-flash-lite
+systemic symptoms such as fever or mouth sores,history,1,gemini-3.5-flash-lite
+"systemic symptoms such as weight loss, cough, or shortness of breath",history,1,gemini-3.5-flash-lite
+tenesmus,history,0,gemini-3.5-flash-lite
+the character of the rash such as itching and blister,history,1,gemini-3.5-flash-lite
+"the history of Hypertension, thyroid problems, panic attacks",history,1,gemini-3.5-flash-lite
+the location of skin lesion ,history,0,gemini-3.5-flash-lite
+the location，timing and pattern of abdominal pain ,history,1,gemini-3.5-flash-lite
+the name of the drug,history,0,gemini-3.5-flash-lite
+the onset and duration,history,1,gemini-3.5-flash-lite
+the onset and progression ,history,1,gemini-3.5-flash-lite
+the skin injury ,exam_finding,0,gemini-3.5-flash-lite
+the start time of the symptom,history,0,gemini-3.5-flash-lite
+the symptom persistence,history,0,gemini-3.5-flash-lite
+the timing of the symptom,history,0,gemini-3.5-flash-lite
+the timing of the symptom ,history,0,gemini-3.5-flash-lite
+thyroid symptoms and other endocrine symptoms,history,1,gemini-3.5-flash-lite
+thyroid-related symptoms,history,0,gemini-3.5-flash-lite
+time course and progression of symptoms,history,1,gemini-3.5-flash-lite
+time course and side involved,history,1,gemini-3.5-flash-lite
+timeline,history,0,gemini-3.5-flash-lite
+timeline and pattern of weight gain,history,1,gemini-3.5-flash-lite
+timeline and progression of cough and shortness of breath,history,1,gemini-3.5-flash-lite
+timeline and progression of fatigue and weight loss,history,1,gemini-3.5-flash-lite
+timeline and progression of shortness of breath,history,1,gemini-3.5-flash-lite
+timeline and progression of sinus symptoms,history,1,gemini-3.5-flash-lite
+timeline and progression of tremor/stiffness/slowness,history,1,gemini-3.5-flash-lite
+timeline of the symptom,history,0,gemini-3.5-flash-lite
+timeline of vision and hearing decline,history,1,gemini-3.5-flash-lite
+timing and continuous nature of the leakage,history,1,gemini-3.5-flash-lite
+timing and duration of the rapid heartbeat episodes,history,1,gemini-3.5-flash-lite
+timing and frequency of vomiting episodes,history,1,gemini-3.5-flash-lite
+timing and pattern of the episodes,history,1,gemini-3.5-flash-lite
+"timing and progression of itching, fullness, and pain",history,1,gemini-3.5-flash-lite
+timing and progression of pain,history,1,gemini-3.5-flash-lite
+timing and rapid onset of the swelling,history,1,gemini-3.5-flash-lite
+timing and triggers of the abdominal pain,history,1,gemini-3.5-flash-lite
+timing of Headache and Appears suddenly or gradually,history,1,gemini-3.5-flash-lite
+timing of episodes relative to fasting and exercise,history,1,gemini-3.5-flash-lite
+timing of facial weakness,history,0,gemini-3.5-flash-lite
+"timing of pain, especially first steps in the morning or after rest",history,1,gemini-3.5-flash-lite
+timing of stiffness and whether movement improves it,history,1,gemini-3.5-flash-lite
+timing of swelling,history,0,gemini-3.5-flash-lite
+timing of symptom onset and progression,history,1,gemini-3.5-flash-lite
+timing of symptoms,history,0,gemini-3.5-flash-lite
+timing of the pee change,history,0,gemini-3.5-flash-lite
+timing of the symptom,history,0,gemini-3.5-flash-lite
+timing of the symptom and which hand,history,1,gemini-3.5-flash-lite
+timing of yellowing ,history,0,gemini-3.5-flash-lite
+"timing, progression, and prior headache history",history,1,gemini-3.5-flash-lite
+tobacco use,history,0,gemini-3.5-flash-lite
+tooth looseness and bleeding with brushing,history,1,gemini-3.5-flash-lite
+triggering events,history,0,gemini-3.5-flash-lite
+triggers,history,0,gemini-3.5-flash-lite
+"triggers (exercise, allergens)",history,1,gemini-3.5-flash-lite
+triggers and relieving factors,history,1,gemini-3.5-flash-lite
+triggers or risk factor,history,1,gemini-3.5-flash-lite
+"triggers such as infections, medications, or stress",history,1,gemini-3.5-flash-lite
+"triggers such as pollen, dust, pets, or seasonal exposure",history,1,gemini-3.5-flash-lite
+triggers such as stress or dry weather or drug use,history,1,gemini-3.5-flash-lite
+trouble opening the mouth,exam_finding,0,gemini-3.5-flash-lite
+trouble paying attention,history,0,gemini-3.5-flash-lite
+"trouble swallowing, hoarseness, or nasal voice",history,1,gemini-3.5-flash-lite
+unilateral nipple discharge,exam_finding,0,gemini-3.5-flash-lite
+unusual body or urine odor,history,1,gemini-3.5-flash-lite
+unusual facial features,exam_finding,0,gemini-3.5-flash-lite
+unusual sleepiness,history,0,gemini-3.5-flash-lite
+uremic fetor (ammonia-like breath odor),exam_finding,0,gemini-3.5-flash-lite
+urinary burning or frequency,history,1,gemini-3.5-flash-lite
+urinary frequency and urgency pattern,history,1,gemini-3.5-flash-lite
+urinary incontinence developing in later stages,history,0,gemini-3.5-flash-lite
+urinary symptoms,history,0,gemini-3.5-flash-lite
+"urinary symptoms (frequency, foamy urine, hematuria)",history,1,gemini-3.5-flash-lite
+urinary symptoms and timing,history,1,gemini-3.5-flash-lite
+"urinary symptoms including leakage, retention, or incomplete emptying",history,1,gemini-3.5-flash-lite
+"urinary symptoms such as frequency, blood in urine, or pain with urination",history,1,gemini-3.5-flash-lite
+urination,history,0,gemini-3.5-flash-lite
+urine appearance and amount,history,1,gemini-3.5-flash-lite
+urine color/output and swelling,history,1,gemini-3.5-flash-lite
+urine condition,history,0,gemini-3.5-flash-lite
+urine leakage pattern and amount,history,1,gemini-3.5-flash-lite
+"use of any new soaps, detergents, or personal care products",history,0,gemini-3.5-flash-lite
+use of hearing aids or glasses,history,1,gemini-3.5-flash-lite
+use of steroid medicines in any form,history,0,gemini-3.5-flash-lite
+vaginal bleeding or discharge,history,1,gemini-3.5-flash-lite
+vaginal discharge,history,0,gemini-3.5-flash-lite
+"vasculitis-mimic symptoms such as mouth sores, rash, or coughing",history,1,gemini-3.5-flash-lite
+visible cervical lesion on speculum exam,exam_finding,0,gemini-3.5-flash-lite
+vision change specifics,history,0,gemini-3.5-flash-lite
+vision changes,history,0,gemini-3.5-flash-lite
+vision changes or double vision,history,1,gemini-3.5-flash-lite
+vision history including severe nearsightedness and shifted eye lens,history,1,gemini-3.5-flash-lite
+vision or hearing problems,history,1,gemini-3.5-flash-lite
+vision symptoms,history,0,gemini-3.5-flash-lite
+visual aura,history,0,gemini-3.5-flash-lite
+visual changes or neurologic symptoms,history,1,gemini-3.5-flash-lite
+visual symptoms,history,0,gemini-3.5-flash-lite
+visual symptoms ,history,0,gemini-3.5-flash-lite
+voice change or muffled speech,history,1,gemini-3.5-flash-lite
+vomiting and ability to keep fluids down,history,1,gemini-3.5-flash-lite
+vomiting and associated autonomic symptoms like sweating/pallor,history,1,gemini-3.5-flash-lite
+vomiting frequency and ability to keep fluids down,history,1,gemini-3.5-flash-lite
+vomiting pattern after feeds,history,0,gemini-3.5-flash-lite
+waking up gasping for air,history,0,gemini-3.5-flash-lite
+"warning signs such as bleeding, ulceration, rapid growth, pain, or a raised nodule",history,1,gemini-3.5-flash-lite
+"wear contact lenses,  any injury/chemical exposure",history,1,gemini-3.5-flash-lite
+weight change or poor weight gain,history,1,gemini-3.5-flash-lite
+weight change over time,history,0,gemini-3.5-flash-lite
+weight changes and diet,history,1,gemini-3.5-flash-lite
+"weight changes, diet, and exercise habits",history,1,gemini-3.5-flash-lite
+weight gain,history,0,gemini-3.5-flash-lite
+weight loss,history,0,gemini-3.5-flash-lite
+weight loss and appetite,history,1,gemini-3.5-flash-lite
+weight loss and appetite change,history,1,gemini-3.5-flash-lite
+"weight loss, headaches, vision changes, bedwetting, constipation, or trouble growing",history,1,gemini-3.5-flash-lite
+"weight loss, increased hunger, blurry vision, fatigue, nausea/vomiting, abdominal pain, fever, burning with urination, or confusion",history,1,gemini-3.5-flash-lite
+wet diaper,history,0,gemini-3.5-flash-lite
+what the patient’s normal baseline is,history,0,gemini-3.5-flash-lite
+when confusion started,history,0,gemini-3.5-flash-lite
+when it start,history,0,gemini-3.5-flash-lite
+when the shaking happens: at rest versus using the hands,history,1,gemini-3.5-flash-lite
+where the rash started and where it is now,history,1,gemini-3.5-flash-lite
+whether a small amount of alcohol temporarily improves it,history,0,gemini-3.5-flash-lite
+whether both hands are involved,history,0,gemini-3.5-flash-lite
+whether both sides are affected,history,0,gemini-3.5-flash-lite
+whether breathing makes the pain worse,history,0,gemini-3.5-flash-lite
+whether episodes start and stop suddenly or have triggers,history,1,gemini-3.5-flash-lite
+whether glasses ,history,0,gemini-3.5-flash-lite
+whether itching is worse at night,history,0,gemini-3.5-flash-lite
+"whether movement, coughing, or pressure worsens the pain",history,1,gemini-3.5-flash-lite
+whether one larger patch appeared before the rest,history,0,gemini-3.5-flash-lite
+whether one or both legs are affected and walking distance before pain starts,history,1,gemini-3.5-flash-lite
+whether other odors are affected,history,0,gemini-3.5-flash-lite
+"whether pain changes with breathing, coughing, or body position",history,1,gemini-3.5-flash-lite
+whether pressure on inner corner causes drainage,exam_finding,0,gemini-3.5-flash-lite
+whether symptoms affect both hands ,history,0,gemini-3.5-flash-lite
+whether symptoms came on over hours to days,history,0,gemini-3.5-flash-lite
+whether symptoms fluctuate,history,0,gemini-3.5-flash-lite
+whether symptoms occur at rest and improve with movement,history,1,gemini-3.5-flash-lite
+whether the fluid smells or seems like urine versus typical discharge,history,1,gemini-3.5-flash-lite
+whether the throat pain is one-sided,history,0,gemini-3.5-flash-lite
+whether there is swelling/stiffness,history,1,gemini-3.5-flash-lite
+whether vomiting is forceful versus small spit-up,history,0,gemini-3.5-flash-lite
+which ear,history,0,gemini-3.5-flash-lite
+which eye,history,0,gemini-3.5-flash-lite
+which eye is affected and severity of vision changes,history,1,gemini-3.5-flash-lite
+which eye or both eyes or one eye or left eye or right eye,history,0,gemini-3.5-flash-lite
+which eye suffer visual blurring ,history,0,gemini-3.5-flash-lite
+which finger or toe is affected and exact location around the nail,history,1,gemini-3.5-flash-lite
+which finger/hand is affected and exact location of pain,history,1,gemini-3.5-flash-lite
+which joints are involved and whether symptoms are asymmetric,history,1,gemini-3.5-flash-lite
+which joints are painful,history,0,gemini-3.5-flash-lite
+which joints are painful or swollen and whether both sides are involved,history,1,gemini-3.5-flash-lite
+which leg is affected and whether it is pale,history,1,gemini-3.5-flash-lite
+which leg is affected and whether symptoms are one-sided,history,1,gemini-3.5-flash-lite
+which leg or both legs,history,0,gemini-3.5-flash-lite
+which part of the ear is affected,history,0,gemini-3.5-flash-lite
+who can confirm baseline mental status,history,0,gemini-3.5-flash-lite
+worsen factor,history,0,gemini-3.5-flash-lite

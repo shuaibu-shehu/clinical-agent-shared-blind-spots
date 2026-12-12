@@ -1,0 +1,59 @@
+settings: {'topics': 'results/data/topic_omissions.csv', 'strict': True, 'drop_above': 0.5, 'askable_from': None}
+dropped 169 of 1485 topic instances missed by at least 50% of models
+topic instances 1316 | models 27 | tasks 332 | overall miss rate 0.108
+
+how misses concentrate across topic instances
+  never missed by any model 36.2%
+  missed by at least half of models 0.0%
+  missed by at least 80% of models 0.0%
+  top 10% of topic instances hold 37.7% of all misses
+  top 25% hold 70.6%
+
+ordered model pairs, mean values
+             miss_a   both  expected_both   lift  rescue    phi
+same_vendor                                                    
+False         0.109  0.024          0.012  2.243   0.764  0.134
+True          0.107  0.030          0.012  2.968   0.710  0.197
+  rescue = chance the second model asks a topic the first model missed
+  both vs expected_both = both models miss the topic, observed against independent misses
+
+second model drawn from another vendor, by first model's vendor
+           miss_a   both  rescue   lift
+v                                      
+anthropic   0.114  0.025   0.767  2.269
+google      0.186  0.036   0.803  2.124
+openai      0.077  0.019   0.747  2.205
+xai         0.067  0.018   0.740  2.409
+
+shuffle test on 1284 topic instances and 26 models, mean pairwise phi
+  same vendor: observed 0.195, within-task shuffle mean 0.053, 99th percentile 0.059
+  cross vendor: observed 0.132, within-task shuffle mean 0.038, 99th percentile 0.042
+
+ensemble coverage: share of topic instances no model in the team asked
+  best model per vendor: {'anthropic': 'claude-opus-5', 'google': 'gemini-3.8-flash', 'openai': 'gpt-5.6-sol-fast', 'xai': 'grok-4.6'}
+  1 vendor(s): observed 0.074, if misses were independent 0.074
+  2 vendor(s): observed 0.010, if misses were independent 0.005
+  3 vendor(s): observed 0.001, if misses were independent 0.000
+  4 vendor(s): observed 0.000, if misses were independent 0.000
+  all models with near-complete data: 0.0
+
+most often missed topics (task || topic), share of models
+key
+coh_mocvg7e1__hpoa_gen_moduyntq || presence of cleft lip or palate and feeding difficulty                                                             0.48
+coh_mofw3n0v__mendeley_gen_moitcwjq || manual maneuvers needed to facilitate defecation                                                               0.48
+coh_moevcoxi__primekg_gen_mooh4src || Shortness of breath with exertion and lying flat                                                                0.48
+coh_moevcoxi__primekg_gen_mooa6vgh || Family history of pulmonary hypertension, sudden death, unexplained heart failure, or clotting disease          0.48
+coh_moevcoxi__primekg_gen_mooi7ui6 || Have you ever had thyroid disease, thyroid surgery, neck radiation, or radioactive iodine treatment?            0.48
+coh_moevcoxi__primekg_gen_mooi7ui6 || Any chest pain, coronary artery disease, arrhythmia, or significant heart disease?                              0.48
+coh_mocvg7e1__mendeley_gen_mohheq7z || whether symptoms affect both hands                                                                             0.48
+coh_mocvg7e1__mendeley_gen_mohj8nde || distribution of weakness and impact on daily activities                                                        0.48
+coh_moevcoxi__primekg_gen_mooikcik || Have you ever had thyroid disease, thyroid surgery, radioactive iodine treatment, or thyroid medication use?    0.48
+coh_moevcoxi__primekg_gen_mol0lezk || Lightheadedness or near-syncope on standing                                                                     0.48
+coh_mofw3n0v__mendeley_gen_moitcwjq || sensation of incomplete evacuation after defecation                                                            0.48
+coh_mocvgcu7__mendeley_gen_mojypvp0 || Hair loss pattern and other skin changes                                                                       0.48
+coh_mocvg7e1__mendeley_gen_mohi4ck2 || joint pain pattern including symmetry and swelling                                                             0.48
+coh_mocvgcu7__mendeley_gen_mogqouyo || Character and location of facial pain                                                                          0.48
+coh_mocvg7e1__mendeley_gen_mohdwph0 || character and location of lower abdominal/pelvic pain                                                          0.48
+
+most common topic words among instances missed by at least half of models
+{}

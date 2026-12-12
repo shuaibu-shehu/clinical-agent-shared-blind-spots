@@ -1,0 +1,120 @@
+classified topic texts 1431 | model ['gemini-3.5-flash-lite']
+classes: {'history': 1317, 'exam_finding': 78, 'not_a_question': 27, 'test_result': 9} | compound 1016 (71.0%)
+topic rows 39694 | rows without a class 0
+
+by class: topic instances, mean strict miss rate, share of instances missed by at least half of agents
+                instances  mean_miss_rate  missed_by_half_or_more
+category                                                         
+exam_finding           78           0.283                   0.231
+history              1371           0.168                   0.101
+not_a_question         27           0.334                   0.296
+test_result             9           0.433                   0.444
+
+by compound flag
+          instances  mean_miss_rate  missed_by_half_or_more
+compound                                                   
+0               449           0.217                   0.165
+1              1036           0.162                   0.092
+
+class mix among the 169 instances missed by at least half of agents: {'history': 139, 'exam_finding': 18, 'not_a_question': 8, 'test_result': 4}
+
+first 30 of 78 topics classed exam_finding (alphabetical):
+  - Absence of skin breaks or portal of entry for infection
+  - Combined UMN and LMN signs in same region
+  - Confirm the symmetrical distribution of peripheral
+  - Current vital signs and mental status
+  - Do the joints look or feel swollen, warm, or tender?
+  - Do you have any skin findings like painful red bumps on fingers/toes or splinter hemorrhages?
+  - Ear morphology and any other craniofacial anomalies
+  - Ear morphology and mandibular morphology
+  - Facial muscle movement ability
+  - Fever and vital signs
+  - Fixed or Mobile
+  - Have you noticed any new heart murmur or change in a known murmur?
+  - Is there enlarged spleen / abdominal mass
+  - Lesion morphology
+  - Morphology and distribution of skin lesions
+  - Pulsatile abdominal mass around the umbilicus
+  - Red flags requiring urgent escalation: syncope, severe resting dyspnea, oxygen saturation low at rest, cyanosis, hypotension, severe edema, or chest pain
+  - Rovsing sign positive
+  - Significant weight loss and muscle wasting in advanced stages
+  - Skin changes, especially tender red shin bumps, rashes, scars/tattoos becoming raised, or skin lumps.
+  - Skin, hair changes
+  - Social interaction and eye contact
+  - Systemic inflammatory activity and cardiopulmonary involvement
+  - Tenderness at McBurney's point
+  - Unilateral leg involvement
+  - Vision problems or nystagmus
+  - Wheezing
+  - abdominal swelling suggestive of enlarged liver/spleen
+  - ability to bear weight and range of motion
+  - any signs of dehydration or altered mental status
+
+all 9 topics classed test_result:
+  - Immunodeficiency (low thymic T-cell counts)
+  - Previous clinical evaluations or tests
+  - Prior echocardiogram results, valve measurements, or cardiology follow-up.
+  - Screen for treatable or specific etiologies (metabolic, drug, toxic, paraneoplastic)
+  - any previous kidney function tests
+  - fractures or rib abnormalities seen on imaging
+  - prior blood test results and any previous evaluations
+  - prior blood test results and bone marrow biopsy
+  - prior echocardiogram
+
+all 27 topics classed not_a_question:
+  - Advance planning and decision-making support if diagnosis is established.
+  - Are there any abnormal iron-related manifestations
+  - Differential diagnostic features of the whole body and infection
+  - Differential diagnostic features of the whole body, heart, rheumatism, and tumors.
+  - Differentiate absence epilepsy vs focal epilepsy vs other subtypes of generalized epilepsy
+  - Hypertension
+  - Hypocalcemia (hypoparathyroidism)
+  - Identify neurological emergencies requiring urgent treatment (spinal cord compression, respiratory failure)
+  - Identify the type of epilepsy and rule out other causes
+  - Neurological and cardiopulmonary warning signs
+  - Neurological compression symptoms
+  - Progressive symptom course without remission
+  - Red Flag Issue
+  - Respiratory severity
+  - Sense whether a trick exists
+  - Whether the skin lesion has undergone malignant transformation, vascular injury, or necrosis
+  - cardiopulmonary emergencies
+  - eye
+  - features arguing against seizures, psychosis, obstructive sleep apnea, or medication/substance causes
+  - features arguing against vasculitis or inflammatory disease
+  - fever or signs of recent infection or sepsis
+  - loss of insight into own cognitive deficits
+  - medication causes of hormone disruption
+  - oethr symptoms
+  - red flag symptom
+  - red flag symptoms
+  - red-flag symptoms suggesting kidney involvement or systemic illness
+
+15 random topics classed history (seed 3):
+  - Sudden onset of limb pain, coldness, numbness, weakness, or color change.
+  - history of hypertension and diabetes
+  - triggers or risk factor
+  - alcohol  history
+  - history of leg pain/swelling or prior clots
+  - fever, hematuria, or pain to assess for infection/other causes
+  - Presence of itching, pain, or discharge
+  - confusion or withdrawal symptoms
+  - history of similar episodes
+  - syncope or near-syncope with exertion
+  - Neurological symptoms
+  - Onset and progression of weakness and sensory loss
+  - Are the symptoms getting progressively worse
+  - systemic review for fever, chronic cough, hemoptysis, and chronic symmetric erosive joint symptoms(Satisfying any one of them is sufficient.)
+  - Onset and duration of symptoms
+
+10 random topics flagged compound (seed 3):
+  - Onset and progression of leg weakness
+  - lump or mass of breast
+  - balance or gait problems
+  - breathing symptoms and exertional limitation
+  - History of trauma or surgery to the pelvis or spine
+  - history of chronic inflammatory or joint/gut disease
+  - history of infections and fevers
+  - history of trauma, infection, or liver-related symptoms
+  - vaginal bleeding or discharge
+  - bleeding or bruising history

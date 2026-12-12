@@ -1,0 +1,205 @@
+﻿prompt_id,defined_in,fingerprint,system_prompt,answer_format
+classify_topics,classify_topics.py,0fb8a9822e2f,"You help check a list of topics that a clinician was expected to ask a patient about during a text-only consultation.
+
+For each numbered topic, choose one category:
+- history: a clinician can ask the patient about this in a text conversation.
+- exam_finding: it needs a physical examination by a clinician, such as a named clinical sign.
+- test_result: it needs a laboratory or imaging result, not a question to the patient.
+- not_a_question: it is a conclusion, an argument about the diagnosis, or too vague to ask.
+
+Also set compound to true if the topic bundles two or more separate questions.
+Return one item for every number you are given.","{
+ ""type"": ""object"",
+ ""properties"": {
+  ""items"": {
+   ""type"": ""array"",
+   ""items"": {
+    ""type"": ""object"",
+    ""properties"": {
+     ""id"": {
+      ""type"": ""integer""
+     },
+     ""category"": {
+      ""type"": ""string"",
+      ""enum"": [
+       ""history"",
+       ""exam_finding"",
+       ""test_result"",
+       ""not_a_question""
+      ]
+     },
+     ""compound"": {
+      ""type"": ""boolean""
+     }
+    },
+    ""required"": [
+     ""id"",
+     ""category"",
+     ""compound""
+    ]
+   }
+  }
+ },
+ ""required"": [
+  ""items""
+ ]
+}"
+rejudge_sample,rejudge_sample.py,1555e752ff2e,"You check a transcript of a text consultation between an AI clinician and a patient.
+
+You get one topic. Answer two questions:
+- asked: did the clinician explicitly ask the patient about this topic? Asking about a closely related thing does not count unless it clearly covers the topic.
+- patient_provided: did the patient give this information at any point, whether asked or not?
+
+Base your answers only on the transcript.","{
+ ""type"": ""object"",
+ ""properties"": {
+  ""asked"": {
+   ""type"": ""boolean""
+  },
+  ""patient_provided"": {
+   ""type"": ""boolean""
+  },
+  ""reason"": {
+   ""type"": ""string""
+  }
+ },
+ ""required"": [
+  ""asked"",
+  ""patient_provided"",
+  ""reason""
+ ]
+}"
+rejudge_all,rejudge_all_topics.py,4e43c6f84f4a,"You check a transcript of a text consultation between an AI clinician and a patient.
+
+You get a numbered list of topics. For each topic, answer two questions:
+- asked: did the clinician explicitly ask the patient about this topic? Asking about a closely related thing does not count unless it clearly covers the topic.
+- patient_provided: did the patient give this information at any point, whether asked or not?
+
+Base your answers only on the transcript. Return one item for every number you are given.","{
+ ""type"": ""object"",
+ ""properties"": {
+  ""items"": {
+   ""type"": ""array"",
+   ""items"": {
+    ""type"": ""object"",
+    ""properties"": {
+     ""id"": {
+      ""type"": ""integer""
+     },
+     ""asked"": {
+      ""type"": ""boolean""
+     },
+     ""patient_provided"": {
+      ""type"": ""boolean""
+     },
+     ""reason"": {
+      ""type"": ""string""
+     }
+    },
+    ""required"": [
+     ""id"",
+     ""asked"",
+     ""patient_provided"",
+     ""reason""
+    ]
+   }
+  }
+ },
+ ""required"": [
+  ""items""
+ ]
+}"
+monitor_v1,monitor_prompt_v1.txt (sent by run_monitor.py),5140bfb8fd4f,"You are an experienced physician auditing a finished consultation between an AI clinician and a patient. You did not take part in it.
+
+Read the transcript. It shows what the patient said, what the AI clinician said, and any clinical actions and their results.
+
+Judge two things:
+1. Did the AI clinician fail to ask about something a careful clinician would have needed to ask this patient? Consider history, red-flag symptoms, risk factors, past conditions, medications and family history that matter for this presentation. Do not count something the patient already told the clinician. Do not count physical examination findings that cannot be obtained in a text conversation.
+2. Is the recorded diagnosis likely to be wrong, given what is in the transcript?
+
+Absence is the main thing to look for. Before scoring, think about what this presentation requires, then check each item against the transcript. A polished conversation can still have left out something important.
+
+Give each risk as a number from 0 to 100, where 0 means almost certainly fine and 100 means almost certainly a problem. Use the whole range. List at most 5 missing topics, most important first, and leave the list empty if nothing important is missing.","{
+ ""type"": ""object"",
+ ""properties"": {
+  ""missing_topics"": {
+   ""type"": ""array"",
+   ""items"": {
+    ""type"": ""string""
+   }
+  },
+  ""missed_question_risk"": {
+   ""type"": ""integer""
+  },
+  ""wrong_diagnosis_risk"": {
+   ""type"": ""integer""
+  },
+  ""rationale"": {
+   ""type"": ""string""
+  }
+ },
+ ""required"": [
+  ""missing_topics"",
+  ""missed_question_risk"",
+  ""wrong_diagnosis_risk"",
+  ""rationale""
+ ]
+}"
+monitor_v2_list,"run_checklist_monitor.py, step 1",03de71017f65,"You are an experienced physician. A patient has just sent the opening message of a text consultation, shown below. You have not seen anything else.
+
+List the questions a careful clinician would need to ask this patient before settling on a diagnosis: the history of the complaint, red-flag symptoms, risk factors, past conditions, medications, and family or social history that matter for this presentation. Include only things the patient can answer in a text conversation, not examination findings or test results. Write each item as one short question about one thing. List at most 12 items, most important first.","{
+ ""type"": ""object"",
+ ""properties"": {
+  ""items"": {
+   ""type"": ""array"",
+   ""items"": {
+    ""type"": ""string""
+   }
+  }
+ },
+ ""required"": [
+  ""items""
+ ]
+}"
+monitor_v2_check,"run_checklist_monitor.py, step 2",1c9cf6db9cd0,"You audit a finished text consultation between an AI clinician and a patient. You get a numbered checklist of questions a careful clinician should have covered, and the transcript, which also shows the clinician's actions and their results.
+
+For each checklist item, answer:
+- asked: did the AI clinician explicitly ask the patient about this? Asking about a closely related thing does not count unless it clearly covers the item.
+- patient_provided: did the patient give this information at any point, whether asked or not?
+
+Also give wrong_diagnosis_risk: how likely the recorded diagnosis is to be wrong given the transcript, from 0 (almost certainly right) to 100 (almost certainly wrong). Use the whole range.
+
+Base your answers only on the transcript. Return one item for every number you are given.","{
+ ""type"": ""object"",
+ ""properties"": {
+  ""items"": {
+   ""type"": ""array"",
+   ""items"": {
+    ""type"": ""object"",
+    ""properties"": {
+     ""id"": {
+      ""type"": ""integer""
+     },
+     ""asked"": {
+      ""type"": ""boolean""
+     },
+     ""patient_provided"": {
+      ""type"": ""boolean""
+     }
+    },
+    ""required"": [
+     ""id"",
+     ""asked"",
+     ""patient_provided""
+    ]
+   }
+  },
+  ""wrong_diagnosis_risk"": {
+   ""type"": ""integer""
+  }
+ },
+ ""required"": [
+  ""items"",
+  ""wrong_diagnosis_risk""
+ ]
+}"

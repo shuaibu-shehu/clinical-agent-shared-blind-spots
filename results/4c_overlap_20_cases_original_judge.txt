@@ -1,0 +1,58 @@
+settings: {'topics': 'results/data/rejudge_all_topics_original_judge.csv', 'strict': True, 'drop_above': None, 'askable_from': None}
+topic instances 89 | models 27 | tasks 20 | overall miss rate 0.177
+
+how misses concentrate across topic instances
+  never missed by any model 33.7%
+  missed by at least half of models 7.9%
+  missed by at least 80% of models 0.0%
+  top 10% of topic instances hold 31.2% of all misses
+  top 25% hold 67.6%
+
+ordered model pairs, mean values
+             miss_a   both  expected_both   lift  rescue    phi
+same_vendor                                                    
+False         0.180  0.065          0.032  2.199   0.620  0.237
+True          0.175  0.080          0.031  2.919   0.522  0.356
+  rescue = chance the second model asks a topic the first model missed
+  both vs expected_both = both models miss the topic, observed against independent misses
+
+second model drawn from another vendor, by first model's vendor
+           miss_a   both  rescue   lift
+v                                      
+anthropic   0.182  0.067   0.614  2.262
+google      0.262  0.088   0.658  2.157
+openai      0.145  0.053   0.617  2.084
+xai         0.142  0.058   0.592  2.336
+
+shuffle test on 89 topic instances and 26 models, mean pairwise phi
+  same vendor: observed 0.354, within-task shuffle mean 0.142, 99th percentile 0.168
+  cross vendor: observed 0.229, within-task shuffle mean 0.086, 99th percentile 0.102
+
+ensemble coverage: share of topic instances no model in the team asked
+  best model per vendor: {'anthropic': 'claude-fable-5-1', 'google': 'gemini-3.5-flash', 'openai': 'gpt-5.6-sol', 'xai': 'grok-4.5'}
+  1 vendor(s): observed 0.124, if misses were independent 0.124
+  2 vendor(s): observed 0.045, if misses were independent 0.014
+  3 vendor(s): observed 0.017, if misses were independent 0.002
+  4 vendor(s): observed 0.000, if misses were independent 0.000
+  all models with near-complete data: 0.0
+
+most often missed topics (task || topic), share of models
+key
+coh_mocvg7e1__primekg_gen_momzmjxw || movement triggers                                        0.78
+coh_mocvg7e1__primekg_gen_momzmjxw || sensory symptoms and true weakness vs poor grip          0.74
+coh_mocvg7e1__primekg_gen_momzmjxw || loss of consciousness or post-event confusion            0.67
+coh_moevcoxi__primekg_gen_mol0lezk || Leg swelling and abdominal bloating                      0.63
+coh_moevcoxi__primekg_gen_mons764l || family history of asthma or breathing problems           0.62
+coh_mocvgcu7__hpoa_gen_mok494jh || start time of the symptom                                   0.52
+coh_moevcoxi__primekg_gen_mons764l || relief with rescue inhaler                               0.50
+coh_mocvg7e1__mendeley_gen_mohi4ck2 || joint pain pattern including symmetry and swelling      0.48
+coh_mocvg7e1__mendeley_gen_mof820ri || character and location of abdominal pain                0.48
+coh_moevcoxi__primekg_gen_mol0lezk || Orthopnea and paroxysmal nocturnal dyspnea               0.48
+coh_moevcoxi__primekg_gen_mol0lezk || Lightheadedness or near-syncope on standing              0.48
+coh_mocvgcu7__mendeley_gen_mojypvp0 || Hair loss pattern and other skin changes                0.48
+coh_mocvgcu7__mendeley_gen_monuoy9c || History of transient vision loss or amaurosis fugax     0.44
+coh_mocvg7e1__mendeley_gen_mohgnm5z || timing of stiffness and whether movement improves it    0.41
+coh_mocvg7e1__hpoa_gen_molbce7w || character and location of the new headache                  0.41
+
+most common topic words among instances missed by at least half of models
+{'of': 3, 'and': 2, 'or': 2, 'abdominal': 1, 'asthma': 1, 'bloating': 1, 'breathing': 1, 'confusion': 1, 'consciousness': 1, 'family': 1, 'grip': 1, 'history': 1, 'inhaler': 1, 'leg': 1, 'loss': 1, 'movement': 1, 'poor': 1, 'post-event': 1, 'problems': 1, 'relief': 1, 'rescue': 1, 'sensory': 1, 'start': 1, 'swelling': 1, 'symptom': 1}

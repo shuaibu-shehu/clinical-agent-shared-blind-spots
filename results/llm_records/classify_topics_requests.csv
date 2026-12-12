@@ -1,0 +1,1432 @@
+﻿request_id,prompt_id,model,topics_in_request,input_text
+classify_batch_01,classify_topics,gemini-3.5-flash-lite,25,"0.  Pain or swelling
+1.  sweating, shakiness, palpitations, headache
+2. Abdominal fullness or pain
+3. Ability to keep fluids down
+4. Abnormal vaginal bleeding
+5. Absence of skin breaks or portal of entry for infection
+6. Adrenocortical carcinoma diagnosed at any age, especially in childhood
+7. Advance planning and decision-making support if diagnosis is established.
+8. Age of infant
+9. Age of onset and progression of knee instability
+10. Age of onset, duration of symptoms，fever pattern and duration
+11. Age of onset, progression of symptoms, state of consciousness and mental condition
+12. Age of symptom onset
+13. Aggravating and alleviating factors
+14. Aggravating factors (coughing, movement, rebound tenderness)
+15. Aggravating factors (sweet, hot, cold, pressure)
+16. Alcohol use history
+17. Alcohol use history 
+18. Alcohol use, substance use, head trauma, seizures.
+19. Alternative diagnosis clues: chest pain, leg swelling, palpitations, syncope, hemoptysis, reflux, choking/aspiration, anxiety/panic episodes.
+20. Amount and appearance of blood
+21. Anorexia
+22. Anterior groin pain
+23. Any alarm symptoms like weight loss, bleeding, or anemia
+24. Any associated bone pain or fractures"
+classify_batch_02,classify_topics,gemini-3.5-flash-lite,25,"0. Any associated symptoms like fever or swollen glands
+1. Any bleeding or bruising easily
+2. Any bulbar symptoms like swallowing or speech difficulty
+3. Any changes in hearing or balance
+4. Any changes in size or consistency
+5. Any changes in vision
+6. Any chest pain, coronary artery disease, arrhythmia, or significant heart disease?
+7. Any chest pain, fainting, severe shortness of breath, or an irregular heartbeat
+8. Any difficulty swallowing or breathing
+9. Any difficulty swallowing or sensation of lump in throat
+10. Any difficulty with breathing or swallowing
+11. Any drainage from the ear
+12. Any fatigue, weight gain, cold intolerance, constipation, dry skin, or hair changes start?
+13. Any history of abdominal surgery
+14. Any history of diabetes or blood sugar problems
+15. Any history of hypertension or vascular disease or Smoking history
+16. Any history of manic or hypomanic episodes
+17. Any history of seizures or developmental delay
+18. Any known triggers (foods, environment, new products)
+19. Any known triggers or recent stressors
+20. Any lesions in mouth or eyes
+21. Any other joint pain or stiffness
+22. Any other neurological symptoms like vision changes or numbness
+23. Any other neurological symptoms like weakness or numbness in limbs
+24. Any pain or recovery"
+classify_batch_03,classify_topics,gemini-3.5-flash-lite,25,"0. Any previous evaluations or treatments for attention issues
+1. Any previous similar episodes or treatments tried
+2. Any prior similar episodes or history of abdominal surgery
+3. Any recent contrast dye exposure or procedures
+4. Any recent scratches or bites
+5. Any recent trauma or heavy lifting
+6. Any sensory symptoms like numbness or pain
+7. Any shortness of breath or wheezing
+8. Any signs of infection (redness, warmth, swelling)
+9. Apneic episodes or cyanosis
+10. Appearance and location of the rash
+11. Appetite changes
+12. Are the same joints affected on both sides of the body?
+13. Are the symptoms getting progressively worse
+14. Are the symptoms getting progressively worse?
+15. Are there any abnormal iron-related manifestations
+16. Are there any gait or hip problems, or any abnormal growth and development?
+17. Are there any manifestations of increased intracranial pressure, repeated vomiting, worsening headache, or blurred vision?
+18. Are you pregnant, recently pregnant, breastfeeding, or trying to become pregnant?
+19. Are you pregnant, recently pregnant, or trying to become pregnant?
+20. Ask about difficulty swallowing or slurred speech.
+21. Ask about double vision or drooping eyelids and when they occur.
+22. Associated symptoms (nausea, vomiting, fever, anorexia, diarrhea, constipation)
+23. Associated symptoms (shortness of breath, nausea, diaphoresis)
+24. Asymmetric limb weakness onset"
+classify_batch_04,classify_topics,gemini-3.5-flash-lite,25,"0. Atopy history: eczema, allergic rhinitis, seasonal allergies, food/drug allergies.
+1. Audiology-related conditions
+2. Back pain or pain relieved by bending forward, which may suggest spinal stenosis.
+3. Birth history and perinatal history
+4. Bladder function and control
+5. Bleeding history (gums, bruising, nosebleeds, etc.)
+6. Bleeding history or recent surgery/trauma.
+7. Bleeding or bruising tendency
+8. Bleeding pattern and amount
+9. Blood in vomit or feces
+10. Bone pain location
+11. Bowel function and control
+12. Bowel habits and stool consistency
+13. Breast development and timing
+14. Breastfeeding
+15. Breathing difficulty and retractions
+16. Cardiac red flags: palpitations, fainting, near-fainting, unexplained dizziness, chest pain, or new exercise intolerance.
+17. Cardiovascular risk factors: hypertension, high cholesterol, diabetes, smoking, coronary artery disease.
+18. Catching or grinding sensation in the hip
+19. Change in consciousness / behavior
+20. Character and location of facial pain
+21. Character and location of the pain
+22. Character and pattern of headaches (migraine vs tension)
+23. Character and radiation of the pain
+24. Character of sputum (color, consistency)"
+classify_batch_05,classify_topics,gemini-3.5-flash-lite,25,"0. Characteristics of expectoration, whether there is a large amount of purulent sputum, and whether it has an unpleasant odor
+1. Chest pain and dyspnea
+2. Chest pain or chest pressure with exertion
+3. Chest pain or chest pressure, especially with walking, stairs, or exertion.
+4. Chest pain or shortness of breath during episodes
+5. Chest pain or wheezing
+6. Chest pain quality: sharp, pressure-like, tearing, burning, or pleuritic.
+7. Childhood soft tissue sarcoma (e.g., rhabdomyosarcoma) before age 5
+8. Chronic cough and sputum production
+9. Clinical manifestations of hyperandrogenism
+10. Collateral history from family/caregiver: what they noticed, timeline, safety concerns.
+11. Combined UMN and LMN signs in same region
+12. Confirm the symmetrical distribution of peripheral
+13. Cough, wheezing, sputum, smoking history, COPD/asthma, or interstitial lung disease
+14. Current medications
+15. Current medications including over-the-counter antacids
+16. Current medications, especially anticoagulants, immunosuppressants, hydralazine, isoniazid, procainamide, or chemotherapy.
+17. Current medications, especially antiplatelets, statins, anticoagulants, diabetes drugs, and blood pressure medications.
+18. Current medications, especially insulin or sulfonylureas
+19. Current medications: antiplatelets, anticoagulants, statins, blood pressure drugs, diabetes drugs, estrogen therapy.
+20. Current vital signs and mental status
+21. Daily function: finances, medications, cooking, shopping, driving, appointments, work, hygiene, dressing, bathing.
+22. Description of the episodes (loss of consciousness, convulsions, duration)
+23. Detailed description and timing of the shaking episodes and post-episode behavior
+24. Detailed description of rash (appearance, distribution, duration)"
+classify_batch_06,classify_topics,gemini-3.5-flash-lite,25,"0. Details of swallowing difficulties
+1. Developmental milestones and regression timeline
+2. Diabetes history
+3. Diarrhea
+4. Did the heart racing, tremor, heat intolerance, sweating, weight loss, diarrhea, insomnia, or anxiety-like symptoms start
+5. Differential diagnostic features of the whole body and infection
+6. Differential diagnostic features of the whole body, heart, rheumatism, and tumors.
+7. Differentiate absence epilepsy vs focal epilepsy vs other subtypes of generalized epilepsy
+8. Difficulty breathing when lying flat (orthopnea)
+9. Difficulty in Exhaust
+10. Dizziness and fainting
+11. Dizziness, fainting, or near-fainting
+12. Dizziness, near-fainting, or fainting, especially during activity.
+13. Do symptoms improve with movement and worsen after resting?
+14. Do the joints look or feel swollen, warm, or tender?
+15. Do you experience any weakness, numbness, or difficulty speaking during episodes?
+16. Do you have a history of heart valve disease or a prosthetic heart valve?
+17. Do you have a personal or family history of Graves disease, thyroid disease, or autoimmune disease?
+18. Do you have any skin findings like painful red bumps on fingers/toes or splinter hemorrhages?
+19. Do you have eye pain, gritty eyes, double vision, light sensitivity, or eyes that seem to bulge
+20. Do you have fever, recent infection, rash, mouth ulcers, eye pain/redness, psoriasis, nail pitting, diarrhea, urinary symptoms, or a recent tick bite?
+21. Do you have neck swelling, neck pain, trouble swallowing, or a new thyroid lump?
+22. Do you have numbness or tingling in the hands, trouble gripping objects, or loss of hand function?
+23. Do you have severe sudden pain in one joint, especially the big toe, ankle, or knee?
+24. Does the dizziness occur with specific head movements like rolling over in bed or looking up?"
+classify_batch_07,classify_topics,gemini-3.5-flash-lite,25,"0. Drug use, especially cocaine/amphetamines.
+1. Duration and amount of bleeding
+2. Duration and frequency of mood episodes
+3. Duration and onset type of symptom 
+4. Duration and pattern of cough, shortness of breath, wheeze, chest pain, exercise tolerance, and whether symptoms are progressive.
+5. Duration and pattern of morning stiffness
+6. Duration and progression of cough
+7. Duration and progression of ear pain and fever
+8. Duration and progression of skin lesions
+9. Duration and progression of symptoms
+10. Duration and progression of visual symptoms
+11. Duration of symptoms and whether they recurred.
+12. ENT (ear, nose, and throat) / respiratory problems.
+13. Ear morphology and any other craniofacial anomalies
+14. Ear morphology and mandibular morphology
+15. Easy bruising or purple stretch marks
+16. Erectile dysfunction in men, which may suggest aortoiliac disease.
+17. Exact symptom onset time and last-known-well time.
+18. Exercise tolerance and functional limitation.
+19. Exercise tolerance compared with baseline
+20. Exposure history (camping, animals, other people with similar symptoms)
+21. Exposure to cats or other animals
+22. Exposure to lung irritants (dust, fumes, secondhand smoke)
+23. Exposure to new foods, plants, or animals
+24. Exposure to sick contacts or RSV"
+classify_batch_08,classify_topics,gemini-3.5-flash-lite,25,"0. Exposure to the sick
+1. Eye symptoms (redness, pain, vision changes)
+2. Eye symptoms or hearing changes
+3. Eye symptoms: redness, pain, light sensitivity, blurry vision, floaters, or vision loss.
+4. Face droop, arm or leg weakness, numbness, speech trouble, confusion, vision loss, double vision, dizziness, trouble walking, or severe headache.
+5. Facial muscle movement ability
+6. Family history of asthma or allergies
+7. Family history of bleeding problems
+8. Family history of dementia, young-onset dementia, Parkinson disease, or psychiatric/neurologic disease.
+9. Family history of eye conditions
+10. Family history of pulmonary hypertension, sudden death, unexplained heart failure, or clotting disease
+11. Family history of similar conditions
+12. Family history of thyroid disease or autoimmune disease?
+13. Family history of thyroid or autoimmune problems
+14. Fatigue and muscle weakness
+15. Feeding and hydration status
+16. Feeding pattern and urine output
+17. Feeding patterns, fasting duration, and episodes during illness
+18. Fever and cough progression
+19. Fever and vital signs
+20. Fever highest temprature
+21. Fever or chills
+22. Fever or general symptoms
+23. Fever or productive cough
+24. Fever pattern and duration"
+classify_batch_09,classify_topics,gemini-3.5-flash-lite,25,"0. Fever pattern and height
+1. Fever, chills, changes in consciousness, low blood pressure condition
+2. Fever, chills, recent viral illness, cough, sore throat, or flu-like symptoms.
+3. Fever, confusion, severe agitation, vomiting, or severe diarrhea?
+4. Fever, night sweats, unintentional weight loss, fatigue, and appetite changes.
+5. First-degree relative with a Li-Fraumeni core cancer diagnosed before age 45
+6. Fixed or Mobile
+7. Foot hygiene and sock/shoe habits
+8. Footwear habits
+9. Frequency and pattern of fevers
+10. Frequency and progression of episodes over time
+11. Frequency of chest infections
+12. Frequency of patellar dislocations
+13. Functional baseline and current ability to walk, speak, swallow, and care for self.
+14. GI bleeding warning signs
+15. Gastrointestinal and heart  Alarm Symptoms like weight loss or bleeding or trouble swallowing
+16. HPV vaccination history
+17. Hair loss pattern and other skin changes
+18. Hand numbness, tingling, weakness, and shoulder movement
+19. Have you ever had thyroid disease, thyroid surgery, neck radiation, or radioactive iodine treatment?
+20. Have you ever had thyroid disease, thyroid surgery, radioactive iodine treatment, or thyroid medication use?
+21. Have you had a recent dental procedure, surgery, or IV drug use?
+22. Have you had any fever or other symptoms?
+23. Have you had any head injury or loss of consciousness?
+24. Have you noticed any hearing loss, tinnitus, or ear fullness?"
+classify_batch_10,classify_topics,gemini-3.5-flash-lite,25,"0. Have you noticed any new heart murmur or change in a known murmur?
+1. Head trauma or recent illness
+2. Headache characteristics and progression
+3. Heart failure symptoms: orthopnea, waking up gasping for air, leg swelling, weight gain, cough, or worsening fatigue.
+4. Heart-related symptoms（Palpitations, slow heartbeat, and a feeling of fainting）
+5. Hematuria and fever
+6. Hemolytic symptoms
+7. High cholesterol
+8. History of active cancer or recent major surgery
+9. History of antipsychotic medication use
+10. History of cancer, especially breast or lung, or chest radiation
+11. History of diabetes 
+12. History of diabetes or anemia
+13. History of diabetes or chronic kidney disease or hypertension
+14. History of falls or fractures
+15. History of foot injury
+16. History of heavy smoking or long-term exposure to lung irritants
+17. History of hepatitis or liver disease
+18. History of hypertension
+19. History of joint injury or overuse
+20. History of low blood sugar measurements and ER findings
+21. History of lupus/autoimmunity
+22. History of recurrent infections or fevers
+23. History of seizures or head trauma
+24. History of transient vision loss or amaurosis fugax"
+classify_batch_11,classify_topics,gemini-3.5-flash-lite,25,"0. History of trauma or surgery to the pelvis or spine
+1. How did the skin irritation start?
+2. How long does each spinning episode last?
+3. How long have the joint pain, swelling, or stiffness been going on
+4. How much alcohol did you drink and over what time period?
+5. Hypercalcemia/kidney symptoms: excessive thirst, frequent urination, kidney stones, constipation.
+6. Hypertension
+7. Hypocalcemia (hypoparathyroidism)
+8. Identify neurological emergencies requiring urgent treatment (spinal cord compression, respiratory failure)
+9. Identify the type of epilepsy and rule out other causes
+10. Immunodeficiency (low thymic T-cell counts)
+11. Impact on daily activities
+12. Impact on daily activities 
+13. Impact on daily activities and function
+14. Infection History
+15. Infection symptoms: fever, sputum, recent URI, sick contacts.
+16. Intermittent or Continuous
+17. Involvement of other sites 
+18. Is it a single eyelid or oromandibular, or both?
+19. Is it paroxysmal exacerbation?
+20. Is it photophobia
+21. Is it the case that ""the entire side of the face cannot move""
+22. Is morning stiffness lasting more than 30–60 minutes?
+23. Is the walking unstable，sudden muscle twitching
+24. Is there accompanying visual impairment and general symptoms"
+classify_batch_12,classify_topics,gemini-3.5-flash-lite,25,"0. Is there any fainting or near-fainting
+1. Is there enlarged spleen / abdominal mass
+2. Itching or other symptoms associated with the lesions
+3. Joint involvement (which joints, swelling, stiffness, timing)
+4. Joint symptoms, especially ankle swelling or pain.
+5. Kidney disease or dialysis history.
+6. Language, learning, behavioral, or muscle tone abnormalities
+7. Last menstrual period and whether in pregnancy station
+8. Learning and behavioral abilities
+9. Leg swelling and abdominal bloating
+10. Leg swelling or venous symptoms.
+11. Leg swelling, abdominal bloating, weight gain, or reduced urination
+12. Lesion morphology
+13. Lightheadedness or near-syncope on standing
+14. Local pain and swelling，any fever or chills
+15. Location and appearance of the rash
+16. Location and character of the pain
+17. Location and characteristics of the lump
+18. Location and characteristics of the mass
+19. Location and migration of pain
+20. Location and nature of joint pain
+21. Lying flat or experiencing difficulty swallowing or breathing at night
+22. Mechanism of injury
+23. Medication allergies and bleeding history before antiplatelet or anticoagulant decisions.
+24. Medication allergies, especially NSAID or colchicine intolerance."
+classify_batch_13,classify_topics,gemini-3.5-flash-lite,25,"0. Medication history, especially NSAIDs, ACE inhibitors, or diuretics
+1. Medication history, especially immune checkpoint inhibitors, interferon, anti-TNF agents, or other drugs associated with sarcoid-like reactions.
+2. Medication review: anticholinergics, benzodiazepines, opioids, sedatives, sleep aids, antihistamines, bladder medications.
+3. Medication usage history
+4. Medication usage such as lithium, amiodarone, iodine supplements, immune therapy, iron, calcium, or biotin?
+5. Medication use (especially blood thinners or NSAIDs)
+6. Medication use, especially blood pressure medicines, diuretics, nitrates, anticoagulants, and rate-controlling drugs.
+7. Medications that might affect bladder function
+8. Menstrual history (regularity, last period)
+9. Menstrual history including heavier or irregular periods
+10. Menstrual irregularities or pregnancy
+11. Migration of pain from periumbilical region to right lower quadrant
+12. Mitigating factors
+13. Monocular diplopia (double vision)
+14. Mood symptoms: depression, anxiety, apathy, grief, suicidal thoughts.
+15. Morning headache or inattention
+16. Morning stiffness lasting less than 30 minutes (less strict about the format)
+17. Morphology and distribution of skin lesions
+18. Multiple primary cancers in the same individual, including two or more core LFS cancers
+19. NSAID use
+20. Nasal discharge characteristics
+21. Nature of tremor (resting vs action)
+22. Nausea and vomiting
+23. Nausea or vomiting
+24. Neck swelling details including pain, tenderness, swallowing difficulty, or voice change"
+classify_batch_14,classify_topics,gemini-3.5-flash-lite,25,"0. Neurologic symptoms: facial weakness, numbness, weakness, headaches, seizures, or new confusion.
+1. Neurological and cardiopulmonary warning signs
+2. Neurological compression symptoms
+3. Neurological symptoms
+4. Neurological symptoms (speech difficulty, weakness, seizures, confusion)
+5. Neurological symptoms like leg weakness or numbness
+6. Night/early morning symptoms: “Do you wake up coughing, wheezing, or short of breath?”
+7. No fluctuations of symptoms with time of day
+8. No numbness, tingling, or sensory loss
+9. Nonhealing wounds, ulcers, black toes, skin breakdown, or infection.
+10. Numbness or tingling in the foot
+11. Occupation and daily activities (prolonged standing or walking)
+12. Onset and duration of abdominal and back pain
+13. Onset and duration of blurred vision and double vision
+14. Onset and duration of erectile dysfunction
+15. Onset and duration of eye turning
+16. Onset and duration of fatigue and memory loss
+17. Onset and duration of hip and groin pain
+18. Onset and duration of symptoms
+19. Onset and duration of vision loss
+20. Onset and location of pain
+21. Onset and migration of pain (started periumbilical, now right lower quadrant)
+22. Onset and progression of abdominal pain
+23. Onset and progression of facial changes
+24. Onset and progression of fatigue and weakness"
+classify_batch_15,classify_topics,gemini-3.5-flash-lite,25,"0. Onset and progression of jaundice
+1. Onset and progression of leg weakness
+2. Onset and progression of memory loss
+3. Onset and progression of pain, whether the severity of the pain far exceeds the appearance
+4. Onset and progression of shortness of breath and leg swelling
+5. Onset and progression of speech and swallowing difficulties
+6. Onset and progression of speech difficulties
+7. Onset and progression of symptoms
+8. Onset and progression of symptoms,Whether various problems gradually arise after reaching adulthood
+9. Onset and progression of urinary symptoms
+10. Onset and progression of weakness
+11. Onset and progression of weakness and sensory loss
+12. Onset of symptoms
+13. Onset of symptoms and Sudden or gradual
+14. Onset or  Duration or Worsening
+15. Onset time and the progress of the disease course
+16. Onset, duration, and progression of memory or thinking problems.
+17. Onset, duration, and progression of shortness of breath
+18. Orthopnea and paroxysmal nocturnal dyspnea
+19. Other cranial nerve symptoms
+20. Other physical or morphological abnormalities
+21. Pain characteristics (constant vs positional, severity 1-10)
+22. Pain characteristics (sharp, dull, with pressure only)
+23. Pain progression
+24. Pain worse with weight-bearing or walking"
+classify_batch_16,classify_topics,gemini-3.5-flash-lite,25,"0. Palpitations
+1. Palpitations, fainting, dizziness, severe weakness, or sweating.
+2. Palpitations, irregular heartbeat, or known atrial fibrillation.
+3. Parkinsonism or gait symptoms: tremor, stiffness, falls, shuffling gait.
+4. Past history of similar rashes or skin conditions
+5. Positional nature: worse lying flat, better sitting up or leaning forward.
+6. Pregnancy status if relevant.
+7. Pregnancy status or plans for pregnancy, if relevant
+8. Prematurity or young age under 12 weeks
+9. Presence and duration of enlarged liver or swollen abdomen
+10. Presence of any other bleeding (gums, cuts, heavy periods)
+11. Presence of aura or warning signs before episodes
+12. Presence of chest pain
+13. Presence of diarrhea or abdominal pain
+14. Presence of itching, pain, or discharge
+15. Presence of joint swelling or redness
+16. Presence of morning erections
+17. Presence of muscle twitching or cramps
+18. Presence of nipple fissures or cracks
+19. Presence of other neurological symptoms (arm/leg weakness, speech changes)
+20. Presence of pain or burning during urination
+21. Presence of pain or itching
+22. Presence of regurgitation or sour taste
+23. Presence of sudden worsening or acute change in pain intensity
+24. Previous back problems or surgeries"
+classify_batch_17,classify_topics,gemini-3.5-flash-lite,25,"0. Previous clinical evaluations or tests
+1. Prior TIA, stroke, carotid disease, atrial fibrillation, heart valve disease, heart failure, or recent heart attack.
+2. Prior asthma diagnosis, prior spirometry/PFTs, prior ER visits, hospitalizations, ICU/intubation.
+3. Prior blood clots, pulmonary embolism, DVT, miscarriages, clotting disorders, or anticoagulant use
+4. Prior cardiac workup — has the patient ever had a stress test, cath, or known coronary disease? ""First episode ever"" vs ""third hospitalization this year"" are completely different cases.
+5. Prior chest imaging abnormalities, prior biopsy, autoimmune disease, cancer history, or known granulomatous disease. Family history of sarcoidosis or autoimmune disease.
+6. Prior echocardiogram results, valve measurements, or cardiology follow-up.
+7. Prior murmur, known valve disease, bicuspid aortic valve, rheumatic fever, or congenital heart disease.
+8. Prior vascular procedures
+9. Prodromal symptoms or atypical manifestations of seizures
+10. Progressive symptom course without remission
+11. Psychosis or perception changes: visual hallucinations, paranoia, delusions.
+12. Pulsatile abdominal mass around the umbilicus
+13. Radiation to shoulder, neck, back, jaw, or arm.
+14. Rash sequence
+15. Recent cardiac procedures or surgeries
+16. Recent event that may cause the symptom
+17. Recent eye trauma
+18. Recent illnesses, infections, or dehydration
+19. Recent infections or illnesses in the past month
+20. Recent prolonged immobility or long-distance travel
+21. Recent trauma or skin break，Whether it turns red rapidly，blister or abnormality when touched
+22. Recent travel history
+23. Recently experiencing stress, using new toothpaste, wearing braces, having trauma, or taking new medication
+24. Recognize red flag symptoms (back pain, bowel/bladder, respiratory, falls)"
+classify_batch_18,classify_topics,gemini-3.5-flash-lite,25,"0. Red Flag Issue
+1. Red flags for ACS: exertional pressure, nausea, diaphoresis, coronary disease risk factors.
+2. Red flags for PE: pleuritic pain with leg swelling, recent travel, surgery, cancer, estrogen use, prior clots.
+3. Red flags for aortic dissection: sudden tearing chest/back pain, neurologic symptoms, pulse difference.
+4. Red flags requiring urgent escalation: syncope, severe resting dyspnea, oxygen saturation low at rest, cyanosis, hypotension, severe edema, or chest pain
+5. Red flags: ongoing weakness, trouble speaking, severe headache, confusion, chest pain, fainting, or repeated episodes.
+6. Red flags: trouble speaking, blue lips, severe fatigue, confusion, peak flow very low if known.
+7. Reduced exercise tolerance progressing over years, not hours or days
+8. Relationship of symptoms to meals and position
+9. Respiratory severity
+10. Rest pain, especially foot pain at night or pain relieved by dangling the leg.
+11. Risk factor profile for abdominal aortic aneurysm
+12. Rovsing sign positive
+13. Safety: driving accidents, getting lost, leaving stove on, falls, wandering, financial exploitation, firearms, living alone.
+14. Screen for treatable or specific etiologies (metabolic, drug, toxic, paraneoplastic)
+15. Sensation in the saddle area (between legs, around anus)
+16. Sense whether a trick exists
+17. Severe sleepiness, confusion, very low body temperature, or markedly slowed heart rate?
+18. Sexual function
+19. Shortness of breath lying flat or waking up gasping
+20. Shortness of breath with exertion and lying flat
+21. Shortness of breath, especially when lying down.
+22. Significant weight loss and muscle wasting in advanced stages
+23. Skin changes, especially tender red shin bumps, rashes, scars/tattoos becoming raised, or skin lumps.
+24. Skin, hair changes"
+classify_batch_19,classify_topics,gemini-3.5-flash-lite,25,"0. Sleep apnea symptoms: loud snoring, witnessed apneas, daytime sleepiness
+1. Sleep disruption (woken by pain/numbness)
+2. Sleep: insomnia, sleep apnea symptoms, acting out dreams, daytime sleepiness.
+3. Smoking history
+4. Smoking history (pack-years, quit date)
+5. Smoking/vaping history and occupational dust/chemical exposures.
+6. Smoking/vaping/cannabis exposure and secondhand smoke exposure.
+7. Snoring pattern and loudness
+8. Social interaction and eye contact
+9. Specific Location
+10. Specific cognitive domains: memory, word-finding, attention, planning, judgment, visuospatial problems, getting lost.
+11. Specific location of pain
+12. Specific manifestations of difficulty in urination
+13. Start time and frequency of episodes
+14. Start time, initial state, whether it spreads of the rash
+15. Stool color
+16. Stroke symptoms
+17. Stroke/TIA history, stepwise decline, focal weakness, speech changes.
+18. Sudden onset of limb pain, coldness, numbness, weakness, or color change.
+19. Sudden onset of severe tearing pain
+20. Sun exposure history 
+21. Swelling
+22. Swelling and bruising progression
+23. Symptom cluster: wheezing, chest tightness, cough, shortness of breath.
+24. Symptom distribution and range"
+classify_batch_20,classify_topics,gemini-3.5-flash-lite,25,"0. Symptom improvement with bronchodilator therapy
+1. Symptoms related to the heart, brain, and peripheral nerves
+2. Symptoms that occur without water intake;
+3. Symptoms worse at night and early morning
+4. Syncope or near-syncope
+5. Systemic inflammatory activity and cardiopulmonary involvement
+6. TB/fungal exposure risks: travel, incarceration/shelter exposure, known TB contact, immunosuppression, occupational/environmental exposures, mold/cave/bird/bat exposure.
+7. Takeoff Time and Duration of heartbeat 
+8. Tenderness at McBurney's point
+9. The bladder is not emptied
+10. The duration of each episode
+11. The location and occurrence time of edema
+12. Thrombus-related symptoms
+13. Time course
+14. Timeline and progression of fatigue, cold intolerance, weight gain, and constipation
+15. Timing and amount of blood in vomit and stool
+16. Timing and pattern: “When do the breathing symptoms happen, and do they come and go?”
+17. Timing and progression of shortness of breath and chest pressure
+18. Timing of symptom onset (hours vs days - critical for surgical urgency)
+19. Timing of symptoms relative to meals
+20. Timing of vomiting relative to meals
+21. Travel history and exposure to undercooked pork
+22. Travel history, contact history, liver disease history, and medication history
+23. Trembling in the head, voice, or legs
+24. Triggers and relieving factors"
+classify_batch_21,classify_topics,gemini-3.5-flash-lite,25,"0. Triggers like stress or sun exposure
+1. Triggers such as sleep deprivation, stress, or alcohol
+2. Triggers: cold air, allergens, tobacco smoke, strong odors
+3. Type of foods that trigger symptoms
+4. Unilateral leg involvement
+5. Urinary symptoms or urination
+6. Urine changes: color, foam, volume, nocturia
+7. Urine output and color changes
+8. Vaginal itching
+9. Vascular risk factors: high blood pressure, diabetes, high cholesterol, smoking, sleep apnea, kidney disease.
+10. Vision or hearing impairment that may mimic or worsen cognitive impairment.
+11. Vision problems or nystagmus
+12. Walking ability (can they walk, use stairs, stand from sitting)
+13. Walking distance before symptoms start and whether this has worsened.
+14. Weight changes or difficulty losing weight
+15. Weight gain pattern and distribution
+16. Wet diaper count
+17. What medications or supplements are you taking such as NSAIDs, steroids, blood thinners, or immune-suppressing medicines?
+18. Wheezing
+19. When did the vomiting start and how many times have you vomited?
+20. Where the leg pain occurs: calf, thigh, buttock, foot, or toes.
+21. Whether hormones, chemotherapy drugs or immunosuppressants are used
+22. Whether multiple systems are affected simultaneously
+23. Whether pain is brought on by walking or stairs and relieved by rest.
+24. Whether symptoms are completely resolved or still present."
+classify_batch_22,classify_topics,gemini-3.5-flash-lite,25,"0. Whether symptoms began suddenly, fluctuate during the day, or are associated with fever, infection, new medicines, intoxication, or hospitalization.
+1. Whether symptoms were sudden versus gradual/spreading.
+2. Whether the patella self-reduces after dislocation 
+3. Whether the skin lesion has undergone malignant transformation, vascular injury, or necrosis
+4. Whether there is a complete recovery between episodes
+5. Which joints are painful or swollen, especially knuckles, finger middle joints, wrists, toes, or balls of the feet?
+6. abdominal bloating
+7. abdominal bloating or distension
+8. abdominal pain
+9. abdominal swelling suggestive of enlarged liver/spleen
+10. ability to bear weight and functional limitation
+11. ability to bear weight and range of motion
+12. ability to move the foot or walk 
+13. ability to swallow liquids and saliva
+14. abnormal vaginal bleeding
+15. absence of alarm features like unintentional weight loss
+16. absence of fever, blood in stool, and abdominal pain
+17. accompany symptom such as dizziness, chest tightness, fainting, or shortness of breath
+18. age and timing of tooth eruption symptoms
+19. age at onset and progression of weakness
+20. aggravation of migraine by physical activity
+21. agitation
+22. airway or breathing symptoms
+23. alcohol  history
+24. alcohol consumption"
+classify_batch_23,classify_topics,gemini-3.5-flash-lite,25,"0. alcohol history
+1. alcohol or substance use
+2. alcohol use history
+3. alcohol use or stimulant or cocaine use
+4. alcohol, supplements, and medication exposures
+5. amount and pattern of food restriction
+6. amount and timing of recent alcohol intake
+7. amount of blood being coughed up
+8. anemia symptoms, or infection with bleeding tendency,
+9. ankle swelling
+10. any activities that worsen or relieve symptoms
+11. any associated symptoms like nausea, vomiting, or fever
+12. any changes in size or shape over time
+13. any discharge or sores
+14. any episodes at rest or waking from sleep
+15. any history of blood loss
+16. any history of liver disease or hepatitis
+17. any neurological symptoms like numbness or weakness in legs
+18. any other associated symptoms
+19. any other systemic symptoms like fever or weight loss
+20. any previous kidney function tests
+21. any recent trauma to the nose
+22. any signs of dehydration or altered mental status
+23. appetite and hydration
+24. associated adrenergic and neurologic symptoms"
+classify_batch_24,classify_topics,gemini-3.5-flash-lite,25,"0. associated concerning symptoms such as chest pain or shortness of breath or fever
+1. associated ear symptoms such as pain, drainage, fullness, or dizziness
+2. associated headaches or other neurologic symptoms
+3. associated nausea, vomiting, fever, or loss of appetite
+4. associated neurologic or inflammatory red flags such as numbness, swelling, redness, or fever
+5. associated numbness, weakness, or pain
+6. associated physical symptoms such as palpitations, shortness of breath, chest tightness, dizziness, sweating, trembling
+7. associated symptoms (shortness of breath, diaphoresis, nausea, fatigue)
+8. associated symptoms and key negatives such as fever, rash, injury, or a single hot joint
+9. associated symptoms during attacks such as headache, sweating, and pounding heartbeat
+10. associated symptoms like nausea or headache
+11. associated symptoms like palpitations or shortness of breath
+12. associated symptoms such as abdominal pain, fever, diarrhea, or rectal bleeding
+13. associated symptoms such as cough, fever, or fainting
+14. associated symptoms such as fever, cough, fatigue, chest discomfort, or weight loss
+15. associated symptoms such as itching, fatigue, fever, or vomiting
+16. associated symptoms such as lightheadedness, chest discomfort, or shortness of breath
+17. associated systemic or neurologic symptoms
+18. associated upper respiratory or systemic symptoms
+19. associated urinary or vaginal symptoms such as pain, burning, bleeding, or fever
+20. associated urinary symptoms or fever
+21. asterixis (flapping tremor)
+22. asthma or eczema
+23. axillary lymph nodes
+24. bad breath persistence despite cleaning"
+classify_batch_25,classify_topics,gemini-3.5-flash-lite,25,"0. bad taste or cloudy/pus-like drainage into the mouth
+1. balance or gait problems
+2. bilateral lower abdominal tenderness
+3. birth and early development history
+4. bladder control or urinary accidents
+5. bleeding and bruising symptoms
+6. bleeding or bruising history
+7. blisters rupture easily and leave raw skin
+8. blood or mucus in stool
+9. body habitus and skeletal features
+10. body image and fear of gaining weight
+11. bone and back pain
+12. bowel habits and Symptoms of malabsorption
+13. bowel symptoms and chronic abdominal pain pattern
+14. bowel symptoms and constipation/straining
+15. breathing difficulty
+16. breathing difficulty 
+17. breathing difficulty and feeding tolerance
+18. breathing difficulty or airway warning signs
+19. breathing difficulty or other complications
+20. breathing difficulty or trouble breathing or shortness of breath
+21. breathing symptoms and exertional limitation
+22. brief weakness episodes triggered by emotions with preserved awareness
+23. cardiopulmonary emergencies
+24. cardiovascular risk factors (smoking, hypertension, hyperlipidemia, diabetes, family history)"
+classify_batch_26,classify_topics,gemini-3.5-flash-lite,25,"0. cervical motion tenderness during pelvic exam
+1. changes in mental status such as confusion, agitation, or seeing things
+2. character and duration of cough
+3. character and location of abdominal pain
+4. character and location of lower abdominal/pelvic pain
+5. character and location of the chest pain
+6. character and location of the low back/flank pain
+7. character and location of the new headache
+8. character and radiation of flank pain
+9. character of chest pain and whether it worsens with deep breathing or cough
+10. character of pain
+11. character of sputum including thick brown plugs and any blood
+12. characteristics of menstrual bleeding (flow, duration, intermenstrual bleeding)
+13. chest pain characteristics (quality, location, radiation, duration, triggers, relievers)
+14. chest pain characteristics and risk factors for blood clots or heart disease
+15. chest pain or pressure
+16. chest pain or shortness of breath
+17. childbirth-related factors or  age-related factors or chronic straining factors
+18. cocaine or stimulant use
+19. cold and damp exposure pattern
+20. cold exposure or emotional stress as triggers
+21. cold feet or any skin color changes, sores, or poor wound healing
+22. color change in fingers during attacks
+23. comparison of distance and near vision
+24. compulsive rituals around food/exercise/weighing"
+classify_batch_27,classify_topics,gemini-3.5-flash-lite,25,"0. confusion or personality changes (hepatic encephalopathy)
+1. confusion or unusual sleepiness
+2. confusion or withdrawal symptoms
+3. congenital heart abnormality history
+4. constant or intermittent
+5. constipation
+6. constitutional or bleeding/clotting symptoms
+7. constitutional symptoms and exertional shortness of breath
+8. constitutional symptoms like fevers
+9. contact lens use
+10. contact lens use or eye trauma
+11. cough Specifics
+12. cough and any breathing or chest symptoms
+13. cough and fever
+14. cough especially pink or frothy sputum
+15. cough or shortness of breath
+16. coughing up blood
+17. cough，hemoptysis，chest pain characteristics
+18. dark urine and pale stools
+19. dark urine timing and color
+20. daytime sleepiness pattern and unintended sleep episodes
+21. deep ear pain
+22. deformity
+23. dental health or recent dental procedures
+24. detailed description of head shape and bulge"
+classify_batch_28,classify_topics,gemini-3.5-flash-lite,25,"0. detailed description of the staring spells and eyelid fluttering
+1. detailed genital anatomy and any prior surgeries or imaging
+2. details of rash or purplish skin spots
+3. details of the fainting event and near-fainting symptoms
+4. details of vision changes including transient loss or blurring
+5. developmental delay and milestone history
+6. developmental history
+7. developmental milestones
+8. developmental milestones and delays
+9. developmental milestones and school functioning
+10. developmental, learning, and social/behavioral history
+11. diarrhea and other non-breathing symptoms
+12. diet (potassium-rich foods, salt substitutes)
+13. diet and newborn screening history
+14. diet or intake or nutrition or absorbing foods
+15. discharge/tear production changes
+16. disorganized speech
+17. distribution and symmetry of shoulder and leg pain
+18. distribution and timing of swelling
+19. distribution of itching and rash
+20. distribution of the symptom
+21. distribution of tingling and  its effects on both hands and feet
+22. distribution of weakness
+23. distribution of weakness and impact on daily activities
+24. dizziness, near-fainting, or syncope"
+classify_batch_29,classify_topics,gemini-3.5-flash-lite,25,"0. dizziness, ringing, or other red-flag ear symptoms
+1. drainage, odor, and pain severity
+2. drainage/pus, fever, spreading redness, or trouble walking
+3. drug or stimulant use including cocaine
+4. drug usage history
+5. drug use and alcohol history
+6. duration
+7. duration and chronic relapsing course
+8. duration and frenquency
+9. duration and frequency of episodes over time
+10. duration and pattern of morning stiffness
+11. duration and progression of abdominal pain and diarrhea
+12. duration and progression of fatigue and edema
+13. duration and progression of fatigue and weight loss
+14. duration and progression of gum changes
+15. duration and progression over time
+16. duration of headache
+17. duration of morning stiffness
+18. duration of symptoms
+19. duration of the symptom
+20. duration, progression, and aggravating factors like caffeine or prolonged sitting
+21. dyspareunia (deep pain during intercourse)
+22. ear discharge 
+23. ear drainage or discharge
+24. ear pain details and side affected"
+classify_batch_30,classify_topics,gemini-3.5-flash-lite,25,"0. ear pain, ringing, or dizziness
+1. ear symptoms such as hearing loss or ringing
+2. ear/cheek rubbing
+3. early cataracts or vision history
+4. early satiety, appetite change, bowel or urinary changes
+5. early-life seizure history and current seizure pattern
+6. easy bruising or pinpoint skin spots
+7. easy bruising or prolonged bleeding
+8. environmental exposures such as damp, moldy, dusty, or musty settings
+9. episode duration and frequency
+10. episode pattern and duration
+11. episodes of jaundice
+12. episodes of right upper abdominal pain after fatty meals or history of gallstones
+13. exact description and timing of the sudden fear episode
+14. exact location and character of the abdominal pain
+15. exact location and side of the chest pain
+16. exact location and sudden onset of the pain
+17. exact location of the foot pain
+18. exact presentation of recent mood changes
+19. exertional chest discomfort and palpitations
+20. exertional chest pain and shortness of breath pattern
+21. exertional chest tightness and shortness of breath
+22. exertional shortness of breath pattern and progression
+23. exertional shortness of breath, palpitations, and dizziness
+24. exposure to lead"
+classify_batch_31,classify_topics,gemini-3.5-flash-lite,25,"0. exposures history
+1. extent and starting time of swelling
+2. eye
+3. eye dryness or gritty eye symptoms
+4. eye exam history or vision changes
+5. eye findings or prior eye exam comments
+6. eye itching timing and which eye
+7. eye symptoms including pain, light sensitivity, and blurry vision（Satisfying any one of them is sufficient.）
+8. eye symptoms, skin changes, or urinary symptoms
+9. facial movement and mouth opening
+10. factors that worsen or relieve the pain
+11. fainting or near-fainting
+12. fainting or near-fainting with exercise
+13. falls, head injury, or other trauma
+14. family history
+15. family history 
+16. family history of asthma or breathing problems
+17. family history of autoimmune disease
+18. family history of bowel or autoimmune illness
+19. family history of breast or ovarian cancer
+20. family history of breast or ovarian-related cancers
+21. family history of cardiomyopathy or sudden cardiac death
+22. family history of colorectal cancer or polyps
+23. family history of diabetes
+24. family history of diabetes or hormone-related illness"
+classify_batch_32,classify_topics,gemini-3.5-flash-lite,25,"0. family history of heart valve problems or sudden cardiac death
+1. family history of inherited blood disorders or carrier status
+2. family history of kidney disease
+3. family history of similar birth differences
+4. family history of similar bleeding
+5. family history of similar blood or yellowing problems
+6. family history of similar childhood problems
+7. family history of similar episodes
+8. family history of similar features
+9. family history of similar genital or puberty issues
+10. family history of similar hearing problems
+11. family history of similar movement or personality problems
+12. family history of similar problems
+13. family history of similar symptoms or consanguinity
+14. family history of skeletal problems or prior affected pregnancies
+15. family history of sudden death or aortic/heart disease
+16. family history of sudden unexplained death or heart disease
+17. family members with similar bone or joint differences
+18. fatigue/lightheadedness and blood loss symptoms
+19. features arguing against seizures, psychosis, obstructive sleep apnea, or medication/substance causes
+20. features arguing against vasculitis or inflammatory disease
+21. feeding difficulty and poor growth
+22. feeding intake and hydration
+23. feeding or hydration status
+24. feeding、birth and perinatal history"
+classify_batch_33,classify_topics,gemini-3.5-flash-lite,25,"0. fertility history and attempts to conceive
+1. fertility history and libido changes
+2. fetal movement and obstetric warning signs
+3. fever
+4. fever and breathing symptoms
+5. fever and cough 
+6. fever and recent upper respiratory symptoms
+7. fever and redness/swelling
+8. fever and unintentional weight loss
+9. fever height and duration
+10. fever onset and highest temprature
+11. fever or chills
+12. fever or infectious symptoms
+13. fever or signs of infection
+14. fever or signs of recent infection or sepsis
+15. fever or worsening course over several days
+16. fever pattern and maximum temperature
+17. fever, chills, and other systemic symptoms
+18. fever, chills, or systemic illness symptoms
+19. fever, hematuria, or pain to assess for infection/other causes
+20. fever/chills and overall timeline
+21. flank/back pain progression and severity
+22. foamy urine
+23. foamy urine/protein loss and swelling
+24. focal nerve symptoms such as foot weakness or tripping"
+classify_batch_34,classify_topics,gemini-3.5-flash-lite,25,"0. focal neurologic symptoms and red flags
+1. fractures or rib abnormalities seen on imaging
+2. functional impact and severity of pain/swelling
+3. functional impact on daily hand use
+4. functional limitation with exertion
+5. functional limitations
+6. generalized fetal swelling or neck cystic swelling
+7. genital differences and any childhood procedures
+8. genital differences at birth
+9. genital involvement and other affected body areas
+10. gestational age and pregnancy status
+11. getting up from the floor
+12. gross hematuria
+13. growth and feeding history
+14. growth delay since infancy
+15. hallucinations
+16. halos around lights or other visual disturbances
+17. hand and foot differences including short digits or extra/fused digits
+18. hand deformity
+19. hand/foot differences including split foot pattern
+20. have a fever or chills
+21. head shape and skull development
+22. headache
+23. headache and side-vision changes
+24. headache timing and positional/straining triggers"
+classify_batch_35,classify_topics,gemini-3.5-flash-lite,25,"0. headache, nausea, and vomiting
+1. hearing loss
+2. hearing loss 
+3. hearing loss onset and progression
+4. hearing or eye symptoms
+5. heart abnormality history
+6. heart murmur history
+7. hematuria, urethral discharge, or STI risk factors
+8. hip pain, gait changes, or difficulty walking
+9. history of TB exposure
+10. history of allergies or eczema
+11. history of aspiration or choking
+12. history of asthma/COPD, heart disease, blood clots, recent surgery/long travel, or leg swellin 
+13. history of asthma/allergic nasal symptoms
+14. history of autoimmune symptoms or medication exposures
+15. history of blood clots or clotting disorders
+16. history of chronic inflammatory or joint/gut disease
+17. history of chronic lung or heart disease and smoking
+18. history of diabetes and insulin use
+19. history of diabetes, thyroid disease, kidney problems, high calcium, or take medicines
+20. history of fainting or near-fainting
+21. history of heart or kidney growths
+22. history of high blood sugar or diabetes
+23. history of hypertension and diabetes
+24. history of infections and fevers"
+classify_batch_36,classify_topics,gemini-3.5-flash-lite,25,"0. history of injury or overuse
+1. history of leg pain/swelling or prior clots
+2. history of lung disease or immunosuppression
+3. history of pancreatitis or pancreatic surgery
+4. history of polycystic ovary syndrome or insulin resistance
+5. history of prior urinary infections or kidney stones
+6. history of risk factor
+7. history of similar episodes
+8. history of similar episodes and usual healing time
+9. history of thyroid disease, anemia, and prior abnormal labs
+10. history of trauma, infection, or liver-related symptoms
+11. household contacts with similar symptoms
+12. how long they have been present and whether they are changing over time
+13. how many abortion
+14. hydration clues such as wet diapers
+15. hydration status
+16. hypotonia
+17. immunization status, especially booster history
+18. impact on daily activities and walking
+19. impact on daily function
+20. impact on daily life
+21. infection frequency
+22. infectious exposures such as travel, sick contacts, or recent antibiotics
+23. inhalers usage history
+24. injected drug use history or recent dental work or procedures"
+classify_batch_37,classify_topics,gemini-3.5-flash-lite,25,"0. itching
+1. itching after warm showers, dizziness, or visual changes
+2. itching and skin flaking severity
+3. jaundice (yellowing of skin and eyes)
+4. jaw pain or fatigue with chewing
+5. joint involvement (which joints)
+6. joint pain and other autoimmune-type symptoms such as dry eyes or dry mouth
+7. joint pain distribution and morning stiffness
+8. joint pain pattern including symmetry and swelling
+9. joint stiffness and limb positioning
+10. joint swelling
+11. joint symptoms or other systemic symptoms
+12. kidney problems (chronic kidney disease, dialysis)
+13. language or learning
+14. laterality and character of the leg sensations/pain
+15. laterality and duration
+16. laterality and impact on daily conversations
+17. left upper abdominal fullness or early satiety
+18. left upper abdominal fullness or enlarged spleen symptoms
+19. leg or ankle swelling
+20. leg swelling
+21. level of alertness or any loss of consciousness
+22. lifelong speech and language difficulty
+23. light sensitivity and intermittent blurry vision
+24. lightheadedness, fainting,"
+classify_batch_38,classify_topics,gemini-3.5-flash-lite,25,"0. load dependence of pain
+1. location and character of pain
+2. location and number of the sores inside the mouth
+3. location and timing of bumps
+4. location of pain
+5. location of the skin spots 
+6. location of the swelling
+7. longstanding bone pain including night pain
+8. loss of consciousness or post-event confusion
+9. loss of insight into own cognitive deficits
+10. lower abdominal pain
+11. lump or mass of breast
+12. manual maneuvers needed to facilitate defecation
+13. mechanism and amount of trauma
+14. mechanism of injury
+15. medical history and drug use
+16. medication adherence (blood pressure and cholesterol meds)
+17. medication causes of hormone disruption
+18. medication exposure
+19. medication history (especially potassium supplements or diuretics)
+20. medication use and changes
+21. medications (especially ACE inhibitors, ARBs, potassium-sparing diuretics, NSAIDs)
+22. medications or supplements
+23. medications, smoking, and infection exposures
+24. menopause"
+classify_batch_39,classify_topics,gemini-3.5-flash-lite,25,"0. menstrual and postmenopausal history or abnormal bleeding
+1. menstrual cycle correlation
+2. menstrual history
+3. menstrual history 
+4. menstrual irregularity and duration of absent periods
+5. morning stiffness and post-activity stiffness
+6. mouth spots or sores
+7. movement triggers
+8. mucopurulent cervical discharge on speculum exam
+9. muscle pain or weakness
+10. muscle tone and weakness
+11. nail changes
+12. nature and duration of abnormal bleeding
+13. nausea
+14. nausea and vomiting
+15. nausea or vomiting
+16. nausea, vomiting, and abdominal pain
+17. near-fainting or fainting with activity
+18. neck pain or tenderness
+19. neck swelling consistent with a fluid-filled sac
+20. neurologic red flags and other systemic symptoms
+21. neurologic red flags like double vision, weakness, numbness, speech trouble, or severe headache
+22. neurologic red flags such as leg weakness, saddle numbness, or bowel changes
+23. neurologic symptoms such as hand weakness, wrist/finger extension weakness, numbness, or tingling
+24. new medications use"
+classify_batch_40,classify_topics,gemini-3.5-flash-lite,25,"0. new onset of symptoms after age 50
+1. new sexual partner within past 60 days
+2. new soaps, detergents, medications, or allergy exposures
+3. newborn feeding/choking history and early surgery for throat/food pipe connection
+4. nighttime symptoms
+5. nipple discharge characteristics
+6. nipple discharge details
+7. noise exposure or occupational exposure
+8. noisy gasp or whooping sound after coughing
+9. nosebleeds
+10. nosebleeds or bleeding gums, easy bruising, black stools, choking episodes, or any known heart problems
+11. number of pillows needed to sleep
+12. obstructive urinary symptoms such as weak stream or incomplete emptying or passing only small amounts(Any one of the three options is sufficient.)
+13. occupation and repetitive hand movements
+14. occupational dust exposure history
+15. occupational or inhalational exposures
+16. ocular symptoms including droopy eyelids and double vision
+17. oethr symptoms
+18. onset and duration of chest pain
+19. onset and duration of lump
+20. onset and duration of pain
+21. onset and duration of smell loss
+22. onset and duration of symptoms
+23. onset and duration of symptoms，One eye or both eyes
+24. onset and duration of the groin lump and pain"
+classify_batch_41,classify_topics,gemini-3.5-flash-lite,25,"0. onset and duration of the pelvic/lower abdominal pain
+1. onset and duration of throat pain
+2. onset and exact location of the bump and pain
+3. onset and progression including whether it was sudden or gradual
+4. onset and progression of abdominal swelling
+5. onset and progression of blinking/eye closure
+6. onset and progression of dyspnea and cough
+7. onset and progression of eye symptoms
+8. onset and progression of hair loss
+9. onset and progression of pelvic pain
+10. onset and progression of shortness of breath and cough
+11. onset and progression of skin changes
+12. onset and progression of swelling, pain, redness, and tenderness
+13. onset and progression over months
+14. onset and progression over time
+15. onset and rate of neck enlargement
+16. onset and speed of knee pain/swelling
+17. onset and whether symptom is getting worse
+18. onset of joint pain
+19. onset of symptoms
+20. onset of the symptom
+21. onset since infancy
+22. onset since infancy and progression of pallor/fatigue
+23. oral intake and Psychomotor activity state
+24. orthopnea"
+classify_batch_42,classify_topics,gemini-3.5-flash-lite,25,"0. orthopnea/Paroxysmal Nocturnal Dyspnea and edema symptoms
+1. orthostatic dizziness or fainting episodes
+2. orthostatic symptoms, salt craving, and other features of adrenal hormone deficiency
+3. other bleeding sources including stool color
+4. other body changes suggestive of hormone excess
+5. other health or system disease
+6. other neurologic symptoms suggesting stroke
+7. other organ symptom
+8. other structural differences such as cleft lip/palate, extra digits, or unclear genital appearance
+9. other symptoms such as cough, chest pain, weight loss, night sweats, palpitations and leg swelling
+10. other sympttoms such as pain, sudden vision loss, or injury
+11. other system symptom
+12. other systemic symptoms such as fever, fatigue, mouth sores, chest pain, or hair loss
+13. pain
+14. pain 
+15. pain location and radiation
+16. pain location and whether it is one-sided
+17. pain or burning with urination and pelvic/perineal discomfort
+18. pain or discomfort during urination
+19. pain or severe pain when touching or pulling
+20. pain or swelling in one leg only
+21. pain with swallowing and ability to take fluids
+22. pain, fever, facial swelling, or other signs of acute infection
+23. palpitations
+24. palpitations or rapid heartbeat episodes"
+classify_batch_43,classify_topics,gemini-3.5-flash-lite,25,"0. palpitations or slow pulse episodes
+1. paroxysmal nocturnal dyspnea
+2. past medical history sucj as diabetes, hypertention and glaucoma
+3. past medical history that may be related to the symptom
+4. pattern and distribution of involuntary movements
+5. pattern and duration of the symptom
+6. pattern and frequency of fatigue and yellowing episodes
+7. pattern and frequency of kidney stone episodes
+8. pattern and progression of numbness/weakness
+9. pattern and recurrence of sores
+10. pattern and severity of nosebleeds
+11. pattern of coughing 
+12. pattern of ear and nose swelling
+13. pattern of jaundice and dark urine
+14. pattern of vision loss, including side vision involvement
+15. pattern of weakness over the day and with repeated use
+16. persistent and recurrent high-grade fever
+17. personal and family history of heart rhythm problems or sudden cardiac death
+18. personal and family history of heart rhythm problems or sudden death
+19. photosensitivity or sun-related worsening
+20. poor intake or dehydration
+21. possibility of pregnancy and sexual/reproductive history
+22. possible triggers including stress, caffeine, substances, or prior similar episodes
+23. post-coital bleeding
+24. post-episode recovery "
+classify_batch_44,classify_topics,gemini-3.5-flash-lite,25,"0. potential triggers such as breathing fast, boredom, or lights
+1. potential triggers such as caffeine, stress, sleep loss, dehydration, alcohol, or exertion
+2. pregnancy and medication use
+3. pregnancy or pregnant
+4. pregnancy possibility and last menstrual period
+5. pregnancy possibility and menstrual history
+6. pregnancy possibility and sexual history
+7. pregnancy status or possibility of pregnancy
+8. presence of cleft lip or palate and feeding difficulty
+9. presence of close contacts or household members with similar itching
+10. presence of crackles or other abnormal breath sounds
+11. presence of fever or chills
+12. presence of fever or flank pain
+13. presence of itching vs pain
+14. presence of jaundice or yellowing of skin/eyes
+15. presence of neck pain
+16. pressure symptoms like swallowing or breathing difficulty
+17. previous treatments tried
+18. prior blood test results and any previous evaluations
+19. prior blood test results and bone marrow biopsy
+20. prior echocardiogram
+21. prior episodes of collapsed lung or ER visits
+22. prior evaluations by specialists or hormone testing
+23. prior heart attack or coronary disease
+24. prior heart failure hospitalization"
+classify_batch_45,classify_topics,gemini-3.5-flash-lite,25,"0. prior heart murmur or childhood cardiac evaluation
+1. prior injury or break at the same site
+2. prior ovarian cysts or similar episodes
+3. prior similar episodes
+4. prior stone evaluations or confirmed stone history
+5. progressive decline in ability to perform activities of daily living
+6. prosthetic valve or prior heart valve problems
+7. puberty development and timing (voice change, hair growth, growth spurts)
+8. pulsing or whooshing sound in the ears
+9. purging behaviors and safety risks
+10. rapid growth 
+11. rapid weight gain
+12. rash and fever 
+13. rash appearance and distribution
+14. rash characteristics and relation to fever
+15. rash details and distribution
+16. rash, asthma history,
+17. rash, joint pains
+18. recent abdominal surgery, injury, infection, or bowel symptoms
+19. recent activity level and progression of symptoms
+20. recent childbirth, pelvic surgery, or injury before onset
+21. recent gastrointestinal or urinary/genital infection in the weeks before joint symptoms
+22. recent history
+23. recent hospitalization or surgery
+24. recent immobility, travel, prolonged sitting, or local injury"
+classify_batch_46,classify_topics,gemini-3.5-flash-lite,25,"0. recent infections
+1. recent ingestion of medications or pills, including amount and timing
+2. recent injury or skin wound near the joint
+3. recent injury or trauma
+4. recent medication changes
+5. recent medication use and possible extra doses
+6. recent risk factor history such as eye trauma and contact lens use
+7. recent sexual activity or new partners
+8. recent sore throat or sick contacts
+9. recent steroid use and endocrine symptom review
+10. recent strenuous exercise or muscle injury
+11. recent surgery or hospitalization
+12. recent surgery or immobilization
+13. recent trauma or strain
+14. recent travel or hotel stay
+15. recent travel, water source, or food exposure
+16. recent viral illness, leg swelling, palpitations, or history of blood clots or heart/lung disease
+17. recent weight gain
+18. recent wounds or puncture injuries
+19. rectal bleeding
+20. recurrence of the symptom
+21. red flag symptom
+22. red flag symptoms
+23. red flags for medical causes such as syncope, focal neurologic symptoms, fever, exertional onset, or substance use
+24. red flags including fever, trauma, neurologic symptoms, or incontinence"
+classify_batch_47,classify_topics,gemini-3.5-flash-lite,25,"0. red-flag neurologic symptoms such as bowel/bladder changes or sudden weakness
+1. red-flag symptoms like severe pain or marked vision loss
+2. red-flag symptoms such as breathing trouble or drooling
+3. red-flag symptoms such as fever, redness, numbness, or weakness
+4. red-flag symptoms such as fever, severe sudden pain, vomiting, fainting, or abnormal bleeding
+5. red-flag symptoms such as high fever,  breathing trouble and dehydration
+6. red-flag symptoms such as syncope, neurologic deficits, severe chest pain, or severe breathing trouble
+7. red-flag symptoms suggesting kidney involvement or systemic illness
+8. red-flag symptoms suggesting other causes such as swelling, redness, injury, weakness, or numbness
+9. red-flag vision symptoms or severe pain
+10. redness,discharge, and vision changes
+11. reduced exercise tolerance
+12. reduced urine output and leg swelling
+13. relation of symptoms to meals and lying down
+14. relationship of pain to meals
+15. relationship of pain to menstrual cycle
+16. relationship of pain to walking and relief with rest
+17. relationship of symptoms to motion or travel
+18. relationship to meals or fatty foods
+19. relief after eating or drinking sugar
+20. relief with rescue inhaler
+21. relieving factors such as sitting up or leaning forward
+22. residence and diet history suggesting low iodine exposure
+23. right upper abdominal pain and vomiting severity
+24. right upper abdominal pain or other severe symptoms"
+classify_batch_48,classify_topics,gemini-3.5-flash-lite,25,"0. risk factor
+1. risk factor history 
+2. risk factors for joint infection such as diabetes, immune suppression, injection drug use, or recent procedure
+3. risk factors such as diabetes or immune suppression
+4. safety screening including suicidal thoughts or self-harm
+5. scalp defect present at birth and how it healed
+6. scalp symptoms (itching, pain, scaling, redness)
+7. scalp tenderness or pain when touching hair/head
+8. scarring or tunnels/open areas
+9. screen time and dry-environment triggers
+10. seizure-like episodes or abnormal movements
+11. seizures
+12. self-harm intent
+13. sensation of incomplete evacuation after defecation
+14. sensation of vaginal bulge or tissue protruding
+15. sensory symptoms and true weakness vs poor grip
+16. sensory symptoms or pain
+17. severity and progression
+18. severity and progression of pain
+19. severity of shortness of breath 
+20. sexual activity and associated pain
+21. sexual partner
+22. shortness of breath
+23. shortness of breath 
+24. shortness of breath and exertional limitation"
+classify_batch_49,classify_topics,gemini-3.5-flash-lite,25,"0. shortness of breath at rest
+1. shortness of breath at rest, with exertion, and when lying flat
+2. shortness of breath severity and progression
+3. shortness of breath with exertion
+4. shortness of breath, fainting, fever, or leg swelling
+5. sick contacts
+6. sick contacts and vaccination status
+7. signs of dehydration such as thirst, weakness, reduced urination, lightheadedness
+8. signs of hormone imbalance such as acne or increased facial/body hair
+9. signs of secondary infection such as pus, spreading redness, or fever
+10. sinus issues or  cough up blood
+11. skin and hair coloring compared with family
+12. skin changes (acanthosis nigricans)
+13. skin changes over breast
+14. skin dimpling of the breast
+15. skin findings including pale patches and facial bumps
+16. skin findings including tender leg nodules and acne-like eruptions
+17. skin or mouth darkening
+18. skin or nail abnormalities
+19. skin pigment changes and hair loss
+20. skin sores, ulcers, or persistent symptoms between attacks
+21. sleep 
+22. sleep disruption from itching
+23. sleep patterns and insomnia details
+24. sleep-wake cycle disruption"
+classify_batch_50,classify_topics,gemini-3.5-flash-lite,25,"0. sleep-wake cycle fragmentation with daytime sleepiness
+1. sleep-wake transition symptoms such as vivid dream-like experiences or temporary inability to move
+2. small red spots on lips, tongue, and fingers
+3. smoking history or chronic lung disease risk factors
+4. sour  fluid coming up into mouth
+5. speech and swallowing difficulty
+6. speech, chewing, and swallowing difficulties
+7. sputum production and color or coughing up blood
+8. start after trimming the nail, an injury, or tight shoes
+9. start and progression of the symptom
+10. start and progression of yellowing of skin/eyes
+11. start and worsen of fever, cough, and breathing trouble
+12. start of the symptom
+13. start suddenly or gradually
+14. start time
+15. start time  and progression of the pain
+16. start time and order of skin changes
+17. start time of  urine abnormalities
+18. start time of hearing loss and which ear
+19. start time of symptom
+20. start time of symptoms
+21. start time of the breast absence 
+22. start time of the bump
+23. start time of the symptom
+24. start time or duration of the symptom"
+classify_batch_51,classify_topics,gemini-3.5-flash-lite,25,"0. stiffness, weakness, and walking/motor milestones
+1. stool and urine changes
+2. stool frequency and urgency
+3. substance use and medication history
+4. sudden chest pain and shortness of breath details
+5. suddenness of onset and duration
+6. supplements or drug use
+7. surface texture, scale, and whether there are multiple lesions
+8. swelling, deformity, and progression over time
+9. swimming or water exposure or using Q-tips/earbuds, diabetes or weak immune system
+10. symptom starting tuim
+11. symptom triggers such as standing, lifting, coughing, or straining
+12. symptoms and diseases related to allergy or atopic constitution
+13. symptoms between attacks
+14. symptoms of hyperglycemia (polydipsia, polyuria, polyphagia, weight loss)
+15. symptoms of overactive or underactive thyroid state
+16. symptoms since stopping drinking
+17. symptoms suggesting alternative causes such as thyroid problems, galactorrhea, or menopause-like symptoms
+18. syncope or near-syncope with exertion
+19. systemic and inflammatory warnings
+20. systemic infection/inflammation reason
+21. systemic review for fever, chronic cough, hemoptysis, and chronic symmetric erosive joint symptoms(Satisfying any one of them is sufficient.)
+22. systemic symptoms and other body areas involved
+23. systemic symptoms such as fever or mouth sores
+24. systemic symptoms such as weight loss, cough, or shortness of breath"
+classify_batch_52,classify_topics,gemini-3.5-flash-lite,25,"0. tenesmus
+1. the character of the rash such as itching and blister
+2. the history of Hypertension, thyroid problems, panic attacks
+3. the location of skin lesion 
+4. the location，timing and pattern of abdominal pain 
+5. the name of the drug
+6. the onset and duration
+7. the onset and progression 
+8. the skin injury 
+9. the start time of the symptom
+10. the symptom persistence
+11. the timing of the symptom
+12. the timing of the symptom 
+13. thyroid symptoms and other endocrine symptoms
+14. thyroid-related symptoms
+15. time course and progression of symptoms
+16. time course and side involved
+17. timeline
+18. timeline and pattern of weight gain
+19. timeline and progression of cough and shortness of breath
+20. timeline and progression of fatigue and weight loss
+21. timeline and progression of shortness of breath
+22. timeline and progression of sinus symptoms
+23. timeline and progression of tremor/stiffness/slowness
+24. timeline of the symptom"
+classify_batch_53,classify_topics,gemini-3.5-flash-lite,25,"0. timeline of vision and hearing decline
+1. timing and continuous nature of the leakage
+2. timing and duration of the rapid heartbeat episodes
+3. timing and frequency of vomiting episodes
+4. timing and pattern of the episodes
+5. timing and progression of itching, fullness, and pain
+6. timing and progression of pain
+7. timing and rapid onset of the swelling
+8. timing and triggers of the abdominal pain
+9. timing of Headache and Appears suddenly or gradually
+10. timing of episodes relative to fasting and exercise
+11. timing of facial weakness
+12. timing of pain, especially first steps in the morning or after rest
+13. timing of stiffness and whether movement improves it
+14. timing of swelling
+15. timing of symptom onset and progression
+16. timing of symptoms
+17. timing of the pee change
+18. timing of the symptom
+19. timing of the symptom and which hand
+20. timing of yellowing 
+21. timing, progression, and prior headache history
+22. tobacco use
+23. tooth looseness and bleeding with brushing
+24. triggering events"
+classify_batch_54,classify_topics,gemini-3.5-flash-lite,25,"0. triggers
+1. triggers (exercise, allergens)
+2. triggers and relieving factors
+3. triggers or risk factor
+4. triggers such as infections, medications, or stress
+5. triggers such as pollen, dust, pets, or seasonal exposure
+6. triggers such as stress or dry weather or drug use
+7. trouble opening the mouth
+8. trouble paying attention
+9. trouble swallowing, hoarseness, or nasal voice
+10. unilateral nipple discharge
+11. unusual body or urine odor
+12. unusual facial features
+13. unusual sleepiness
+14. uremic fetor (ammonia-like breath odor)
+15. urinary burning or frequency
+16. urinary frequency and urgency pattern
+17. urinary incontinence developing in later stages
+18. urinary symptoms
+19. urinary symptoms (frequency, foamy urine, hematuria)
+20. urinary symptoms and timing
+21. urinary symptoms including leakage, retention, or incomplete emptying
+22. urinary symptoms such as frequency, blood in urine, or pain with urination
+23. urination
+24. urine appearance and amount"
+classify_batch_55,classify_topics,gemini-3.5-flash-lite,25,"0. urine color/output and swelling
+1. urine condition
+2. urine leakage pattern and amount
+3. use of any new soaps, detergents, or personal care products
+4. use of hearing aids or glasses
+5. use of steroid medicines in any form
+6. vaginal bleeding or discharge
+7. vaginal discharge
+8. vasculitis-mimic symptoms such as mouth sores, rash, or coughing
+9. visible cervical lesion on speculum exam
+10. vision change specifics
+11. vision changes
+12. vision changes or double vision
+13. vision history including severe nearsightedness and shifted eye lens
+14. vision or hearing problems
+15. vision symptoms
+16. visual aura
+17. visual changes or neurologic symptoms
+18. visual symptoms
+19. visual symptoms 
+20. voice change or muffled speech
+21. vomiting and ability to keep fluids down
+22. vomiting and associated autonomic symptoms like sweating/pallor
+23. vomiting frequency and ability to keep fluids down
+24. vomiting pattern after feeds"
+classify_batch_56,classify_topics,gemini-3.5-flash-lite,25,"0. waking up gasping for air
+1. warning signs such as bleeding, ulceration, rapid growth, pain, or a raised nodule
+2. wear contact lenses,  any injury/chemical exposure
+3. weight change or poor weight gain
+4. weight change over time
+5. weight changes and diet
+6. weight changes, diet, and exercise habits
+7. weight gain
+8. weight loss
+9. weight loss and appetite
+10. weight loss and appetite change
+11. weight loss, headaches, vision changes, bedwetting, constipation, or trouble growing
+12. weight loss, increased hunger, blurry vision, fatigue, nausea/vomiting, abdominal pain, fever, burning with urination, or confusion
+13. wet diaper
+14. what the patient’s normal baseline is
+15. when confusion started
+16. when it start
+17. when the shaking happens: at rest versus using the hands
+18. where the rash started and where it is now
+19. whether a small amount of alcohol temporarily improves it
+20. whether both hands are involved
+21. whether both sides are affected
+22. whether breathing makes the pain worse
+23. whether episodes start and stop suddenly or have triggers
+24. whether glasses "
+classify_batch_57,classify_topics,gemini-3.5-flash-lite,25,"0. whether itching is worse at night
+1. whether movement, coughing, or pressure worsens the pain
+2. whether one larger patch appeared before the rest
+3. whether one or both legs are affected and walking distance before pain starts
+4. whether other odors are affected
+5. whether pain changes with breathing, coughing, or body position
+6. whether pressure on inner corner causes drainage
+7. whether symptoms affect both hands 
+8. whether symptoms came on over hours to days
+9. whether symptoms fluctuate
+10. whether symptoms occur at rest and improve with movement
+11. whether the fluid smells or seems like urine versus typical discharge
+12. whether the throat pain is one-sided
+13. whether there is swelling/stiffness
+14. whether vomiting is forceful versus small spit-up
+15. which ear
+16. which eye
+17. which eye is affected and severity of vision changes
+18. which eye or both eyes or one eye or left eye or right eye
+19. which eye suffer visual blurring 
+20. which finger or toe is affected and exact location around the nail
+21. which finger/hand is affected and exact location of pain
+22. which joints are involved and whether symptoms are asymmetric
+23. which joints are painful
+24. which joints are painful or swollen and whether both sides are involved"
+classify_batch_58,classify_topics,gemini-3.5-flash-lite,6,"0. which leg is affected and whether it is pale
+1. which leg is affected and whether symptoms are one-sided
+2. which leg or both legs
+3. which part of the ear is affected
+4. who can confirm baseline mental status
+5. worsen factor"

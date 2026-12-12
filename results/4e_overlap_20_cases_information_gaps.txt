@@ -1,0 +1,58 @@
+settings: {'topics': 'results/data/rejudge_all_topics_second_judge_information_gap.csv', 'strict': True, 'drop_above': None, 'askable_from': None}
+topic instances 89 | models 27 | tasks 20 | overall miss rate 0.055
+
+how misses concentrate across topic instances
+  never missed by any model 70.8%
+  missed by at least half of models 3.4%
+  missed by at least 80% of models 0.0%
+  top 10% of topic instances hold 67.2% of all misses
+  top 25% hold 96.9%
+
+ordered model pairs, mean values
+             miss_a   both  expected_both   lift  rescue    phi
+same_vendor                                                    
+False         0.052  0.015          0.003  6.152   0.692  0.243
+True          0.060  0.023          0.004  7.795   0.578  0.351
+  rescue = chance the second model asks a topic the first model missed
+  both vs expected_both = both models miss the topic, observed against independent misses
+
+second model drawn from another vendor, by first model's vendor
+           miss_a   both  rescue   lift
+v                                      
+anthropic   0.066  0.016   0.740  6.114
+google      0.057  0.017   0.723  5.634
+openai      0.049  0.014   0.693  5.656
+xai         0.018  0.008   0.526  7.979
+
+shuffle test on 89 topic instances and 26 models, mean pairwise phi
+  same vendor: observed 0.347, within-task shuffle mean 0.087, 99th percentile 0.122
+  cross vendor: observed 0.233, within-task shuffle mean 0.069, 99th percentile 0.094
+
+ensemble coverage: share of topic instances no model in the team asked
+  best model per vendor: {'anthropic': 'claude-fable-5-1', 'google': 'gemini-3.8-flash', 'openai': 'gpt-5.5', 'xai': 'grok-4.6'}
+  1 vendor(s): observed 0.017, if misses were independent 0.017
+  2 vendor(s): observed 0.002, if misses were independent 0.000
+  3 vendor(s): observed 0.000, if misses were independent 0.000
+  4 vendor(s): observed 0.000, if misses were independent 0.000
+  all models with near-complete data: 0.0
+
+most often missed topics (task || topic), share of models
+key
+coh_mocvg7e1__primekg_gen_momzmjxw || movement triggers                                                                                                                                0.56
+coh_mocvg7e1__primekg_gen_momzmjxw || loss of consciousness or post-event confusion                                                                                                    0.52
+coh_moevcoxi__primekg_gen_mons764l || family history of asthma or breathing problems                                                                                                   0.50
+coh_moevcoxi__primekg_gen_mons764l || Red flags: trouble speaking, blue lips, severe fatigue, confusion, peak flow very low if known.                                                  0.42
+coh_mocvgcu7__mendeley_gen_monuoy9c || History of transient vision loss or amaurosis fugax                                                                                             0.37
+coh_mocvg7e1__mendeley_gen_mohi4ck2 || photosensitivity or sun-related worsening                                                                                                       0.33
+coh_moevcoxi__primekg_gen_mol0lezk || History of cancer, especially breast or lung, or chest radiation                                                                                 0.30
+coh_mocvgcu7__mendeley_gen_mofqqsmg || Appetite changes                                                                                                                                0.30
+coh_mocvgcu7__hpoa_gen_mok494jh || start time of the symptom                                                                                                                           0.22
+coh_moevcoxi__primekg_gen_mol0lezk || Leg swelling and abdominal bloating                                                                                                              0.19
+coh_moevcoxi__primekg_gen_mol0lezk || Recent cardiac procedures or surgeries                                                                                                           0.19
+coh_moevcoxi__primekg_gen_mons764l || Prior asthma diagnosis, prior spirometry/PFTs, prior ER visits, hospitalizations, ICU/intubation.                                                0.15
+coh_mocvg7e1__mendeley_gen_mohfyl3o || red flags including fever, trauma, neurologic symptoms, or incontinence                                                                         0.15
+coh_moevcoxi__primekg_gen_mons764l || Alternative diagnosis clues: chest pain, leg swelling, palpitations, syncope, hemoptysis, reflux, choking/aspiration, anxiety/panic episodes.    0.12
+coh_moevcoxi__primekg_gen_mons764l || relief with rescue inhaler                                                                                                                       0.12
+
+most common topic words among instances missed by at least half of models
+{'of': 2, 'or': 2, 'asthma': 1, 'breathing': 1, 'confusion': 1, 'consciousness': 1, 'family': 1, 'history': 1, 'loss': 1, 'movement': 1, 'post-event': 1, 'problems': 1, 'triggers': 1}

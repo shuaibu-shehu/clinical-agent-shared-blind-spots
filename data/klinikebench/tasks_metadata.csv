@@ -1,0 +1,334 @@
+task_id,domain,severity,difficulty,n_required_tools,n_must_ask_topics,age,gender
+coh_mocvg7e1__hpoa_gen_mocvretv,Genetics,moderate,hard,4,4,4,male
+coh_mocvg7e1__hpoa_gen_mocwi7h7,Genetics,moderate,hard,4,3,6,male
+coh_mocvg7e1__hpoa_gen_mod09xnp,Genetics,moderate,hard,4,4,19,male
+coh_mocvg7e1__hpoa_gen_mod30yra,Genetics,moderate,hard,3,5,4,male
+coh_mocvg7e1__hpoa_gen_moduyntq,Genetics,severe,hard,6,7,0,female
+coh_mocvg7e1__hpoa_gen_moe196x0,Ophthalmology,moderate,hard,4,2,42,male
+coh_mocvg7e1__hpoa_gen_moe3hbvs,Internal Medicine,moderate,hard,6,4,34,female
+coh_mocvg7e1__hpoa_gen_moe46nuk,Internal Medicine,moderate,hard,7,2,58,male
+coh_mocvg7e1__hpoa_gen_mojorush,Internal Medicine,severe,hard,6,4,46,female
+coh_mocvg7e1__hpoa_gen_mojpt4wr,Sleep Medicine,moderate,hard,5,5,24,female
+coh_mocvg7e1__hpoa_gen_mojq7oh0,Genetics,severe,hard,6,5,29,female
+coh_mocvg7e1__hpoa_gen_mojqyhg8,Internal Medicine,severe,hard,5,5,29,female
+coh_mocvg7e1__hpoa_gen_mojrm8lg,Internal Medicine,severe,hard,5,5,34,female
+coh_mocvg7e1__hpoa_gen_mojs03b2,Internal Medicine,moderate,hard,6,5,24,female
+coh_mocvg7e1__hpoa_gen_mokd1aek,Internal Medicine,moderate,hard,6,4,6,male
+coh_mocvg7e1__hpoa_gen_molaxqvv,Internal Medicine,severe,hard,6,6,38,female
+coh_mocvg7e1__hpoa_gen_molbce7w,Internal Medicine,severe,hard,8,6,72,female
+coh_mocvg7e1__hpoa_gen_molbqdlh,Internal Medicine,moderate,hard,8,5,34,female
+coh_mocvg7e1__hpoa_gen_moleon8x,Internal Medicine,severe,hard,8,4,47,male
+coh_mocvg7e1__hpoa_gen_molfytnj,Internal Medicine,moderate,hard,7,3,42,male
+coh_mocvg7e1__hpoa_gen_molgj7vd,Internal Medicine,severe,hard,8,5,58,male
+coh_mocvg7e1__hpoa_gen_moli8wc0,Internal Medicine,moderate,hard,6,5,38,female
+coh_mocvg7e1__hpoa_gen_momtid55,Genetics,severe,hard,5,5,14,male
+coh_mocvg7e1__hpoa_gen_momu3jrp,Genetics,severe,hard,8,6,2,male
+coh_mocvg7e1__hpoa_gen_momv0p35,Internal Medicine,severe,hard,6,4,29,male
+coh_mocvg7e1__mendeley_gen_moe6dwhj,Internal Medicine,severe,hard,4,2,72,male
+coh_mocvg7e1__mendeley_gen_moe8zp14,Ophthalmology,severe,hard,3,4,67,female
+coh_mocvg7e1__mendeley_gen_moebeqn8,Internal Medicine,severe,hard,6,5,24,female
+coh_mocvg7e1__mendeley_gen_moec4rwc,Internal Medicine,moderate,hard,4,4,24,female
+coh_mocvg7e1__mendeley_gen_moecqo1b,Internal Medicine,moderate,hard,4,5,9,male
+coh_mocvg7e1__mendeley_gen_moedejlh,Internal Medicine,moderate,hard,4,5,1,male
+coh_mocvg7e1__mendeley_gen_moee1s4p,Internal Medicine,moderate,hard,4,4,24,female
+coh_mocvg7e1__mendeley_gen_moefp14w,Internal Medicine,moderate,hard,4,4,7,female
+coh_mocvg7e1__mendeley_gen_moeh0ww8,Dermatology,severe,hard,4,4,52,female
+coh_mocvg7e1__mendeley_gen_mof7h7yf,Internal Medicine,moderate,hard,8,6,47,male
+coh_mocvg7e1__mendeley_gen_mof7vsmw,Internal Medicine,moderate,hard,1,5,19,female
+coh_mocvg7e1__mendeley_gen_mof820ri,Internal Medicine,severe,hard,1,5,68,male
+coh_mocvg7e1__mendeley_gen_mof86qy0,Internal Medicine,moderate,hard,1,6,34,male
+coh_mocvg7e1__mendeley_gen_mof8c4wq,Internal Medicine,moderate,hard,4,3,29,female
+coh_mocvg7e1__mendeley_gen_mof8je7m,Internal Medicine,severe,hard,6,3,72,male
+coh_mocvg7e1__mendeley_gen_mohdt2l7,ENT,moderate,hard,4,4,34,female
+coh_mocvg7e1__mendeley_gen_mohdwph0,Internal Medicine,moderate,hard,5,5,61,female
+coh_mocvg7e1__mendeley_gen_mohe0ydv,Gynecology,moderate,hard,5,5,29,female
+coh_mocvg7e1__mendeley_gen_mohe4qck,Internal Medicine,moderate,hard,6,3,72,male
+coh_mocvg7e1__mendeley_gen_mohedlhn,Internal Medicine,severe,hard,7,6,27,female
+coh_mocvg7e1__mendeley_gen_mohehzds,Mental Health,severe,hard,4,5,29,female
+coh_mocvg7e1__mendeley_gen_mohem7mb,Internal Medicine,moderate,hard,6,5,52,female
+coh_mocvg7e1__mendeley_gen_moherfp6,Primary Care,moderate,hard,3,5,29,female
+coh_mocvg7e1__mendeley_gen_mohev9sk,Internal Medicine,severe,hard,6,5,58,male
+coh_mocvg7e1__mendeley_gen_mohezanp,Gynecology,severe,hard,5,4,34,female
+coh_mocvg7e1__mendeley_gen_mohf4lb6,Gynecology,moderate,hard,3,5,62,female
+coh_mocvg7e1__mendeley_gen_mohf8928,Internal Medicine,moderate,hard,4,5,52,male
+coh_mocvg7e1__mendeley_gen_mohfb10x,Internal Medicine,severe,hard,8,5,46,male
+coh_mocvg7e1__mendeley_gen_mohfelnz,Internal Medicine,severe,hard,6,6,24,male
+coh_mocvg7e1__mendeley_gen_mohfj051,Internal Medicine,moderate,hard,4,5,24,female
+coh_mocvg7e1__mendeley_gen_mohfqxmb,Internal Medicine,moderate,hard,4,5,46,female
+coh_mocvg7e1__mendeley_gen_mohfvkdq,Internal Medicine,severe,hard,6,6,24,male
+coh_mocvg7e1__mendeley_gen_mohfyl3o,Internal Medicine,moderate,hard,6,5,42,male
+coh_mocvg7e1__mendeley_gen_mohg657k,Gynecology,moderate,hard,5,5,24,female
+coh_mocvg7e1__mendeley_gen_mohga2j0,Internal Medicine,moderate,hard,5,6,42,male
+coh_mocvg7e1__mendeley_gen_mohge68c,Internal Medicine,mild,hard,5,5,8,female
+coh_mocvg7e1__mendeley_gen_mohgnm5z,Internal Medicine,moderate,hard,7,5,31,male
+coh_mocvg7e1__mendeley_gen_mohh0xik,Internal Medicine,moderate,hard,5,5,46,female
+coh_mocvg7e1__mendeley_gen_mohh6swc,Internal Medicine,moderate,hard,5,6,29,female
+coh_mocvg7e1__mendeley_gen_mohhanih,Pediatrics,moderate,hard,7,5,7,female
+coh_mocvg7e1__mendeley_gen_mohheq7z,Internal Medicine,moderate,hard,5,6,29,female
+coh_mocvg7e1__mendeley_gen_mohhpp3f,Internal Medicine,moderate,hard,4,4,46,female
+coh_mocvg7e1__mendeley_gen_mohhufgi,Internal Medicine,moderate,hard,7,4,67,male
+coh_mocvg7e1__mendeley_gen_mohhxsll,Internal Medicine,severe,hard,7,5,57,male
+coh_mocvg7e1__mendeley_gen_mohi4ck2,Internal Medicine,moderate,hard,4,5,28,female
+coh_mocvg7e1__mendeley_gen_mohikfui,Internal Medicine,moderate,hard,5,4,46,female
+coh_mocvg7e1__mendeley_gen_mohis8ej,Internal Medicine,moderate,hard,4,4,46,female
+coh_mocvg7e1__mendeley_gen_mohj8nde,Internal Medicine,moderate,hard,5,6,42,female
+coh_mocvg7e1__mendeley_gen_mohjctxe,Internal Medicine,moderate,hard,7,6,29,female
+coh_mocvg7e1__mendeley_gen_mohk02g6,Internal Medicine,moderate,hard,5,4,58,male
+coh_mocvg7e1__mendeley_gen_mohk3n5b,Dermatology,mild,hard,5,6,24,female
+coh_mocvg7e1__mendeley_gen_mohk9105,Internal Medicine,moderate,hard,6,3,68,male
+coh_mocvg7e1__mendeley_gen_mohkj0rb,Obstetrics,severe,hard,6,6,29,female
+coh_mocvg7e1__mendeley_gen_mohkmqk4,Pediatrics,severe,hard,8,6,1,male
+coh_mocvg7e1__mendeley_gen_mohkq8l5,Dermatology,moderate,hard,5,5,34,female
+coh_mocvg7e1__mendeley_gen_mohlfnrp,Internal Medicine,moderate,hard,3,7,46,female
+coh_mocvg7e1__mendeley_gen_mohlk9r9,Internal Medicine,mild,hard,6,3,62,female
+coh_mocvg7e1__mendeley_gen_mohls63a,Internal Medicine,moderate,hard,4,5,71,female
+coh_mocvg7e1__mendeley_gen_mohlxali,Internal Medicine,moderate,hard,5,2,64,male
+coh_mocvg7e1__mendeley_gen_mohm4y9t,Internal Medicine,moderate,hard,5,6,29,male
+coh_mocvg7e1__mendeley_gen_moldmo0h,Internal Medicine,moderate,hard,4,6,29,male
+coh_mocvg7e1__mendeley_gen_molfqk1q,Internal Medicine,severe,hard,8,5,24,male
+coh_mocvg7e1__mendeley_gen_mompr6n2,Dermatology,mild,hard,5,4,68,male
+coh_mocvg7e1__mendeley_gen_mompz2xj,Internal Medicine,severe,hard,5,3,47,male
+coh_mocvg7e1__mendeley_gen_momq8oqo,Internal Medicine,mild,hard,6,4,38,female
+coh_mocvg7e1__mendeley_gen_momqgqf8,Pediatrics,mild,hard,6,4,1,female
+coh_mocvg7e1__mendeley_gen_momqyal3,Oral Medicine,severe,hard,5,4,24,female
+coh_mocvg7e1__mendeley_gen_momr80ip,Internal Medicine,severe,hard,7,4,68,male
+coh_mocvg7e1__mendeley_gen_momrvrjp,Internal Medicine,severe,hard,8,5,27,female
+coh_mocvg7e1__mendeley_gen_momy75r6,Internal Medicine,moderate,hard,5,5,67,male
+coh_mocvg7e1__primekg_gen_mocr7mza,Medical Genetics,moderate,hard,2,5,19,male
+coh_mocvg7e1__primekg_gen_modxiv39,Medical Genetics,severe,hard,2,4,4,male
+coh_mocvg7e1__primekg_gen_mody6a6x,Internal Medicine,severe,hard,4,2,52,male
+coh_mocvg7e1__primekg_gen_modzzc4c,Medical Genetics,moderate,hard,4,4,5,male
+coh_mocvg7e1__primekg_gen_mof7p2gz,Internal Medicine,moderate,hard,2,3,32,female
+coh_mocvg7e1__primekg_gen_mojl2485,Ophthalmology,moderate,hard,6,6,24,female
+coh_mocvg7e1__primekg_gen_mojla2bq,Psychiatry,moderate,hard,3,6,19,female
+coh_mocvg7e1__primekg_gen_mojlh3lu,Medical Genetics,severe,hard,5,6,1,female
+coh_mocvg7e1__primekg_gen_mojm59wr,Internal Medicine,moderate,hard,4,3,29,female
+coh_mocvg7e1__primekg_gen_mojmjh09,Medical Genetics,severe,hard,5,3,16,male
+coh_mocvg7e1__primekg_gen_mojmtq7p,Internal Medicine,moderate,hard,4,5,29,female
+coh_mocvg7e1__primekg_gen_mojn6nf4,Internal Medicine,mild,hard,5,6,34,female
+coh_mocvg7e1__primekg_gen_mojned1b,Internal Medicine,severe,hard,7,6,7,male
+coh_mocvg7e1__primekg_gen_mojnop2p,Internal Medicine,severe,hard,4,6,42,female
+coh_mocvg7e1__primekg_gen_mojo16ee,Internal Medicine,severe,hard,5,6,47,male
+coh_mocvg7e1__primekg_gen_mojoguo3,Internal Medicine,moderate,hard,5,5,19,male
+coh_mocvg7e1__primekg_gen_mojp5qpc,Internal Medicine,moderate,hard,5,3,38,male
+coh_mocvg7e1__primekg_gen_mojpgy7o,Internal Medicine,moderate,hard,6,6,34,female
+coh_mocvg7e1__primekg_gen_mojpy1rh,Internal Medicine,severe,hard,5,3,24,male
+coh_mocvg7e1__primekg_gen_mojqjvre,Internal Medicine,severe,hard,6,5,22,male
+coh_mocvg7e1__primekg_gen_mojr97a3,Internal Medicine,moderate,hard,5,6,34,female
+coh_mocvg7e1__primekg_gen_mojso753,Internal Medicine,severe,hard,6,6,68,male
+coh_mocvg7e1__primekg_gen_mojt00sc,Internal Medicine,severe,hard,4,5,31,female
+coh_mocvg7e1__primekg_gen_mol65rlh,Internal Medicine,moderate,hard,5,6,46,female
+coh_mocvg7e1__primekg_gen_mola7wf8,Pediatrics,moderate,hard,5,6,6,male
+coh_mocvg7e1__primekg_gen_moladiog,Internal Medicine,severe,hard,9,6,58,male
+coh_mocvg7e1__primekg_gen_molakaxg,Internal Medicine,moderate,hard,7,5,34,female
+coh_mocvg7e1__primekg_gen_molarw1t,Internal Medicine,severe,hard,7,4,34,female
+coh_mocvg7e1__primekg_gen_molbyszf,Internal Medicine,moderate,hard,5,3,42,male
+coh_mocvg7e1__primekg_gen_molcqxfu,Internal Medicine,moderate,hard,6,6,43,female
+coh_mocvg7e1__primekg_gen_molcvf9q,Internal Medicine,moderate,hard,6,3,46,male
+coh_mocvg7e1__primekg_gen_molcyzks,Internal Medicine,moderate,hard,7,5,46,male
+coh_mocvg7e1__primekg_gen_moldfut5,Internal Medicine,severe,hard,7,6,29,female
+coh_mocvg7e1__primekg_gen_moldwpu6,Internal Medicine,severe,hard,6,5,19,male
+coh_mocvg7e1__primekg_gen_mole487p,Internal Medicine,severe,hard,9,4,42,male
+coh_mocvg7e1__primekg_gen_mole9h5w,Internal Medicine,severe,hard,8,5,27,male
+coh_mocvg7e1__primekg_gen_molelipg,Internal Medicine,severe,hard,6,5,42,female
+coh_mocvg7e1__primekg_gen_molfcr0s,Internal Medicine,severe,hard,6,5,52,male
+coh_mocvg7e1__primekg_gen_molgbjmd,Orthopedics,severe,hard,5,5,62,female
+coh_mocvg7e1__primekg_gen_molgoxlj,Neurology,moderate,hard,5,4,34,female
+coh_mocvg7e1__primekg_gen_molgw1tq,Internal Medicine,severe,hard,5,6,46,male
+coh_mocvg7e1__primekg_gen_molh7v4p,Ophthalmology,moderate,hard,6,6,46,female
+coh_mocvg7e1__primekg_gen_molifkvr,Internal Medicine,moderate,hard,6,4,24,male
+coh_mocvg7e1__primekg_gen_moliulmt,Internal Medicine,moderate,hard,4,5,9,male
+coh_mocvg7e1__primekg_gen_molj1367,Internal Medicine,moderate,hard,7,6,31,female
+coh_mocvg7e1__primekg_gen_momvjt6o,Dentistry,moderate,hard,4,5,52,male
+coh_mocvg7e1__primekg_gen_momw2891,Internal Medicine,severe,hard,5,6,34,female
+coh_mocvg7e1__primekg_gen_momwhp6e,Pediatrics,severe,hard,6,3,0,male
+coh_mocvg7e1__primekg_gen_momx4eoo,Internal Medicine,moderate,hard,7,4,34,female
+coh_mocvg7e1__primekg_gen_momxczyh,Internal Medicine,moderate,hard,5,5,17,male
+coh_mocvg7e1__primekg_gen_momxt6sx,Internal Medicine,moderate,hard,4,4,27,female
+coh_mocvg7e1__primekg_gen_momynej4,Pediatrics,moderate,hard,7,4,7,female
+coh_mocvg7e1__primekg_gen_momz212s,Neurology,moderate,hard,7,4,58,female
+coh_mocvg7e1__primekg_gen_momzmjxw,Neurology,moderate,hard,6,5,34,male
+coh_mocvg7e1__primekg_gen_mon06mc2,Ophthalmology,moderate,hard,5,4,58,female
+coh_mocvgcu7__hpoa_gen_mocxtj8e,Genetics,severe,hard,12,4,29,female
+coh_mocvgcu7__hpoa_gen_modf77b8,Internal Medicine,severe,hard,13,0,46,male
+coh_mocvgcu7__hpoa_gen_modubmfq,Genetics,moderate,hard,4,4,19,female
+coh_mocvgcu7__hpoa_gen_moe2i6xs,Genetics,moderate,hard,9,2,49,female
+coh_mocvgcu7__hpoa_gen_moflkmcf,Genetics,moderate,hard,4,2,28,female
+coh_mocvgcu7__hpoa_gen_mok3ms6s,Genetics,moderate,hard,5,4,45,female
+coh_mocvgcu7__hpoa_gen_mok494jh,Genetics,moderate,hard,6,4,2,male
+coh_mocvgcu7__hpoa_gen_mok4jh6h,Genetics,moderate,hard,7,4,8,male
+coh_mocvgcu7__hpoa_gen_mok5o9it,Internal Medicine,moderate,hard,4,2,62,female
+coh_mocvgcu7__hpoa_gen_mom6r3xa,Genetics,severe,hard,6,2,2,male
+coh_mocvgcu7__hpoa_gen_mom7177k,Internal Medicine,moderate,hard,8,4,8,male
+coh_mocvgcu7__hpoa_gen_momlju3l,Genetics,moderate,hard,4,3,55,female
+coh_mocvgcu7__hpoa_gen_momubqv5,Genetics,moderate,hard,4,3,28,male
+coh_mocvgcu7__hpoa_gen_momuncyc,Genetics,moderate,hard,5,3,25,male
+coh_mocvgcu7__hpoa_gen_momyi2r8,Genetics,moderate,hard,6,4,35,female
+coh_mocvgcu7__hpoa_gen_monrkbe6,Genetics,moderate,hard,5,5,12,female
+coh_mocvgcu7__hpoa_gen_montv31f,Genetics,moderate,hard,5,3,25,female
+coh_mocvgcu7__hpoa_gen_monv0g0x,Genetics,moderate,hard,4,3,12,male
+coh_mocvgcu7__hpoa_gen_monyhzoa,Genetics,moderate,hard,5,2,12,male
+coh_mocvgcu7__mendeley_gen_moe7j9o2,Internal Medicine,moderate,hard,9,3,35,female
+coh_mocvgcu7__mendeley_gen_moe9qojl,Internal Medicine,moderate,hard,6,3,45,male
+coh_mocvgcu7__mendeley_gen_moe9yx1p,Internal Medicine,moderate,hard,4,2,78,female
+coh_mocvgcu7__mendeley_gen_moeamzw5,Internal Medicine,moderate,hard,4,3,28,male
+coh_mocvgcu7__mendeley_gen_moeb4hnj,Internal Medicine,moderate,hard,5,3,68,male
+coh_mocvgcu7__mendeley_gen_mofcpakw,Ophthalmology,severe,hard,3,5,65,female
+coh_mocvgcu7__mendeley_gen_mofdh0kw,Neurology,moderate,hard,5,3,45,male
+coh_mocvgcu7__mendeley_gen_mofdq0m3,Internal Medicine,moderate,hard,5,3,35,female
+coh_mocvgcu7__mendeley_gen_mofe2ttp,Internal Medicine,moderate,hard,5,2,32,female
+coh_mocvgcu7__mendeley_gen_mofehsux,Internal Medicine,moderate,hard,5,3,45,male
+coh_mocvgcu7__mendeley_gen_moff4ysu,Pediatrics,moderate,hard,4,3,3,male
+coh_mocvgcu7__mendeley_gen_moffguhf,Internal Medicine,moderate,hard,4,3,28,male
+coh_mocvgcu7__mendeley_gen_moffrysx,Internal Medicine,moderate,hard,7,3,3,male
+coh_mocvgcu7__mendeley_gen_mofkw0ev,Internal Medicine,moderate,hard,8,4,45,male
+coh_mocvgcu7__mendeley_gen_mofl5pri,Neurology,moderate,hard,4,4,55,male
+coh_mocvgcu7__mendeley_gen_mofld7h4,Internal Medicine,moderate,hard,5,4,52,male
+coh_mocvgcu7__mendeley_gen_mofm97jn,Internal Medicine,moderate,hard,5,3,32,female
+coh_mocvgcu7__mendeley_gen_mofmx9ov,Internal Medicine,moderate,hard,6,3,62,male
+coh_mocvgcu7__mendeley_gen_mofq3hio,Internal Medicine,moderate,hard,5,2,32,female
+coh_mocvgcu7__mendeley_gen_mofqdu3e,Internal Medicine,moderate,hard,2,4,32,female
+coh_mocvgcu7__mendeley_gen_mofqqsmg,Internal Medicine,moderate,hard,8,3,28,male
+coh_mocvgcu7__mendeley_gen_mofqyva9,Internal Medicine,moderate,hard,6,3,65,female
+coh_mocvgcu7__mendeley_gen_mofrd4t7,Internal Medicine,moderate,hard,7,6,65,female
+coh_mocvgcu7__mendeley_gen_mofsm8xn,Internal Medicine,moderate,hard,4,3,58,female
+coh_mocvgcu7__mendeley_gen_moghomxa,Internal Medicine,moderate,hard,8,3,68,male
+coh_mocvgcu7__mendeley_gen_mogi3lga,Internal Medicine,moderate,hard,6,4,35,female
+coh_mocvgcu7__mendeley_gen_mogiul6e,Internal Medicine,moderate,hard,7,4,65,male
+coh_mocvgcu7__mendeley_gen_mogj29xh,Internal Medicine,moderate,hard,3,3,35,male
+coh_mocvgcu7__mendeley_gen_mogqouyo,Internal Medicine,moderate,hard,6,3,35,female
+coh_mocvgcu7__mendeley_gen_mogqu1cq,Internal Medicine,moderate,hard,5,3,45,male
+coh_mocvgcu7__mendeley_gen_mogrgdsy,Internal Medicine,moderate,hard,4,4,65,male
+coh_mocvgcu7__mendeley_gen_mogrzpgo,Pediatrics,moderate,hard,3,2,8,male
+coh_mocvgcu7__mendeley_gen_mohxoues,Internal Medicine,moderate,hard,8,3,72,male
+coh_mocvgcu7__mendeley_gen_mohy0k3y,Dermatology,moderate,hard,6,3,65,male
+coh_mocvgcu7__mendeley_gen_mohy9hjr,Pediatrics,moderate,hard,3,3,5,male
+coh_mocvgcu7__mendeley_gen_mohygwf3,Internal Medicine,moderate,hard,4,3,45,female
+coh_mocvgcu7__mendeley_gen_mohyub1t,Internal Medicine,moderate,hard,8,4,55,male
+coh_mocvgcu7__mendeley_gen_mohz5m8p,Psychiatry,moderate,hard,3,2,28,male
+coh_mocvgcu7__mendeley_gen_moi37rzj,Ophthalmology,moderate,hard,3,3,28,female
+coh_mocvgcu7__mendeley_gen_moi3ffbl,Internal Medicine,moderate,hard,5,4,35,male
+coh_mocvgcu7__mendeley_gen_moi3pyey,Internal Medicine,moderate,hard,5,4,68,male
+coh_mocvgcu7__mendeley_gen_moi449ye,Internal Medicine,moderate,hard,6,2,35,male
+coh_mocvgcu7__mendeley_gen_moi8lpgq,Internal Medicine,moderate,hard,4,3,45,female
+coh_mocvgcu7__mendeley_gen_moi95z4m,Psychiatry,moderate,hard,5,2,32,female
+coh_mocvgcu7__mendeley_gen_moi9htuo,Internal Medicine,moderate,hard,5,3,30,female
+coh_mocvgcu7__mendeley_gen_moi9uppk,Internal Medicine,severe,hard,7,3,58,male
+coh_mocvgcu7__mendeley_gen_moia5wie,Internal Medicine,moderate,hard,5,3,42,female
+coh_mocvgcu7__mendeley_gen_moiftctl,Internal Medicine,moderate,hard,7,4,45,female
+coh_mocvgcu7__mendeley_gen_moihbeq7,Internal Medicine,severe,hard,5,2,28,female
+coh_mocvgcu7__mendeley_gen_moii4qrt,Ophthalmology,mild,hard,2,4,28,female
+coh_mocvgcu7__mendeley_gen_moiihpj2,Internal Medicine,moderate,hard,7,4,65,male
+coh_mocvgcu7__mendeley_gen_moiiqqqe,Internal Medicine,moderate,hard,6,4,55,male
+coh_mocvgcu7__mendeley_gen_moij8o17,Internal Medicine,moderate,hard,7,4,6,female
+coh_mocvgcu7__mendeley_gen_moijs3q2,Dermatology,moderate,hard,5,4,35,female
+coh_mocvgcu7__mendeley_gen_moik4afy,Orthopedics,moderate,hard,5,3,45,female
+coh_mocvgcu7__mendeley_gen_moikf9l8,Internal Medicine,moderate,hard,3,2,55,female
+coh_mocvgcu7__mendeley_gen_moiknvo3,Internal Medicine,moderate,hard,7,4,45,female
+coh_mocvgcu7__mendeley_gen_moikyj67,Internal Medicine,moderate,hard,8,4,65,male
+coh_mocvgcu7__mendeley_gen_moil7n8a,Obstetrics & Gynecology,moderate,hard,6,3,28,female
+coh_mocvgcu7__mendeley_gen_moiln0fn,Internal Medicine,moderate,hard,3,4,32,female
+coh_mocvgcu7__mendeley_gen_moim1kt7,Internal Medicine,moderate,hard,3,4,28,male
+coh_mocvgcu7__mendeley_gen_mojxyslq,Dermatology,moderate,hard,5,3,32,female
+coh_mocvgcu7__mendeley_gen_mojybfwc,Internal Medicine,moderate,hard,7,3,68,male
+coh_mocvgcu7__mendeley_gen_mojypvp0,Internal Medicine,moderate,hard,5,2,42,female
+coh_mocvgcu7__mendeley_gen_mojz47u5,Orthopedics,moderate,hard,7,4,35,male
+coh_mocvgcu7__mendeley_gen_mojzcvt9,Internal Medicine,moderate,hard,4,3,35,female
+coh_mocvgcu7__mendeley_gen_mojzmtzm,Internal Medicine,moderate,hard,5,2,62,female
+coh_mocvgcu7__mendeley_gen_mok0wbci,Internal Medicine,severe,hard,6,5,65,male
+coh_mocvgcu7__mendeley_gen_mok1mqn8,Internal Medicine,moderate,hard,6,4,68,male
+coh_mocvgcu7__mendeley_gen_mok2cr7y,Internal Medicine,moderate,hard,6,3,45,female
+coh_mocvgcu7__mendeley_gen_mok31g0e,Internal Medicine,severe,hard,8,3,55,male
+coh_mocvgcu7__mendeley_gen_mok4rje7,Orthopedics,mild,hard,4,3,14,male
+coh_mocvgcu7__mendeley_gen_mok4z9ch,Internal Medicine,moderate,hard,4,3,72,female
+coh_mocvgcu7__mendeley_gen_mok545vs,Internal Medicine,moderate,hard,5,2,42,female
+coh_mocvgcu7__mendeley_gen_mok5w0lv,Ophthalmology,moderate,hard,6,4,45,male
+coh_mocvgcu7__mendeley_gen_molaqo92,Internal Medicine,moderate,hard,5,2,52,male
+coh_mocvgcu7__mendeley_gen_mom68ir2,Internal Medicine,moderate,hard,5,3,32,female
+coh_mocvgcu7__mendeley_gen_mom6fckk,Internal Medicine,moderate,hard,6,2,65,female
+coh_mocvgcu7__mendeley_gen_momm104y,Internal Medicine,moderate,hard,7,3,35,male
+coh_mocvgcu7__mendeley_gen_mommi9ja,Internal Medicine,moderate,hard,7,3,68,male
+coh_mocvgcu7__mendeley_gen_momn6c20,Internal Medicine,moderate,hard,4,3,35,female
+coh_mocvgcu7__mendeley_gen_momv1gjd,Internal Medicine,moderate,hard,7,2,72,female
+coh_mocvgcu7__mendeley_gen_momvi7io,Dermatology,moderate,hard,3,4,32,male
+coh_mocvgcu7__mendeley_gen_momwa3ub,Internal Medicine,moderate,hard,7,4,35,male
+coh_mocvgcu7__mendeley_gen_momwnhxr,Orthopedics,moderate,hard,5,3,55,female
+coh_mocvgcu7__mendeley_gen_momy3v9r,Internal Medicine,mild,hard,5,3,32,female
+coh_mocvgcu7__mendeley_gen_monpqkgw,Internal Medicine,moderate,hard,6,4,32,female
+coh_mocvgcu7__mendeley_gen_monqp0nw,Urology,mild,hard,3,3,35,male
+coh_mocvgcu7__mendeley_gen_montllqg,Internal Medicine,moderate,hard,8,6,35,female
+coh_mocvgcu7__mendeley_gen_monu1f8v,Internal Medicine,moderate,hard,3,3,58,male
+coh_mocvgcu7__mendeley_gen_monuoy9c,Ophthalmology,severe,hard,7,3,65,male
+coh_mocvgcu7__mendeley_gen_monytdr8,Internal Medicine,moderate,hard,5,2,32,male
+coh_mocvgcu7__mendeley_gen_monz2ef9,Internal Medicine,moderate,hard,7,4,40,female
+coh_mocvgcu7__mendeley_gen_monz8fqg,Internal Medicine,moderate,hard,6,3,52,male
+coh_mocvgcu7__mendeley_gen_mop44brh,Internal Medicine,moderate,hard,6,2,45,female
+coh_mocvgcu7__mendeley_gen_mop4f3hz,Internal Medicine,moderate,hard,5,2,35,female
+coh_mocvgcu7__mendeley_gen_mop4r9jd,Internal Medicine,mild,hard,3,4,45,female
+coh_mocvgcu7__mendeley_gen_mop4xsma,Internal Medicine,moderate,hard,5,4,32,male
+coh_mocvgcu7__mendeley_gen_mop5fsqk,Internal Medicine,mild,hard,3,3,28,male
+coh_mocvgcu7__mendeley_gen_mop5w82w,Internal Medicine,moderate,hard,5,3,45,female
+coh_mocvgcu7__mendeley_gen_mop5zs4w,Internal Medicine,moderate,hard,3,3,28,female
+coh_mocvgcu7__mendeley_gen_mop65u2n,Internal Medicine,moderate,hard,5,2,62,male
+coh_mocvgcu7__primekg_gen_modxyo1o,Internal Medicine,moderate,hard,6,4,24,female
+coh_mocvgcu7__primekg_gen_modyrc6z,Pediatrics,moderate,hard,6,4,10,female
+coh_mocvgcu7__primekg_gen_modzafha,Pediatrics,moderate,hard,8,4,15,male
+coh_mocvgcu7__primekg_gen_moe0mfdw,Internal Medicine,severe,hard,12,4,48,female
+coh_mocvgcu7__primekg_gen_moe16pcv,Pediatrics,severe,hard,10,4,0,male
+coh_mocvgcu7__primekg_gen_moe1ty2o,Neurology,moderate,hard,7,3,8,male
+coh_mocvgcu7__primekg_gen_moe268wc,Internal Medicine,severe,hard,9,3,47,female
+coh_mocvgcu7__primekg_gen_moe2k23s,Internal Medicine,moderate,hard,8,3,62,male
+coh_mocvgcu7__primekg_gen_moe3equi,Dermatology,moderate,hard,6,3,27,female
+coh_mocvgcu7__primekg_gen_moe40hg0,Neurology,moderate,hard,8,4,32,female
+coh_mocvgcu7__primekg_gen_moe49vag,Internal Medicine,severe,hard,12,4,54,male
+coh_mocvgcu7__primekg_gen_moe4xl0y,Pediatrics,moderate,hard,9,3,6,male
+coh_mocvgcu7__primekg_gen_mofev7we,Internal Medicine,moderate,hard,5,3,2,male
+coh_mocvgcu7__primekg_gen_mogjawfg,Internal Medicine,moderate,hard,4,1,17,female
+coh_mocvgcu7__primekg_gen_monpz15f,Internal Medicine,mild,hard,3,2,28,female
+coh_mocvgcu7__primekg_gen_monqhfh8,Internal Medicine,moderate,hard,4,2,22,female
+coh_mocvgcu7__primekg_gen_monuiber,Internal Medicine,moderate,hard,4,3,28,female
+coh_moev4dxo__mendeley_gen_mon4ni8k,Internal Medicine,moderate,hard,5,5,22,male
+coh_moev4dxo__mendeley_gen_mon59hex,Internal Medicine,moderate,hard,5,6,45,male
+coh_moev4dxo__mendeley_gen_mon9vlb6,Internal Medicine,moderate,hard,4,6,68,female
+coh_moev4dxo__mendeley_gen_monamvtm,Dermatology,moderate,hard,3,5,22,female
+coh_moevcoxi__mendeley_gen_mofd8hym,Internal Medicine,moderate,hard,3,4,52,female
+coh_moevcoxi__primekg_gen_mol0lezk,Internal Medicine,severe,hard,10,6,62,female
+coh_moevcoxi__primekg_gen_mol1k01g,Internal Medicine,moderate,hard,16,8,62,male
+coh_moevcoxi__primekg_gen_mol2ghk7,Neurology,severe,hard,8,11,45,male
+coh_moevcoxi__primekg_gen_momwwh5r,Pediatrics,severe,hard,6,11,6,male
+coh_moevcoxi__primekg_gen_mons764l,Internal Medicine,moderate,hard,12,12,32,female
+coh_moevcoxi__primekg_gen_monsus8p,Internal Medicine,severe,hard,19,4,58,male
+coh_moevcoxi__primekg_gen_montcwgj,Internal Medicine,moderate,hard,14,5,52,female
+coh_moevcoxi__primekg_gen_moo8aukt,Internal Medicine,moderate,hard,14,17,68,male
+coh_moevcoxi__primekg_gen_moo8pksm,Neurology,moderate,hard,15,16,78,female
+coh_moevcoxi__primekg_gen_moo8z81m,Internal Medicine,moderate,hard,14,13,35,male
+coh_moevcoxi__primekg_gen_moo96b4n,Internal Medicine,moderate,hard,16,13,72,male
+coh_moevcoxi__primekg_gen_moo9hlm2,Internal Medicine,moderate,hard,15,12,68,male
+coh_moevcoxi__primekg_gen_moo9us65,Internal Medicine,moderate,hard,12,12,35,female
+coh_moevcoxi__primekg_gen_mooa6vgh,Internal Medicine,moderate,hard,12,14,45,female
+coh_moevcoxi__primekg_gen_mooh4src,Internal Medicine,moderate,hard,10,5,62,male
+coh_moevcoxi__primekg_gen_moohm5e0,Internal Medicine,moderate,hard,13,20,68,male
+coh_moevcoxi__primekg_gen_moohw3ga,Internal Medicine,moderate,hard,12,26,78,female
+coh_moevcoxi__primekg_gen_mooi7ui6,Internal Medicine,moderate,hard,12,8,42,female
+coh_moevcoxi__primekg_gen_mooikcik,Internal Medicine,moderate,hard,13,10,32,female
+coh_moevcoxi__primekg_gen_mooiu09g,Internal Medicine,moderate,hard,5,10,45,female
+coh_mofw3n0v__hpoa_gen_moit2flp,Genetics,moderate,hard,5,4,28,female
+coh_mofw3n0v__mendeley_gen_mog2hv92,Internal Medicine,moderate,hard,6,4,28,female
+coh_mofw3n0v__mendeley_gen_mog31qnl,Emergency Medicine,severe,hard,5,4,24,male
+coh_mofw3n0v__mendeley_gen_mog3tjvy,Internal Medicine,moderate,hard,6,4,68,male
+coh_mofw3n0v__mendeley_gen_mog4lszw,Neurology,moderate,hard,4,4,32,female
+coh_mofw3n0v__mendeley_gen_mog5bjzb,Oncology,moderate,hard,5,4,54,female
+coh_mofw3n0v__mendeley_gen_mog66smo,Otolaryngology,moderate,hard,5,4,58,female
+coh_mofw3n0v__mendeley_gen_mog6nf5o,Obstetrics & Gynecology,moderate,hard,5,4,26,female
+coh_mofw3n0v__mendeley_gen_mog6z2e2,Internal Medicine,moderate,hard,6,4,58,male
+coh_mofw3n0v__mendeley_gen_mohxeyi7,Internal Medicine,moderate,hard,4,4,62,female
+coh_mofw3n0v__mendeley_gen_mohxulex,Pulmonology,moderate,hard,5,4,62,male
+coh_mofw3n0v__mendeley_gen_moir96r9,Internal Medicine,moderate,hard,5,4,55,male
+coh_mofw3n0v__mendeley_gen_moirkhc7,Obstetrics and Gynecology,moderate,hard,5,4,48,female
+coh_mofw3n0v__mendeley_gen_mois2ljv,Rheumatology,moderate,hard,5,4,62,female
+coh_mofw3n0v__mendeley_gen_moitcwjq,Gastroenterology,moderate,hard,6,4,42,female
+coh_mofw3n0v__mendeley_gen_mokqoz9y,Internal Medicine,moderate,hard,6,4,62,female
+coh_mofw3n0v__mendeley_gen_mokr6q34,Vascular Surgery,severe,hard,6,4,72,male
+coh_mofw3n0v__mendeley_gen_mokriyee,Primary Care,moderate,hard,5,4,22,female
+coh_mofw3n0v__mendeley_gen_mokrvsgk,Neurology,moderate,hard,5,4,78,female
+coh_mofw3n0v__mendeley_gen_monmnh6r,Neurology,moderate,hard,6,4,58,male

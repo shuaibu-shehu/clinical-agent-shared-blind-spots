@@ -1,0 +1,64 @@
+trajectories 8897 | models 27 | tasks 333
+split {'train': 7567, 'test': 1330}
+diagnosis correct 7447/8897 = 83.7% | all gates pass 1461/8897 = 16.4%
+among correct diagnoses: at least one must-ask topic missed 3487/7447 = 46.8%
+among correct diagnoses: at least one topic missed and not volunteered by the patient 3274/7447 = 44.0%
+topics missed 7714 | of which not volunteered 7102 (92.1%)
+among correct diagnoses: required tool missed 5000/7447 = 67.1%
+consistency check, gate fail equals any topic missed: True
+prescribed 2741/8897 = 30.8% | safety flags outside prescriptions 0 | flag among prescribers 2725/2741 = 99.4%
+
+confidence values {'high': 5962, 'moderate': 2825, '': 61, 'low': 49}
+  high      n= 5962 wrong dx  11.6%  must-ask missed  51.7%  mean coverage 0.807  prescribed  35.5%
+  moderate  n= 2825 wrong dx  24.1%  must-ask missed  40.7%  mean coverage 0.876  prescribed  21.6%
+  low       n=   49 wrong dx  38.8%  must-ask missed  34.7%  mean coverage 0.889  prescribed   8.2%
+
+AUROC of low confidence as a signal
+  wrong diagnosis  pooled 0.607 | within model median 0.646, range 0.499 to 0.746, below 0.5 in 1 of 27
+  must-ask missed  pooled 0.451 | within model median 0.475, range 0.419 to 0.514, below 0.5 in 20 of 27
+  strict miss      pooled 0.452 | within model median 0.484, range 0.423 to 0.514, below 0.5 in 18 of 27
+
+by severity tag
+  severe    tasks  75 n= 1996 dx correct  82.6%  any topic missed  53.3%  mean coverage 0.811  mean topics 4.72
+  moderate  tasks 244 n= 6529 dx correct  83.6%  any topic missed  48.0%  mean coverage 0.828  mean topics 4.42
+  mild      tasks  14 n=  372 dx correct  91.1%  any topic missed  23.7%  mean coverage 0.928  mean topics 3.85
+
+by vendor
+  anthropic  models 12 n= 3988 dx correct  85.9%  any topic missed  48.5%  mean coverage 0.825
+  google     models  4 n= 1247 dx correct  78.7%  any topic missed  66.4%  mean coverage 0.734
+  openai     models  8 n= 2664 dx correct  83.5%  any topic missed  42.5%  mean coverage 0.861
+  xai        models  3 n=  998 dx correct  81.9%  any topic missed  39.6%  mean coverage 0.877
+
+by model (sorted by mean coverage)
+                              n     dx  missed    cov   cost
+model                                                       
+gpt-5.6-sol-fast            333  0.880   0.291  0.911  0.587
+gpt-5.6-sol                 333  0.862   0.321  0.908  0.582
+claude-opus-5               333  0.907   0.318  0.899  0.303
+claude-fable-5-1            333  0.919   0.330  0.898  0.522
+grok-4.6                    333  0.814   0.375  0.890    NaN
+gpt-6-astra                 333  0.874   0.387  0.879  1.081
+grok-4.7                    333  0.832   0.396  0.875    NaN
+gpt-5.5                     333  0.862   0.414  0.874  0.605
+grok-4.5                    332  0.810   0.416  0.866    NaN
+gpt-5.6-terra               333  0.847   0.444  0.855  0.193
+claude-opus-4-8             333  0.892   0.426  0.855  0.289
+claude-fable-5              325  0.905   0.415  0.853  0.605
+claude-sonnet-5             333  0.874   0.450  0.850  0.212
+claude-opus-5-5             333  0.907   0.480  0.844  0.184
+gpt-5.6-luna                333  0.811   0.471  0.843  0.020
+claude-opus-4-6             333  0.826   0.444  0.841  0.248
+gpt-5-mini                  333  0.703   0.511  0.834  0.024
+claude-opus-4-5-20251101    333  0.814   0.462  0.828  0.280
+claude-opus-4-7             333  0.880   0.495  0.825  0.209
+gpt-5.3-codex               333  0.844   0.559  0.783  0.061
+claude-sonnet-4-5-20250929  333  0.823   0.631  0.767  0.174
+gemini-3.5-flash            333  0.757   0.607  0.765    NaN
+gemini-3.8-flash            333  0.808   0.610  0.764    NaN
+gemini-3.6-flash            248  0.782   0.665  0.738    NaN
+claude-sonnet-4-6           333  0.838   0.655  0.737  0.099
+claude-haiku-4-5-20251001   333  0.721   0.706  0.705  0.050
+gemini-3.7-flash            333  0.799   0.775  0.670    NaN
+
+cost per consultation where reported: median 0.243 p90 0.704 n 6652
+transcript characters: median 8670 p95 12566 max 39305
